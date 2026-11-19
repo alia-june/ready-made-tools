@@ -1,0 +1,80 @@
+# lattice-image-data-adapter
+
+A small, offline JSON-in/JSON-out adapter for placing an existing
+`image-data-transformation-tools` request into the staged Lattice Python Front
+API ingress shape. It is deliberately a sibling package: it does not modify,
+import, invoke, or otherwise take control of the image tools.
+
+## What it does
+
+The adapter accepts one strict JSON object on standard input and returns one
+strict JSON object on standard output. It has a finite registry of data-only
+operation names:
+
+| Adapter operation | Existing image-tool request it carries |
+| --- | --- |
+| `CONVERT` | `image_codec_converter.py` request |
+| `BATCH_CONVERT` | `image_conversion_batch.py` request |
+| `STRIP_METADATA` | `image_metadata_strip.py` request |
+| `ADD_METADATA` | `image_metadata_add.py` request |
+
+It preserves the image request under `lattice_request.inputs.data.image_request`
+and emits the documented Lattice front-channel structure: `generic`, `data`,
+`meta`, and `other`. `other` contains an explicit `SENTINEL_UNRECORDED` value,
+not JSON `null`.
+
+## Honest boundary
+
+This package is not the Lattice runtime and is not an image-processing runner.
+Its data shape follows the staged
+[Lattice Python Front API v0.7.1 overview](https://github.com/alia-june/this-repository-machine-interface/blob/staging/lattice-python-v0.7.1-recursive-2026-11-08/staging/lattice-python-v0.7.1-recursive-2026-11-08/PROJECT_README_v0_7_1.md).
+That material identifies its Python implementation as a local, staged reference
+and does not provide the archive or a registered image operation. Accordingly,
+each successful adapter result
+is `PREPARED_CONTRACT_ONLY`, reports zero network actions and zero image-tool
+invocations, and records `LATTICE_RUNTIME_UNAVAILABLE`. Nothing is sent to a
+host, and no executable path or command can be supplied by the request.
+
+The adapter refuses duplicate JSON keys, non-UTF-8 input, native JSON `null`,
+floats, unknown protocols, and operations outside its fixed registry. It does
+not claim authentication, authorization, provenance, or successful Lattice
+execution.
+
+## Request
+
+```json
+{
+  "protocol": "LATTICE_IMAGE_DATA_ADAPTER_V0_1",
+  "request_id": "image-adapter-001",
+  "operation": "CONVERT",
+  "image_request": {
+    "input_dir": "D:\\Images Source",
+    "output_dir": "D:\\Images PNG",
+    "codec": "png",
+    "quality": 90,
+    "overwrite": false
+  }
+}
+```
+
+## Run
+
+```powershell
+Get-Content -Raw .\request.json |
+  python .\lattice_image_data_adapter.py > .\adapter-receipt.json
+```
+
+The prepared `lattice_request` may only be given to a separately obtained,
+trusted local Lattice front implementation after that implementation and its
+operation registry have been independently checked. This adapter itself has no
+transport or invocation mode.
+
+## Test
+
+```powershell
+python -m unittest discover -s .\tests -v
+```
+
+## License
+
+This package is distributed under the repository-root [MIT License](../LICENSE).
