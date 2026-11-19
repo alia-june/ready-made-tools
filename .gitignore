@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+conversion-manifest.json
+metadata-strip-manifest.json
+metadata-add-manifest.json
+*-receipt.json
