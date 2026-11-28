@@ -1,14 +1,90 @@
-# ready-made-tools
+# Ready-made Tools
 
-An anonymous collection of small, locally runnable utilities. Each tool keeps
-its own dependencies, documentation, tests, and operational boundary.
+Small, locally runnable Python tools for creating image derivatives, processing conversion batches, and applying constrained metadata changes. JSON requests and receipts make the utilities usable from scripts and reviewed automation workflows. Generated manifests record file hashes and processing details so outputs remain traceable to their inputs.
 
-## Included tools
+A separate Lattice adapter prepares image-tool requests in a documented ingress shape. Its results are prepared contracts; execution requires a separately supplied and verified runtime.
 
-| Tool | Purpose |
-| --- | --- |
-| [image-data-transformation-tools](image-data-transformation-tools/README.md) | JSON-in/JSON-out image derivative and codec-aware metadata transformation tools. |
-| [lattice-image-data-adapter](lattice-image-data-adapter/README.md) | Contract-only mapping of fixed image-tool requests into the staged Lattice front ingress shape. It does not execute or alter the image tools. |
+## Choose a tool
+
+| Need | Shipped tool | Result |
+| --- | --- | --- |
+| Convert an image directory | [Image codec converter](image-data-transformation-tools/image_codec_converter.py) | A separate PNG or explicitly selected WebP derivative tree and `conversion-manifest.json` |
+| Process multiple conversion jobs | [Conversion batch](image-data-transformation-tools/image_conversion_batch.py) | Independent jobs carried in one JSON request, with a batch receipt |
+| Minimize derivative metadata | [Metadata strip](image-data-transformation-tools/image_metadata_strip.py) | A separate derivative tree and `metadata-strip-manifest.json` |
+| Add a constrained metadata profile | [Metadata add](image-data-transformation-tools/image_metadata_add.py) | A separate derivative tree with selected metadata and `metadata-add-manifest.json` |
+| Check the image package | [Image test harness](image-data-transformation-tools/image_derivative_test_harness.py) | One JSON receipt for the offline image test suite |
+| Prepare an image request for the staged Lattice interface | [Lattice image-data adapter](lattice-image-data-adapter/README.md) | A data-only request envelope marked `PREPARED_CONTRACT_ONLY` |
+
+Each package keeps its own documentation, tests and operating boundary. Start with the [image tools guide](image-data-transformation-tools/README.md) or the [adapter guide](lattice-image-data-adapter/README.md).
+
+## Start with image conversion
+
+From the repository root, enter the image package and install its declared dependency:
+
+```powershell
+Set-Location .\image-data-transformation-tools
+python -m pip install -r .\requirements.txt
+```
+
+The image tools use Python and Pillow; the declared Pillow range is `>=10,<14`. PNG is the default output codec. WebP is selected explicitly and depends on the codec support available in the Pillow installation.
+
+Create `conversion-request.json` in that directory, replacing these example paths with your chosen source and separate output directories:
+
+```json
+{
+  "request_id": "convert-001",
+  "input_dir": "D:\\Images Source",
+  "output_dir": "D:\\Images PNG",
+  "codec": "png",
+  "quality": 90,
+  "overwrite": false
+}
+```
+
+Run the converter and save its JSON receipt:
+
+```powershell
+Get-Content -Raw .\conversion-request.json |
+  python .\image_codec_converter.py --json > .\conversion-receipt.json
+```
+
+For several independent jobs, use the batch utility. For metadata processing, pass a generated manifest to the stripping or addition stage and select another output directory. The [package guide](image-data-transformation-tools/README.md) contains metadata request examples and commands.
+
+## Outputs and provenance
+
+The tools create derivative outputs while preserving source images. Manifests record source/output paths, file hashes and processing details. The metadata stages preserve decoded pixels and dimensions and work with a constrained profile: `title`, `description`, `creator`, `rights` and `software`.
+
+Hash records help identify the bytes processed. They do not establish authorship, permission, authenticity or complete anonymization. Review source/output directories and overwrite choices before processing files. The utilities operate locally and do not upload or publish their outputs.
+
+## Lattice adapter status
+
+The [Lattice image-data adapter](lattice-image-data-adapter/README.md) accepts these fixed operation names:
+
+- `CONVERT`
+- `BATCH_CONVERT`
+- `STRIP_METADATA`
+- `ADD_METADATA`
+
+It carries an image-tool request inside `lattice_request.inputs.data.image_request` and prepares the documented front-channel structure. An unrecorded `other` value uses `SENTINEL_UNRECORDED`.
+
+Successful preparation reports `PREPARED_CONTRACT_ONLY` and `LATTICE_RUNTIME_UNAVAILABLE`. The adapter does not import or invoke the image tools, send requests to a host, or provide the Lattice runtime. It does not establish authentication, authorization, provenance or successful execution. Its [package documentation](lattice-image-data-adapter/README.md) explains the request protocol, example and staged-interface reference.
+
+## Validation commands
+
+From `image-data-transformation-tools`:
+
+```powershell
+python .\image_derivative_test_harness.py > .\test-receipt.json
+python -m unittest discover -s .\tests -v
+```
+
+From `lattice-image-data-adapter`:
+
+```powershell
+python -m unittest discover -s .\tests -v
+```
+
+The supplied suites use local fixtures; the image tests use temporary images. These commands describe how to run the shipped checks. This documentation update does not claim a new runtime test pass, independent review or production qualification.
 
 ## License
 
