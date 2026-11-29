@@ -35,6 +35,10 @@ These are source-only kits, with upstream development homes and file-level sourc
 
 From the repository root, enter the chosen package folder first (`Set-Location .\code-lexigraph` or `Set-Location .\nlp-offline-interpreter` in PowerShell). Both source kits use the Python standard library; no Pillow dependency is needed for them. The interpreter requires Python 3.11+. Its standalone suite-integration check is expected to exit 4; its basic mode remains available. Consult the package guides for response excerpts and exit-code meanings.
 
+## Text-only worked recipes
+
+Use the [recipe collection](examples/README.md) to compare briefs without interpreting intent, preserve unsupported requests as unresolved, inspect missing integration, trace a declared construction, and exercise refusal without replacing existing outputs. Examples use synthetic text/JSON and temporary directories only. They do not execute generated Python or automatically turn analysis into an action.
+
 ## Start with image conversion
 
 From the repository root, enter the image package and install its declared dependency:
