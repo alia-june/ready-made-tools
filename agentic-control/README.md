@@ -2,7 +2,14 @@
 
 **Sentinel-mediated agent governance · v0.19 · construction frozen at tranche 55**
 
-> **SECURITY WARNING — EXPERIMENTAL RESEARCH ONLY.** This is a source-review candidate, not a production-ready security product. Two high-severity release blockers remain open. Do not use this system to authorize real external actions, protect secrets, enforce production access control, or govern irreversible operations. The final witness is an in-process reference implementation. Production release remains on hold. See [SECURITY.md](SECURITY.md).
+> [!CAUTION]
+> ## SECURITY WARNING: RESEARCH ONLY. DO NOT DEPLOY.
+>
+> **This is not a ready-made tool, a sandbox, or a production authorization control. Two high-severity release blockers are unresolved (H55-E01 and H55-E02).**
+>
+> **Never connect this prototype to real tools, credentials, personal data, production services, or irreversible operations.** Use only synthetic inputs and mock effects in an isolated, disposable environment. A successful test run is not proof of security.
+>
+> **This draft contains only the elementary kernel and selected supporting files.** The complete v0.19 distribution, final witness, and full assurance suite are not included. References below to those components describe the broader research, not files available in this draft. No license has been selected for the imported prototype. See [SECURITY.md](SECURITY.md) and [PUBLICATION.md](PUBLICATION.md).
 
 ## What it is
 
