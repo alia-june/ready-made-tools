@@ -4,6 +4,8 @@ A generic non-executing interpretation core and a dependency-free basic text ana
 
 ## Source-only use
 
+Follow the [worked how-to](HOW_TO.md) for sample JSON, token/span interpretation, unavailable-integration responses and a generic-core Python example.
+
 Python 3.11+ is required. There is no wheel, installer or distribution metadata in this kit. From this folder, expose only `src/` for the current shell session.
 
 PowerShell:
@@ -22,6 +24,14 @@ PYTHONPATH=src python -B -m nlp_offline_interpreter --check-integration
 ```
 
 The phrase is data to analyze; no notes are opened. Basic results declare `authority_effect: NONE` and `execution_allowed: false`. The generic core can preserve candidates, unresolved regions and layer traces; no supported interpretation remains unresolved rather than becoming a command.
+
+| Task | Where to start |
+| --- | --- |
+| Analyze text and read the response | [Basic analysis](HOW_TO.md#1-run-a-basic-analysis) and [field guide](HOW_TO.md#2-read-the-important-fields) |
+| Interpret standalone exit code 4 | [Missing integration](HOW_TO.md#3-observe-missing-suite-integration) |
+| Preserve a request with no supported interpretation | [Generic-core example](HOW_TO.md#4-use-the-generic-core-without-a-matching-layer) |
+
+Basic mode analyzes structure rather than action intent. The how-to distinguishes basic results from normal suite-mode errors and shows which responses use stdout versus stderr.
 
 ## Expected integration unavailability
 

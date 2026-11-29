@@ -4,6 +4,8 @@ A fixed-profile construction demonstrator: a declared JSON bundle becomes Python
 
 ## Inspect before writing
 
+New to the kit? Follow the [worked how-to](HOW_TO.md) for the bundle structure, actual generated source, trace lookup, output files and reproducible refusal examples.
+
 From this folder, using Python and its standard library:
 
 ```powershell
@@ -19,6 +21,14 @@ python -B -m code_lexigraph examples/minimal.bundle.json --out example-output
 ```
 
 The outputs are `example.py`, `CONTRACT.md` and `TRACE.json`. Existing named outputs are refused; do not infer atomic multi-file writes or general rollback. Review and qualify generated code separately before execution. Neither command installs a package.
+
+| Task | Where to start |
+| --- | --- |
+| Understand the JSON bundle | [Bundle walkthrough](HOW_TO.md#2-understand-what-the-bundle-declares) |
+| Follow a trace into generated lines | [File and trace example](HOW_TO.md#3-request-files-in-a-fresh-directory) |
+| Verify refusal before reusing an output path | [Refusal examples](HOW_TO.md#4-see-refusals-before-relying-on-them) |
+
+Inspection mode prints JSON; `--out` mode prints a human confirmation. Exit 0 indicates construction success; handled input/output failures exit 2 with diagnostics on stderr. See the how-to for expected outputs and their limits.
 
 ## Local smoke checks
 

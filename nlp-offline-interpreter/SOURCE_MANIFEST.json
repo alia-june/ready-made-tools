@@ -1,6 +1,6 @@
 {
   "schema": "ready-made-tools-source-manifest/1",
-  "status": "LOCAL_CANDIDATE_NOT_PUBLISHED",
+  "status": "PUBLIC_REVIEW_CANDIDATE_UNMERGED",
   "source_repository": "alia-june/xOSG-prototype",
   "source_commit": "e1ea86c0f05359bacccbea19c8e1e140b80c0ea8",
   "upstream_implementation_license": "MIT OR Apache-2.0; named files only",
@@ -80,8 +80,13 @@
   ],
   "new_materials": [
     {
+      "path": "HOW_TO.md",
+      "sha256": "12b9b07216bcd3fe4d30b63c7849ff8e8a8acacba122133717a313355abe92a3",
+      "license": "root MIT; newly authored packaging"
+    },
+    {
       "path": "README.md",
-      "sha256": "d81a621093d68ddeadd2ec68d9ad60c7cea8188812b9e1806d8804d2b4a069b0",
+      "sha256": "2b0fa9069efaedd655161107b60a8438e17455328cc6d8e4d9d2d7ae78834dc3",
       "license": "root MIT; newly authored packaging"
     },
     {

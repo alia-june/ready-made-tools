@@ -26,6 +26,15 @@ Each package keeps its own documentation, tests and operating boundary. Start wi
 
 These are source-only kits, with upstream development homes and file-level source manifests. See each package's license section before reuse. They add no installer, registry distribution or production admission.
 
+### Start a source-kit walkthrough
+
+| Your goal | Working directory | First command | Walkthrough |
+| --- | --- | --- | --- |
+| Inspect a declared construction | `code-lexigraph/` | `python -B -m code_lexigraph examples/minimal.bundle.json` | [Bundle, generated source, trace and refusal examples](code-lexigraph/HOW_TO.md) |
+| Analyze text structure | `nlp-offline-interpreter/` | Expose `src/` on the module path, then run `python -B -m nlp_offline_interpreter --basic "Open the sample notes."` | [PowerShell/Bash setup, JSON fields and unparsed requests](nlp-offline-interpreter/HOW_TO.md) |
+
+From the repository root, enter the chosen package folder first (`Set-Location .\code-lexigraph` or `Set-Location .\nlp-offline-interpreter` in PowerShell). Both source kits use the Python standard library; no Pillow dependency is needed for them. The interpreter requires Python 3.11+. Its standalone suite-integration check is expected to exit 4; its basic mode remains available. Consult the package guides for response excerpts and exit-code meanings.
+
 ## Start with image conversion
 
 From the repository root, enter the image package and install its declared dependency:
