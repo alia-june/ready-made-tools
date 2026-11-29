@@ -1,0 +1,79 @@
+{
+  "schema": "ready-made-tools-source-manifest/1",
+  "status": "LOCAL_CANDIDATE_NOT_PUBLISHED",
+  "source_repository": "alia-june/xOSG-prototype",
+  "source_commit": "e1ea86c0f05359bacccbea19c8e1e140b80c0ea8",
+  "upstream_implementation_license": "MIT OR Apache-2.0; named files only",
+  "imported_files": [
+    {
+      "source_repository": "alia-june/xOSG-prototype",
+      "source_commit": "e1ea86c0f05359bacccbea19c8e1e140b80c0ea8",
+      "source_path": "LICENSES/Apache-2.0.txt",
+      "target_path": "LICENSES/Apache-2.0.txt",
+      "git_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "source_repository": "alia-june/xOSG-prototype",
+      "source_commit": "e1ea86c0f05359bacccbea19c8e1e140b80c0ea8",
+      "source_path": "LICENSES/MIT.txt",
+      "target_path": "LICENSES/MIT.txt",
+      "git_blob_sha": "8f4ac0d8efcfd392adc7ddd14b047307912b5e32",
+      "sha256": "31addc3e5f278d64050bba9c708750d55650ac5b7801b74e40fa2ee3cf2f9d5b",
+      "bytes": 1066
+    },
+    {
+      "source_repository": "alia-june/xOSG-prototype",
+      "source_commit": "e1ea86c0f05359bacccbea19c8e1e140b80c0ea8",
+      "source_path": "code-lexigraph/code_lexigraph/__init__.py",
+      "target_path": "code_lexigraph/__init__.py",
+      "git_blob_sha": "1dc7b71bdb9d33a5c05838e5454cd9b96438bec3",
+      "sha256": "2572aadfce0f0a24ef2ecce0a21afe041776ec2329a0cb3677e437af7558a488",
+      "bytes": 180
+    },
+    {
+      "source_repository": "alia-june/xOSG-prototype",
+      "source_commit": "e1ea86c0f05359bacccbea19c8e1e140b80c0ea8",
+      "source_path": "code-lexigraph/code_lexigraph/__main__.py",
+      "target_path": "code_lexigraph/__main__.py",
+      "git_blob_sha": "d128f3cf752b4d3bb6c1cb8b7fda0010a6476367",
+      "sha256": "e6f5e35a4d96c0270951779a8ed518912d5cc7f39fea0fc59cd9a74573ab9d6b",
+      "bytes": 2266
+    },
+    {
+      "source_repository": "alia-june/xOSG-prototype",
+      "source_commit": "e1ea86c0f05359bacccbea19c8e1e140b80c0ea8",
+      "source_path": "code-lexigraph/code_lexigraph/rehydration.py",
+      "target_path": "code_lexigraph/rehydration.py",
+      "git_blob_sha": "6fde3746ce6ef3d7cf0eba5948f434616473dabe",
+      "sha256": "59a1221a9d7ae2a76afa690b56375efe112c52814b6dde03e9380b171b6b763c",
+      "bytes": 8541
+    }
+  ],
+  "new_materials": [
+    {
+      "path": "examples/minimal.bundle.json",
+      "sha256": "307fb9177762fbbec884f4a54cb09fa3398c1859f70176719b94be0df9d3ba56",
+      "license": "root MIT; newly authored packaging"
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "150c7289cd906ee4bbb742566972aa681ab32d516b0817539102e2bf7b2d90c2",
+      "license": "root MIT; newly authored packaging"
+    },
+    {
+      "path": "README.md",
+      "sha256": "0ee8b3601b495fdacad23b525d51c6c6d3d71e5d1afbe7f788b8b6afe7c415f0",
+      "license": "root MIT; newly authored packaging"
+    },
+    {
+      "path": "smoke_check.py",
+      "sha256": "b841f95513c490baa2bf62dac99e63d2cc2cf2c25ff2c3ea421d3249103eb9bc",
+      "license": "root MIT; newly authored packaging"
+    }
+  ],
+  "self_hash": "Excluded to avoid recursive hash; intake inventory hashes the complete manifest",
+  "canonical_development": "upstream repository; no upstream changes",
+  "historical_notice": "Preserved verbatim where supplied; actual copy pin is source_commit"
+}

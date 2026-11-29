@@ -17,6 +17,15 @@ A separate Lattice adapter prepares image-tool requests in a documented ingress 
 
 Each package keeps its own documentation, tests and operating boundary. Start with the [image tools guide](image-data-transformation-tools/README.md) or the [adapter guide](lattice-image-data-adapter/README.md).
 
+## Proposed source kits
+
+| Kit | Purpose and boundary |
+| --- | --- |
+| [Code-Lexigraph](code-lexigraph/README.md) | Fixed L01 construction of Python, a contract and trace from a declared bundle; generated code is not executed or qualified. |
+| [NLP Offline Interpreter](nlp-offline-interpreter/README.md) | Standalone generic interpretation core and basic structural text analysis; no command execution or bundled suite integration. |
+
+These are source-only kits, with upstream development homes and file-level source manifests. See each package's license section before reuse. They add no installer, registry distribution or production admission.
+
 ## Start with image conversion
 
 From the repository root, enter the image package and install its declared dependency:
@@ -88,4 +97,4 @@ The supplied suites use local fixtures; the image tests use temporary images. Th
 
 ## License
 
-Repository contents are available under the [MIT License](LICENSE).
+Existing image tools, the Lattice adapter and newly authored packaging materials use the root [MIT License](LICENSE). Imported Code-Lexigraph and NLP Offline Interpreter implementation files retain their upstream **MIT OR Apache-2.0** option and notices. See the [Code-Lexigraph license scope](code-lexigraph/README.md#source-and-licenses) and [NLP interpreter license scope](nlp-offline-interpreter/README.md#source-and-licenses).
