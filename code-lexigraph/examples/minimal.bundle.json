@@ -1,0 +1,118 @@
+{
+  "format": "code-lexigraph-rehydration/0.1",
+  "profile": "L01",
+  "graph": {
+    "format": "code-lexigraph-example/0.1",
+    "nodes": [
+      {
+        "id": "K01",
+        "kind": "contract",
+        "profile": "L01",
+        "requirements": [
+          "R01"
+        ],
+        "permitted_categories": []
+      },
+      {
+        "id": "M01",
+        "kind": "method",
+        "profile": "L01",
+        "text": "Parse into a separate working value and return the original caller text; construction only, not execution qualification."
+      },
+      {
+        "id": "R01",
+        "kind": "commitment",
+        "text": "The synthetic function does not assign to the caller text parameter."
+      },
+      {
+        "id": "C01",
+        "kind": "code"
+      }
+    ],
+    "edges": [],
+    "relation_meanings": {}
+  },
+  "bindings": {
+    "survivor": {
+      "status": "selected",
+      "representation": "caller_json_text",
+      "parameter": "source_text"
+    },
+    "boundary": {
+      "status": "selected",
+      "value": "system_entry_to_return"
+    },
+    "working": {
+      "status": "selected",
+      "representation": "parsed_json_tree"
+    }
+  },
+  "module": [
+    {
+      "id": "I01",
+      "op": "import",
+      "name": "json"
+    },
+    {
+      "id": "F01",
+      "op": "function",
+      "name": "inspect_sample",
+      "parameters": [
+        {
+          "binding": "survivor.parameter"
+        }
+      ],
+      "body": [
+        {
+          "id": "A01",
+          "op": "assign",
+          "name": "working",
+          "value": [
+            "call",
+            [
+              "attr",
+              [
+                "name",
+                "json"
+              ],
+              "loads"
+            ],
+            [
+              [
+                "bound",
+                "survivor.parameter"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "T01",
+          "op": "return",
+          "value": [
+            "bound",
+            "survivor.parameter"
+          ]
+        }
+      ]
+    }
+  ],
+  "construction_links": [
+    {
+      "blueprint": "F01",
+      "code": "C01",
+      "meanings": [
+        "K01",
+        "M01",
+        "R01"
+      ]
+    }
+  ],
+  "supporting_declarations": [
+    {
+      "blueprint": "I01",
+      "supports": [
+        "C01"
+      ]
+    }
+  ]
+}

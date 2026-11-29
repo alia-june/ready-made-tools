@@ -17,6 +17,24 @@ A separate Lattice adapter prepares image-tool requests in a documented ingress 
 
 Each package keeps its own documentation, tests and operating boundary. Start with the [image tools guide](image-data-transformation-tools/README.md) or the [adapter guide](lattice-image-data-adapter/README.md).
 
+## Proposed source kits
+
+| Kit | Purpose and boundary |
+| --- | --- |
+| [Code-Lexigraph](code-lexigraph/README.md) | Fixed L01 construction of Python, a contract and trace from a declared bundle; generated code is not executed or qualified. |
+| [NLP Offline Interpreter](nlp-offline-interpreter/README.md) | Standalone generic interpretation core and basic structural text analysis; no command execution or bundled suite integration. |
+
+These are source-only kits, with upstream development homes and file-level source manifests. See each package's license section before reuse. They add no installer, registry distribution or production admission.
+
+### Start a source-kit walkthrough
+
+| Your goal | Working directory | First command | Walkthrough |
+| --- | --- | --- | --- |
+| Inspect a declared construction | `code-lexigraph/` | `python -B -m code_lexigraph examples/minimal.bundle.json` | [Bundle, generated source, trace and refusal examples](code-lexigraph/HOW_TO.md) |
+| Analyze text structure | `nlp-offline-interpreter/` | Expose `src/` on the module path, then run `python -B -m nlp_offline_interpreter --basic "Open the sample notes."` | [PowerShell/Bash setup, JSON fields and unparsed requests](nlp-offline-interpreter/HOW_TO.md) |
+
+From the repository root, enter the chosen package folder first (`Set-Location .\code-lexigraph` or `Set-Location .\nlp-offline-interpreter` in PowerShell). Both source kits use the Python standard library; no Pillow dependency is needed for them. The interpreter requires Python 3.11+. Its standalone suite-integration check is expected to exit 4; its basic mode remains available. Consult the package guides for response excerpts and exit-code meanings.
+
 ## Start with image conversion
 
 From the repository root, enter the image package and install its declared dependency:
@@ -88,4 +106,4 @@ The supplied suites use local fixtures; the image tests use temporary images. Th
 
 ## License
 
-Repository contents are available under the [MIT License](LICENSE).
+Existing image tools, the Lattice adapter and newly authored packaging materials use the root [MIT License](LICENSE). Imported Code-Lexigraph and NLP Offline Interpreter implementation files retain their upstream **MIT OR Apache-2.0** option and notices. See the [Code-Lexigraph license scope](code-lexigraph/README.md#source-and-licenses) and [NLP interpreter license scope](nlp-offline-interpreter/README.md#source-and-licenses).
