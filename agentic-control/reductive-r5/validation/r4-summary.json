@@ -1,0 +1,25 @@
+{
+  "profile": "AC-REDUCTIVE-R4",
+  "tranches": [
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79
+  ],
+  "r4_tests": 41,
+  "reductive_total": 167,
+  "elementary": 53,
+  "total": 220,
+  "failures": 0,
+  "skips": 0,
+  "known_limit_cases": 8,
+  "initial_fixture_failure": "mock scope corrected",
+  "full_v019_rerun": false,
+  "production": "LOCKED",
+  "publication": false,
+  "external_effects": false
+}

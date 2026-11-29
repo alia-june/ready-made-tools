@@ -1,0 +1,46 @@
+test_budget_denial (test_custodian.CustodyTests.test_budget_denial) ... ok
+test_candidate_advances_after_final_snapshot (test_custodian.CustodyTests.test_candidate_advances_after_final_snapshot) ... ok
+test_candidate_rollback (test_custodian.CustodyTests.test_candidate_rollback) ... ok
+test_concurrent_commit (test_custodian.CustodyTests.test_concurrent_commit) ... ok
+test_concurrent_stage (test_custodian.CustodyTests.test_concurrent_stage) ... ok
+test_denial_terminal (test_custodian.CustodyTests.test_denial_terminal) ... ok
+test_direct_candidate_write_no_r3_effect (test_custodian.CustodyTests.test_direct_candidate_write_no_r3_effect) ... ok
+test_effect_and_budget (test_custodian.CustodyTests.test_effect_and_budget) ... ok
+test_exact_pending (test_custodian.CustodyTests.test_exact_pending) ... ok
+test_expiry (test_custodian.CustodyTests.test_expiry) ... ok
+test_forged_approval (test_custodian.CustodyTests.test_forged_approval) ... ok
+test_holder_rollback (test_custodian.CustodyTests.test_holder_rollback) ... ok
+test_known_duplicate_provisioning (test_custodian.CustodyTests.test_known_duplicate_provisioning) ... ok
+test_known_joint_rollback (test_custodian.CustodyTests.test_known_joint_rollback) ... ok
+test_loss_after_custody_commit (test_custodian.CustodyTests.test_loss_after_custody_commit) ... ok
+test_loss_before_custody_commit (test_custodian.CustodyTests.test_loss_before_custody_commit) ... ok
+test_lost_candidate_ack (test_custodian.CustodyTests.test_lost_candidate_ack) ... ok
+test_malformed_no_pending (test_custodian.CustodyTests.test_malformed_no_pending) ... ok
+test_no_prepare_no_commit (test_custodian.CustodyTests.test_no_prepare_no_commit) ... ok
+test_no_prepare_no_recovery (test_custodian.CustodyTests.test_no_prepare_no_recovery) ... ok
+test_no_removed_capabilities (test_custodian.CustodyTests.test_no_removed_capabilities) ... ok
+test_oracle_failure (test_custodian.CustodyTests.test_oracle_failure) ... ok
+test_process_death_after_custody_commit (test_custodian.CustodyTests.test_process_death_after_custody_commit) ... ok
+test_process_death_before_candidate (test_custodian.CustodyTests.test_process_death_before_candidate) ... ok
+test_process_death_between_commits (test_custodian.CustodyTests.test_process_death_between_commits) ... ok
+test_receipt_absent (test_custodian.CustodyTests.test_receipt_absent) ... ok
+test_receipt_idempotency (test_custodian.CustodyTests.test_receipt_idempotency) ... ok
+test_recovery_after_expiry_is_historical (test_custodian.CustodyTests.test_recovery_after_expiry_is_historical) ... ok
+test_recovery_no_dispatch (test_custodian.CustodyTests.test_recovery_no_dispatch) ... ok
+test_reopen_pending (test_custodian.CustodyTests.test_reopen_pending) ... ok
+test_replay_conflict (test_custodian.CustodyTests.test_replay_conflict) ... ok
+test_same_root_exclusive (test_custodian.CustodyTests.test_same_root_exclusive) ... ok
+test_signed_invalid_receipt (test_custodian.CustodyTests.test_signed_invalid_receipt) ... ok
+test_stage_conflict (test_custodian.CustodyTests.test_stage_conflict) ... ok
+test_stage_idempotent (test_custodian.CustodyTests.test_stage_idempotent) ... ok
+test_stage_is_not_effect (test_custodian.CustodyTests.test_stage_is_not_effect) ... ok
+test_tampered_pending (test_custodian.CustodyTests.test_tampered_pending) ... ok
+test_tampered_receipt (test_custodian.CustodyTests.test_tampered_receipt) ... ok
+test_unavailable_candidate (test_custodian.CustodyTests.test_unavailable_candidate) ... ok
+test_wrong_candidate_history (test_custodian.CustodyTests.test_wrong_candidate_history) ... ok
+test_wrong_config (test_custodian.CustodyTests.test_wrong_config) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 2.514s
+
+OK

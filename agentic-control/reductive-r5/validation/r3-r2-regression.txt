@@ -1,0 +1,45 @@
+test_actual_snapshot_rollback (test_anchored.Tests.test_actual_snapshot_rollback) ... ok
+test_all_role_pairs (test_anchored.Tests.test_all_role_pairs) ... ok
+test_bad_pins (test_anchored.Tests.test_bad_pins) ... ok
+test_blocked_absorbing (test_anchored.Tests.test_blocked_absorbing) ... ok
+test_checkpoint_advance_forged (test_anchored.Tests.test_checkpoint_advance_forged) ... ok
+test_concurrent_competing_requests (test_anchored.Tests.test_concurrent_competing_requests) ... ok
+test_concurrent_provision_one_root (test_anchored.Tests.test_concurrent_provision_one_root) ... ok
+test_concurrent_same_checkpoint (test_anchored.Tests.test_concurrent_same_checkpoint) ... ok
+test_conflicting_payload (test_anchored.Tests.test_conflicting_payload) ... ok
+test_cross_instance_approval (test_anchored.Tests.test_cross_instance_approval) ... ok
+test_cross_profile_differential (test_anchored.Tests.test_cross_profile_differential) ... ok
+test_exact_pin_success (test_anchored.Tests.test_exact_pin_success) ... ok
+test_expiry_before_commit (test_anchored.Tests.test_expiry_before_commit) ... ok
+test_fault_every_predicate (test_anchored.Tests.test_fault_every_predicate) ... ok
+test_fault_every_stage (test_anchored.Tests.test_fault_every_stage) ... ok
+test_idempotent_retry_after_expiry (test_anchored.Tests.test_idempotent_retry_after_expiry) ... ok
+test_invalid_approval_not_consumed (test_anchored.Tests.test_invalid_approval_not_consumed) ... ok
+test_known_duplicate_root (test_anchored.Tests.test_known_duplicate_root) ... ok
+test_known_joint_rollback (test_anchored.Tests.test_known_joint_rollback) ... ok
+test_legacy_writer_cannot_open_r2_ledger (test_anchored.Tests.test_legacy_writer_cannot_open_r2_ledger) ... ok
+test_malformed_packets (test_anchored.Tests.test_malformed_packets) ... ok
+test_missing_and_forged_reports (test_anchored.Tests.test_missing_and_forged_reports) ... ok
+test_model_comparison (test_anchored.Tests.test_model_comparison) ... ok
+test_no_legacy_capabilities (test_anchored.Tests.test_no_legacy_capabilities) ... ok
+test_nonpass_outcomes (test_anchored.Tests.test_nonpass_outcomes) ... ok
+test_oracle_catches_faulty_admission (test_anchored.Tests.test_oracle_catches_faulty_admission) ... ok
+test_oracle_disagreement (test_anchored.Tests.test_oracle_disagreement) ... ok
+test_oracle_invalid_signed_history (test_anchored.Tests.test_oracle_invalid_signed_history) ... ok
+test_oracle_unavailable (test_anchored.Tests.test_oracle_unavailable) ... ok
+test_process_faults (test_anchored.Tests.test_process_faults) ... ok
+test_provision_single_root (test_anchored.Tests.test_provision_single_root) ... ok
+test_r1_approval_domain (test_anchored.Tests.test_r1_approval_domain) ... ok
+test_recover_denial (test_anchored.Tests.test_recover_denial) ... ok
+test_recovery_multiple_extensions (test_anchored.Tests.test_recovery_multiple_extensions) ... ok
+test_recovery_no_extension (test_anchored.Tests.test_recovery_no_extension) ... ok
+test_recovery_read_only (test_anchored.Tests.test_recovery_read_only) ... ok
+test_recovery_wrong_request (test_anchored.Tests.test_recovery_wrong_request) ... ok
+test_stale_pin (test_anchored.Tests.test_stale_pin) ... ok
+test_tail_deletion_with_retained_pin (test_anchored.Tests.test_tail_deletion_with_retained_pin) ... ok
+test_truth_table (test_anchored.Tests.test_truth_table) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 10.511s
+
+OK

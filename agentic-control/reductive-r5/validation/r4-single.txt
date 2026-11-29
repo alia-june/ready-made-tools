@@ -1,0 +1,48 @@
+test_absorbing_denial (test_single.R4Tests.test_absorbing_denial) ... ok
+test_all_binary_vectors (test_single.R4Tests.test_all_binary_vectors) ... ok
+test_bad_approval (test_single.R4Tests.test_bad_approval) ... ok
+test_checkpoint_missing_or_wrong (test_single.R4Tests.test_checkpoint_missing_or_wrong) ... ok
+test_clock_rollback (test_single.R4Tests.test_clock_rollback) ... ok
+test_concurrent_competing_requests (test_single.R4Tests.test_concurrent_competing_requests) ... ok
+test_concurrent_same_checkpoint (test_single.R4Tests.test_concurrent_same_checkpoint) ... ok
+test_conflict (test_single.R4Tests.test_conflict) ... ok
+test_cross_instance (test_single.R4Tests.test_cross_instance) ... ok
+test_differential_r1_r2_r3_r4 (test_single.R4Tests.test_differential_r1_r2_r3_r4) ... ok
+test_evaluator_failure (test_single.R4Tests.test_evaluator_failure) ... ok
+test_exact_recovery_readonly (test_single.R4Tests.test_exact_recovery_readonly) ... ok
+test_expiry_before_commit (test_single.R4Tests.test_expiry_before_commit) ... ok
+test_forged_reports (test_single.R4Tests.test_forged_reports) ... ok
+test_idempotency_after_expiry (test_single.R4Tests.test_idempotency_after_expiry) ... ok
+test_key_alias (test_single.R4Tests.test_key_alias) ... ok
+test_known_duplicate_identity (test_single.R4Tests.test_known_duplicate_identity) ... ok
+test_known_joint_rollback (test_single.R4Tests.test_known_joint_rollback) ... ok
+test_legacy_protocol_rejected (test_single.R4Tests.test_legacy_protocol_rejected) ... ok
+test_malformed_fuzz (test_single.R4Tests.test_malformed_fuzz) ... ok
+test_missing_reports (test_single.R4Tests.test_missing_reports) ... ok
+test_no_candidate_db_or_mutation_routes (test_single.R4Tests.test_no_candidate_db_or_mutation_routes) ... ok
+test_no_recovery_without_row (test_single.R4Tests.test_no_recovery_without_row) ... ok
+test_nonpass_vectors (test_single.R4Tests.test_nonpass_vectors) ... ok
+test_oracle_failure (test_single.R4Tests.test_oracle_failure) ... ok
+test_oracle_failure_after_insert (test_single.R4Tests.test_oracle_failure_after_insert) ... ok
+test_oracle_pre_sign_reject (test_single.R4Tests.test_oracle_pre_sign_reject) ... ok
+test_process_termination (test_single.R4Tests.test_process_termination) ... /usr/lib/python3.13/multiprocessing/popen_fork.py:67: DeprecationWarning: This process (pid=3064) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+ok
+test_proposal_field_mutations (test_single.R4Tests.test_proposal_field_mutations) ... ok
+test_proposal_not_request (test_single.R4Tests.test_proposal_not_request) ... ok
+test_provision_race (test_single.R4Tests.test_provision_race) ... ok
+test_pure_determinism (test_single.R4Tests.test_pure_determinism) ... ok
+test_pure_import_surface (test_single.R4Tests.test_pure_import_surface) ... ok
+test_rollback_with_current_checkpoint (test_single.R4Tests.test_rollback_with_current_checkpoint) ... ok
+test_scope_budget_and_expired (test_single.R4Tests.test_scope_budget_and_expired) ... ok
+test_signing_failure (test_single.R4Tests.test_signing_failure) ... ok
+test_snapshot_restore (test_single.R4Tests.test_snapshot_restore) ... ok
+test_stale_checkpoint (test_single.R4Tests.test_stale_checkpoint) ... ok
+test_success_and_budget (test_single.R4Tests.test_success_and_budget) ... ok
+test_unsigned_oracle_prediction (test_single.R4Tests.test_unsigned_oracle_prediction) ... ok
+test_wrong_recovery (test_single.R4Tests.test_wrong_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 2.540s
+
+OK

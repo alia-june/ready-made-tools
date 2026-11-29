@@ -1,0 +1,9 @@
+test_finding_witness_operator_key_reuse (test_hammer.Hammer.test_finding_witness_operator_key_reuse) ... ok
+test_finding_witness_registry_key_reuse (test_hammer.Hammer.test_finding_witness_registry_key_reuse) ... ok
+test_finding_predecessor_change_after_validation (test_hammer.Hammer.test_finding_predecessor_change_after_validation) ... ok
+test_finding_predecessor_change_before_effect_commit (test_hammer.Hammer.test_finding_predecessor_change_before_effect_commit) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.430s
+
+OK

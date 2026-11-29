@@ -1,0 +1,1 @@
+{'states': 27, 'edges': 783, 'operations': 29}
