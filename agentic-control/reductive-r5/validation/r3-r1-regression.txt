@@ -1,0 +1,833 @@
+test_alias_on_reopen (test_reduced.Tests.test_alias_on_reopen) ... ok
+test_all_role_key_pairs (test_reduced.Tests.test_all_role_key_pairs) ... ok
+test_bad_signature_matrix (test_reduced.Tests.test_bad_signature_matrix) ... ok
+test_budget_absorbing (test_reduced.Tests.test_budget_absorbing) ... ok
+test_canonical_retry (test_reduced.Tests.test_canonical_retry) ... ok
+test_clock_error (test_reduced.Tests.test_clock_error) ... ok
+test_clock_rollback (test_reduced.Tests.test_clock_rollback) ... ok
+test_concurrent_budget (test_reduced.Tests.test_concurrent_budget) ... ok
+test_concurrent_same_identity (test_reduced.Tests.test_concurrent_same_identity) ... ok
+test_configuration_no_dynamic_surface (test_reduced.Tests.test_configuration_no_dynamic_surface) ... ok
+test_cross_action_report (test_reduced.Tests.test_cross_action_report) ... ok
+test_cross_role_report (test_reduced.Tests.test_cross_role_report) ... ok
+test_duplicate_json (test_reduced.Tests.test_duplicate_json) ... ok
+test_effect_even_signed_pass (test_reduced.Tests.test_effect_even_signed_pass) ... ok
+test_exhaustive_pass_fail_combinations (test_reduced.Tests.test_exhaustive_pass_fail_combinations) ... ok
+test_expired (test_reduced.Tests.test_expired) ... ok
+test_expiry_before_commit (test_reduced.Tests.test_expiry_before_commit) ... ok
+test_expiry_during_evaluation (test_reduced.Tests.test_expiry_during_evaluation) ... ok
+test_fault_before_commit_matrix (test_reduced.Tests.test_fault_before_commit_matrix) ... ok
+test_fault_in_each_predicate (test_reduced.Tests.test_fault_in_each_predicate) ... ok
+test_future (test_reduced.Tests.test_future) ... ok
+test_historical_tamper (test_reduced.Tests.test_historical_tamper) ... ok
+test_idempotent_reopen_expiry (test_reduced.Tests.test_idempotent_reopen_expiry) ... ok
+test_known_limit_duplicate_provision (test_reduced.Tests.test_known_limit_duplicate_provision) ... ok
+test_known_limit_tail_deletion (test_reduced.Tests.test_known_limit_tail_deletion) ... ok
+test_lost_ack (test_reduced.Tests.test_lost_ack) ... ok
+test_malformed_fuzz (test_reduced.Tests.test_malformed_fuzz) ... ok
+test_missing_report_matrix (test_reduced.Tests.test_missing_report_matrix) ... ok
+test_missing_roles (test_reduced.Tests.test_missing_roles) ... ok
+test_mutating_source_input_no_effect (test_reduced.Tests.test_mutating_source_input_no_effect) ... ok
+test_no_approval (test_reduced.Tests.test_no_approval) ... ok
+test_nonpass_matrix (test_reduced.Tests.test_nonpass_matrix) ... ok
+test_oversized (test_reduced.Tests.test_oversized) ... ok
+test_payload_conflict (test_reduced.Tests.test_payload_conflict) ... ok
+test_process_death_after_commit (test_reduced.Tests.test_process_death_after_commit) ... ok
+test_process_death_before_commit (test_reduced.Tests.test_process_death_before_commit) ... ok
+test_report_conflict_after_success (test_reduced.Tests.test_report_conflict_after_success) ... [research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+[research-workspace]/reduced.py:92: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  db.execute('INSERT INTO meta VALUES(?)',(pin,)); db.commit()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_resigned_bad_history (test_reduced.Tests.test_resigned_bad_history) ... ok
+test_scope_even_signed_pass (test_reduced.Tests.test_scope_even_signed_pass) ... ok
+test_state_machine_model (test_reduced.Tests.test_state_machine_model) ... /usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at [address]>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_success_and_receipt (test_reduced.Tests.test_success_and_receipt) ... ok
+test_terminal_blocked_no_repair_same_id (test_reduced.Tests.test_terminal_blocked_no_repair_same_id) ... ok
+test_wrong_approval_config (test_reduced.Tests.test_wrong_approval_config) ... ok
+test_wrong_pin (test_reduced.Tests.test_wrong_pin) ... ok
+test_wrong_witness (test_reduced.Tests.test_wrong_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 5.516s
+
+OK

@@ -1,0 +1,24 @@
+{
+  "profile": "R3",
+  "tranches": [
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "passing": {
+    "R3": 41,
+    "R2": 40,
+    "R1": 45,
+    "v019-elementary": 53
+  },
+  "total": 179,
+  "known_rollback_duplicate_demonstrations": 6,
+  "full_v019_rerun": false,
+  "production": "LOCKED",
+  "external_execution": false,
+  "publication": false,
+  "r1_resource_warnings": true
+}

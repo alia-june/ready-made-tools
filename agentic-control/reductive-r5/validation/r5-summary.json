@@ -1,0 +1,42 @@
+{
+  "profile": "AC-REDUCTIVE-R5",
+  "tranches": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+  ],
+  "python": "3.13.5",
+  "cryptography": "46.0.4",
+  "observed_passes": {
+    "R1": 45,
+    "R2": 40,
+    "R3": 41,
+    "R4": 41,
+    "R5": 42,
+    "v019_elementary": 53
+  },
+  "total_distinct_observed_passes": 262,
+  "r5_new_limit_demonstrations": 4,
+  "prior_limit_demonstrations": 8,
+  "cumulative_run_completed": false,
+  "cumulative_timeout_seconds": 200,
+  "inherited_reductive_case_statuses_complete": true,
+  "r5_final_run_completed": true,
+  "elementary_run_completed": true,
+  "full_v019_rerun": false,
+  "model": {
+    "states": 27,
+    "edges": 783,
+    "operations": 29
+  },
+  "production": "LOCKED",
+  "publication": false,
+  "external_effects": false
+}

@@ -1,0 +1,49 @@
+test_all_binary_vectors (test_trustroot.R5Tests.test_all_binary_vectors) ... ok
+test_caller_cannot_backdate_denial (test_trustroot.R5Tests.test_caller_cannot_backdate_denial) ... ok
+test_clock_rollback (test_trustroot.R5Tests.test_clock_rollback) ... ok
+test_concurrent_distinct (test_trustroot.R5Tests.test_concurrent_distinct) ... ok
+test_concurrent_identical (test_trustroot.R5Tests.test_concurrent_identical) ... ok
+test_concurrent_registration_conflict (test_trustroot.R5Tests.test_concurrent_registration_conflict) ... ok
+test_conflicting_identity (test_trustroot.R5Tests.test_conflicting_identity) ... ok
+test_cross_authority_key_alias (test_trustroot.R5Tests.test_cross_authority_key_alias) ... ok
+test_distinct_second_authority (test_trustroot.R5Tests.test_distinct_second_authority) ... ok
+test_expired_at_root (test_trustroot.R5Tests.test_expired_at_root) ... ok
+test_expired_before_commit (test_trustroot.R5Tests.test_expired_before_commit) ... ok
+test_future_observation (test_trustroot.R5Tests.test_future_observation) ... ok
+test_instance_conflict (test_trustroot.R5Tests.test_instance_conflict) ... ok
+test_limit_fabricated_root_view (test_trustroot.R5Tests.test_limit_fabricated_root_view) ... ok
+test_limit_receipt_origin_not_root_bound (test_trustroot.R5Tests.test_limit_receipt_origin_not_root_bound) ... ok
+test_limit_root_clone (test_trustroot.R5Tests.test_limit_root_clone) ... ok
+test_limit_root_rollback (test_trustroot.R5Tests.test_limit_root_rollback) ... ok
+test_malformed_packets (test_trustroot.R5Tests.test_malformed_packets) ... ok
+test_missing_witness (test_trustroot.R5Tests.test_missing_witness) ... ok
+test_model_exhaustive (test_trustroot.R5Tests.test_model_exhaustive) ... ok
+test_namespace_conflict (test_trustroot.R5Tests.test_namespace_conflict) ... ok
+test_nonpass_vectors (test_trustroot.R5Tests.test_nonpass_vectors) ... ok
+test_oracle_unavailable (test_trustroot.R5Tests.test_oracle_unavailable) ... ok
+test_post_insert_oracle_failure (test_trustroot.R5Tests.test_post_insert_oracle_failure) ... ok
+test_process_exit_after_commit (test_trustroot.R5Tests.test_process_exit_after_commit) ... /usr/lib/python3.13/multiprocessing/popen_fork.py:67: DeprecationWarning: This process (pid=1077) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+ok
+test_process_exit_before_commit (test_trustroot.R5Tests.test_process_exit_before_commit) ... ok
+test_r4_differential (test_trustroot.R5Tests.test_r4_differential) ... ok
+test_registrar_alias (test_trustroot.R5Tests.test_registrar_alias) ... ok
+test_registration_bad_signature (test_trustroot.R5Tests.test_registration_bad_signature) ... ok
+test_registration_retry (test_trustroot.R5Tests.test_registration_retry) ... ok
+test_registration_role_aliases (test_trustroot.R5Tests.test_registration_role_aliases) ... ok
+test_registration_wrong_root (test_trustroot.R5Tests.test_registration_wrong_root) ... ok
+test_reopen_and_lookup (test_trustroot.R5Tests.test_reopen_and_lookup) ... ok
+test_retry_from_stale_client (test_trustroot.R5Tests.test_retry_from_stale_client) ... ok
+test_root_time_rebinds_proposal (test_trustroot.R5Tests.test_root_time_rebinds_proposal) ... ok
+test_root_unavailable (test_trustroot.R5Tests.test_root_unavailable) ... ok
+test_stale_observation (test_trustroot.R5Tests.test_stale_observation) ... ok
+test_stale_proposal (test_trustroot.R5Tests.test_stale_proposal) ... ok
+test_success (test_trustroot.R5Tests.test_success) ... ok
+test_unregistered (test_trustroot.R5Tests.test_unregistered) ... ok
+test_wrong_evaluator_before_sign (test_trustroot.R5Tests.test_wrong_evaluator_before_sign) ... ok
+test_wrong_root_pin (test_trustroot.R5Tests.test_wrong_root_pin) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 3.954s
+
+OK

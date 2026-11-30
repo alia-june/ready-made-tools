@@ -1,0 +1,20 @@
+{
+  "profile": "AC-REDUCTIVE-R2",
+  "python": "3.13.5",
+  "cryptography": "46.0.4",
+  "suites": {
+    "R2": 40,
+    "R1": 45,
+    "v0.19 elementary": 53
+  },
+  "total": 138,
+  "failed": 0,
+  "known_limit_demonstrations": {
+    "R2": 2,
+    "R1": 2
+  },
+  "full_v019_regression": false,
+  "production_gate": "LOCKED",
+  "publication": false,
+  "operator_review": "PENDING"
+}
