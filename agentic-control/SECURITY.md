@@ -1,5 +1,7 @@
 # Security status — v0.19 (tranche 55)
 
+> **External sandbox required for v0.19.** Run this experimental code only inside a separately enforced, disposable sandbox. Its internal checks do not provide isolation. Do not provide real credentials, personal data, production resources, or access to real external effects.
+
 **HIGH-RISK RESEARCH PROTOTYPE — PRODUCTION RELEASE HOLD.**
 
 This repository is a source-review candidate, not a production security control or a deployed service. Use only synthetic inputs and mock effects in an isolated disposable environment. Do not place real credentials, personal data, production workloads or irreversible external operations behind these controls. A signed receipt is not proof of correctness; a passing test may deliberately reproduce a vulnerability.

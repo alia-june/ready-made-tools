@@ -1,5 +1,7 @@
 # Agentic Control
 
+> **External sandbox required for v0.19.** Run this experimental code only inside a separately enforced, disposable sandbox. Its internal checks do not provide isolation. Do not provide real credentials, personal data, production resources, or access to real external effects.
+
 **Sentinel-mediated agent governance · v0.19 · construction frozen at tranche 55**
 
 > [!CAUTION]
