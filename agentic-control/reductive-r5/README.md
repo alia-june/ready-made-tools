@@ -29,6 +29,10 @@ Client view is read-only; accept is a single transactional compare-and-append. A
 
 Copyability boundary: two replicas of identical root state, code, input and private keys can produce identical decisions. Local deterministic logic cannot distinguish them without a non-copyable or externally coordinated fact. The two local guarantees are therefore conditional, not proofs of global uniqueness or rollback resistance.
 
+## Detailed how-to
+
+The [extensive R5 guide](HOWTO.md) walks through synthetic registration, a complete client/root session, recorded denials, replay, uncertain outcomes, state custody, model exploration, and troubleshooting. The [v0.19 guide](../HOWTO.md) covers the separate frozen witness track.
+
 ## Reproduce
 
 Use a disposable isolated environment, Python 3.13 and pinned dependency in requirements.txt. From this directory:

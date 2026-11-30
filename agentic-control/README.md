@@ -61,6 +61,10 @@ The original post-freeze assurance run reported:
 
 These are historical execution results retained in [assurance/validation](assurance/validation/). Earlier coverage reports reflect earlier runs, not the latest result. Passing defect-reproduction tests confirm vulnerabilities exist. Passing tests do not prove security, arbitrary natural-language intent equivalence, real-effect completion or host-wide enforcement. The public packaging pass checks integrity and source preservation; it does not claim a new full regression run.
 
+## Detailed how-to
+
+The [extensive v0.19 guide](HOWTO.md) covers environment preparation, checksums, a synthetic mock operation, restrictions, final-witness fixtures, assurance results, troubleshooting, and experiment closure. For the separate root-owned simulator, use the [R5 guide](reductive-r5/HOWTO.md).
+
 ## Reproduce locally
 
 Use a disposable, isolated test environment. Recorded environment: Python 3.13.5 and pinned `cryptography==46.0.4`. Create a virtual environment and install the dependency from a trusted package source. From the repository root (POSIX shell):
