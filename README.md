@@ -1,5 +1,13 @@
 # Ready-made Tools
 
+## Test your metal — Autistic Agentic Control
+
+Research toward a **closed, secure, idiosyncratic environment** for agentic control: explicit authority, mandatory sentinel evidence, constrained state transitions, and auditable local mock effects.
+
+[Explore Reductive R5](https://github.com/alia-june/ready-made-tools/tree/research/agentic-control-v0.19/agentic-control/reductive-r5) · [Read the security findings](https://github.com/alia-june/ready-made-tools/blob/research/agentic-control-v0.19/agentic-control/reductive-r5/SECURITY.md)
+
+Experimental research, currently staged for review. The local simulator retains open rollback, cloning, transport-authentication, and receipt-origin limitations.
+
 Small, locally runnable Python tools for creating image derivatives, processing conversion batches, and applying constrained metadata changes. JSON requests and receipts make the utilities usable from scripts and reviewed automation workflows. Generated manifests record file hashes and processing details so outputs remain traceable to their inputs.
 
 A separate Lattice adapter prepares image-tool requests in a documented ingress shape. Its results are prepared contracts; execution requires a separately supplied and verified runtime.
