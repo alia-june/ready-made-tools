@@ -1,0 +1,30 @@
+test_uid_services (test_external_anchor.AnchorDomainTests.test_uid_services) ... ok
+test_anchor_key_reuse (test_external_anchor.AnchorTests.test_anchor_key_reuse) ... ok
+test_anchor_rollback (test_external_anchor.AnchorTests.test_anchor_rollback) ... ok
+test_bound_preflight (test_external_anchor.AnchorTests.test_bound_preflight) ... ok
+test_concurrent_append (test_external_anchor.AnchorTests.test_concurrent_append) ... ok
+test_direct_legacy_not_anchored (test_external_anchor.AnchorTests.test_direct_legacy_not_anchored) ... ok
+test_forged_journal_signature (test_external_anchor.AnchorTests.test_forged_journal_signature) ... ok
+test_forged_operator_decision (test_external_anchor.AnchorTests.test_forged_operator_decision) ... ok
+test_full_effect (test_external_anchor.AnchorTests.test_full_effect) ... ok
+test_genesis_pin (test_external_anchor.AnchorTests.test_genesis_pin) ... ok
+test_interruption_quarantine (test_external_anchor.AnchorTests.test_interruption_quarantine) ... ok
+test_joint_rollback_known_limit (test_external_anchor.AnchorTests.test_joint_rollback_known_limit) ... ok
+test_local_rollback (test_external_anchor.AnchorTests.test_local_rollback) ... ok
+test_lost_ack (test_external_anchor.AnchorTests.test_lost_ack) ... ok
+test_missing_anchor (test_external_anchor.AnchorTests.test_missing_anchor) ... ok
+test_replayed_entry (test_external_anchor.AnchorTests.test_replayed_entry) ... ok
+test_replayed_response (test_external_anchor.AnchorTests.test_replayed_response) ... ok
+test_role (test_external_anchor.AnchorTests.test_role) ... ok
+test_signed_invalid_transition (test_external_anchor.AnchorTests.test_signed_invalid_transition) ... ok
+test_stage_abort (test_external_anchor.AnchorTests.test_stage_abort) ... ok
+test_stale_signed_decision (test_external_anchor.AnchorTests.test_stale_signed_decision) ... ok
+test_unavailable_before_write (test_external_anchor.AnchorTests.test_unavailable_before_write) ... ok
+test_wrong_anchor_id (test_external_anchor.AnchorTests.test_wrong_anchor_id) ... ok
+test_wrong_anchor_key (test_external_anchor.AnchorTests.test_wrong_anchor_key) ... ok
+test_wrong_receipt (test_external_anchor.AnchorTests.test_wrong_receipt) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 8.730s
+
+OK

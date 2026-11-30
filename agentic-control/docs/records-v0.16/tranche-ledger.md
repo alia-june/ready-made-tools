@@ -1,0 +1,34 @@
+# Tranche ledger — v0.11
+
+| Tranche | Output | Evidence | Status |
+|---|---|---|---|
+| 1 baseline audit | v0.10 integrity and scope review | SHA256SUMS verified | Complete |
+| 2 construction | continuity.py, gate-owned mock state | implementation and specification | Complete |
+| 3 validation | test_continuity.py, five current suite logs | 28 new + 139 inherited assertions passed | Complete for stated scope; 93 deferred |
+| 4 consolidation | records/, README, development ledger, manifest | packaged documentation and checksums | Complete at package creation |
+
+No production or publication clearance. Known-limit and untested properties remain open.
+
+## v0.12 update
+
+5 recovery state machine: implemented; 6 signed retirement: implemented; 7 independent witness: partial (offline component only); 8 causal ticket: implemented within reference, independent time unresolved; 9 fault/adversarial tests: 30 new + 167 inherited pass, 93 deferred; 10 all registers updated, predecessor retained. No production release.
+
+
+## v0.13 update
+
+11 mandatory witness: implemented and UID-tested; 12 cross-domain recovery: partial, exact signed reconciliation and quarantine tested but no witnessed prepare/exclusive recovery; 13 branch repair deferred; 14 legacy exclusion partial (witness-owned ledger, no host confinement); 15 adversarial validation 26 new + 197 inherited cases passed, 93 deferred; 16 all records updated and package integrity verified at packaging.
+
+
+## v0.14 update
+
+17 partial archive only; 18 reference stage before protected effect; 19 reference exclusive signed decisions; 20 reference historical replay with optional prefix; 21 27 new tests passed; 22 records and packaging. No local synchronization or new UID topology.
+
+
+## v0.15 update
+
+23 authenticated separate journal/anchor UID service (tested); 24 mandatory exact checkpoint and receipt verification (implemented); 25 branch resumption (deferred); 26 local/anchor coordination (partial; quarantine, no repair); 27 25 new and 266 inherited passing cases (77 older deferred); 28 all current registers updated, predecessor snapshot retained.
+
+
+## v0.16 update
+
+29 resumption semantics specified; 30 resumption kernel deferred; 31 exact-entry reconciliation implemented in-process; 32 off-host trust architecture specified only; 33 315 completed-suite passes including 24 new; 34 records consolidated.

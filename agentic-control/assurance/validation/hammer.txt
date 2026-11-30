@@ -1,0 +1,21 @@
+test_16_contending_requests (__main__.Hammer.test_16_contending_requests) ... ok
+test_budget_exhaustion_preserves_witness (__main__.Hammer.test_budget_exhaustion_preserves_witness) ... ok
+test_expired_epoch_transition_at_witness (__main__.Hammer.test_expired_epoch_transition_at_witness) ... ok
+test_expiry_inside_witness_transaction (__main__.Hammer.test_expiry_inside_witness_transaction) ... ok
+test_finding_predecessor_change_after_validation (__main__.Hammer.test_finding_predecessor_change_after_validation) ... ok
+test_finding_predecessor_change_before_effect_commit (__main__.Hammer.test_finding_predecessor_change_before_effect_commit) ... ok
+test_finding_witness_operator_key_reuse (__main__.Hammer.test_finding_witness_operator_key_reuse) ... ok
+test_finding_witness_registry_key_reuse (__main__.Hammer.test_finding_witness_registry_key_reuse) ... ok
+test_malformed_request_no_mutation (__main__.Hammer.test_malformed_request_no_mutation) ... ok
+test_oversized_bundle (__main__.Hammer.test_oversized_bundle) ... ok
+test_randomized_signed_requests (__main__.Hammer.test_randomized_signed_requests) ... ok
+test_resigned_invalid_receipts (__main__.Hammer.test_resigned_invalid_receipts) ... ok
+test_signature_bit_flips (__main__.Hammer.test_signature_bit_flips) ... ok
+test_signed_request_field_mutations (__main__.Hammer.test_signed_request_field_mutations) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.775s
+
+OK
+  RESIGNED_INVALID_RECEIPTS=64
+  MUTATION_CASES=42

@@ -1,0 +1,3 @@
+# v0.13 regression accounting
+
+26/26 online witness, 53/53 kernel, 25/25 durability, 24/24 judgment, 37/37 verification, 28/28 continuity, 30/30 recovery. All executed with AC_RUN_UID_TESTS=1 on disposable Linux. 223 current passing cases; 316 cumulative; 93 inherited cases (isolation 25, anchored 29, domains 16, trust 23) not rerun. Logs are preserved. One new known-limit test demonstrates joint rollback acceptance; inherited known-limit tests are not prevention. POSIX fork emitted a multithreaded-process deprecation warning; crash fixture passed. No full all-domain fixture, power-loss proof, general confinement or production verification.

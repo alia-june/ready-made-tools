@@ -1,0 +1,39 @@
+test_approval_before_ticket (test_recovery.RecoveryTests.test_approval_before_ticket) ... ok
+test_candidate_judgment_not_undone (test_recovery.RecoveryTests.test_candidate_judgment_not_undone) ... ok
+test_concurrent_recover (test_recovery.RecoveryTests.test_concurrent_recover) ... ok
+test_controller_recovery_denied (test_recovery.RecoveryTests.test_controller_recovery_denied) ... ok
+test_expired_command (test_recovery.RecoveryTests.test_expired_command) ... ok
+test_expired_ticket_replaced (test_recovery.RecoveryTests.test_expired_ticket_replaced) ... ok
+test_forged_recovery (test_recovery.RecoveryTests.test_forged_recovery) ... ok
+test_live_recovery_denied (test_recovery.RecoveryTests.test_live_recovery_denied) ... ok
+test_lost_ack (test_recovery.RecoveryTests.test_lost_ack) ... ok
+test_meta_tamper (test_recovery.RecoveryTests.test_meta_tamper) ... ok
+test_no_effect_claim (test_recovery.RecoveryTests.test_no_effect_claim) ... ok
+test_no_second_ticket (test_recovery.RecoveryTests.test_no_second_ticket) ... ok
+test_no_ticket (test_recovery.RecoveryTests.test_no_ticket) ... ok
+test_normal (test_recovery.RecoveryTests.test_normal) ... ok
+test_process_crash_after_recovery_commit (test_recovery.RecoveryTests.test_process_crash_after_recovery_commit) ... [workspace]/agentic-control-sentinel-kernel-v0.16/tests/test_recovery.py:137: DeprecationWarning: This process (pid=[redacted]) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid=os.fork()
+ok
+test_process_crash_before_recovery_commit (test_recovery.RecoveryTests.test_process_crash_before_recovery_commit) ... [workspace]/agentic-control-sentinel-kernel-v0.16/tests/test_recovery.py:127: DeprecationWarning: This process (pid=[redacted]) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid=os.fork()
+ok
+test_recover_expired (test_recovery.RecoveryTests.test_recover_expired) ... ok
+test_recovery_rollback (test_recovery.RecoveryTests.test_recovery_rollback) ... ok
+test_replay (test_recovery.RecoveryTests.test_replay) ... ok
+test_ticket_action_substitution (test_recovery.RecoveryTests.test_ticket_action_substitution) ... ok
+test_witness_each_revision (test_recovery.RecoveryTests.test_witness_each_revision) ... ok
+test_witness_joint_rollback_limit (test_recovery.RecoveryTests.test_witness_joint_rollback_limit) ... ok
+test_witness_offline_limit (test_recovery.RecoveryTests.test_witness_offline_limit) ... ok
+test_witness_rollback (test_recovery.RecoveryTests.test_witness_rollback) ... ok
+test_witness_same_revision_fork (test_recovery.RecoveryTests.test_witness_same_revision_fork) ... ok
+test_witness_skipped_revision (test_recovery.RecoveryTests.test_witness_skipped_revision) ... ok
+test_wrong_metadata (test_recovery.RecoveryTests.test_wrong_metadata) ... ok
+test_wrong_state (test_recovery.RecoveryTests.test_wrong_state) ... ok
+test_wrong_ticket (test_recovery.RecoveryTests.test_wrong_ticket) ... ok
+test_wrong_tx (test_recovery.RecoveryTests.test_wrong_tx) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.570s
+
+OK

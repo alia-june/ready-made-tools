@@ -1,0 +1,29 @@
+test_anchor_rollback (test_reconcile.ReconciliationTests.test_anchor_rollback) ... ok
+test_anchor_unavailable (test_reconcile.ReconciliationTests.test_anchor_unavailable) ... ok
+test_binding_mutations (test_reconcile.ReconciliationTests.test_binding_mutations) ... ok
+test_concurrent_advance (test_reconcile.ReconciliationTests.test_concurrent_advance) ... ok
+test_expired_original_decision (test_reconcile.ReconciliationTests.test_expired_original_decision) ... ok
+test_full_effect (test_reconcile.ReconciliationTests.test_full_effect) ... ok
+test_invalid_signed_entry (test_reconcile.ReconciliationTests.test_invalid_signed_entry) ... ok
+test_joint_rollback_known_limit (test_reconcile.ReconciliationTests.test_joint_rollback_known_limit) ... ok
+test_local_fault_after_commit (test_reconcile.ReconciliationTests.test_local_fault_after_commit) ... ok
+test_local_fault_before_commit (test_reconcile.ReconciliationTests.test_local_fault_before_commit) ... ok
+test_local_rollback (test_reconcile.ReconciliationTests.test_local_rollback) ... ok
+test_lost_ack (test_reconcile.ReconciliationTests.test_lost_ack) ... ok
+test_missing_approval (test_reconcile.ReconciliationTests.test_missing_approval) ... ok
+test_multi_entry_gap (test_reconcile.ReconciliationTests.test_multi_entry_gap) ... ok
+test_no_more_local_writes (test_reconcile.ReconciliationTests.test_no_more_local_writes) ... ok
+test_receipt (test_reconcile.ReconciliationTests.test_receipt) ... ok
+test_reconcile_stage (test_reconcile.ReconciliationTests.test_reconcile_stage) ... ok
+test_reopen_pending (test_reconcile.ReconciliationTests.test_reopen_pending) ... ok
+test_replay (test_reconcile.ReconciliationTests.test_replay) ... ok
+test_resigned_late_acceptance (test_reconcile.ReconciliationTests.test_resigned_late_acceptance) ... ok
+test_tampered_receipt (test_reconcile.ReconciliationTests.test_tampered_receipt) ... ok
+test_unsigned_legacy_append (test_reconcile.ReconciliationTests.test_unsigned_legacy_append) ... ok
+test_wrong_role (test_reconcile.ReconciliationTests.test_wrong_role) ... ok
+test_wrong_signer (test_reconcile.ReconciliationTests.test_wrong_signer) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.353s
+
+OK

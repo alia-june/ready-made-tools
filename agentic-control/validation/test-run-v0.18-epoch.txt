@@ -1,0 +1,41 @@
+test_aborted_ticket_replay (test_epoch.EpochTests.test_aborted_ticket_replay) ... ok
+test_after_commit_fault (test_epoch.EpochTests.test_after_commit_fault) ... ok
+test_before_commit_fault (test_epoch.EpochTests.test_before_commit_fault) ... ok
+test_budget_increase (test_epoch.EpochTests.test_budget_increase) ... ok
+test_committed_budget (test_epoch.EpochTests.test_committed_budget) ... ok
+test_concurrent_accept (test_epoch.EpochTests.test_concurrent_accept) ... ok
+test_cross_epoch_challenge_replay (test_epoch.EpochTests.test_cross_epoch_challenge_replay) ... ok
+test_cross_epoch_replay (test_epoch.EpochTests.test_cross_epoch_replay) ... ok
+test_deployment_reuse (test_epoch.EpochTests.test_deployment_reuse) ... ok
+test_empty_continuation (test_epoch.EpochTests.test_empty_continuation) ... ok
+test_epoch_skip (test_epoch.EpochTests.test_epoch_skip) ... ok
+test_exact_extension (test_epoch.EpochTests.test_exact_extension) ... ok
+test_expired_transition (test_epoch.EpochTests.test_expired_transition) ... ok
+test_expiry_during_verification (test_epoch.EpochTests.test_expiry_during_verification) ... ok
+test_forged_commit_binding (test_epoch.EpochTests.test_forged_commit_binding) ... ok
+test_legacy_advance_blocks (test_epoch.EpochTests.test_legacy_advance_blocks) ... ok
+test_missing_source (test_epoch.EpochTests.test_missing_source) ... ok
+test_multiple_successor_known_limit (test_epoch.EpochTests.test_multiple_successor_known_limit) ... ok
+test_pending_blocks (test_epoch.EpochTests.test_pending_blocks) ... ok
+test_pin_mismatch (test_epoch.EpochTests.test_pin_mismatch) ... ok
+test_policy_expand (test_epoch.EpochTests.test_policy_expand) ... ok
+test_policy_tighten (test_epoch.EpochTests.test_policy_tighten) ... ok
+test_retired_archived_branch (test_epoch.EpochTests.test_retired_archived_branch) ... ok
+test_retired_replay (test_epoch.EpochTests.test_retired_replay) ... ok
+test_rollback_with_retained_head (test_epoch.EpochTests.test_rollback_with_retained_head) ... ok
+test_source_joint_rollback_against_pin (test_epoch.EpochTests.test_source_joint_rollback_against_pin) ... ok
+test_source_key_reuse (test_epoch.EpochTests.test_source_key_reuse) ... ok
+test_stage_blocks (test_epoch.EpochTests.test_stage_blocks) ... ok
+test_stale_pin (test_epoch.EpochTests.test_stale_pin) ... ok
+test_summary_substitution (test_epoch.EpochTests.test_summary_substitution) ... ok
+test_tail_rollback_known_limit (test_epoch.EpochTests.test_tail_rollback_known_limit) ... ok
+test_tamper (test_epoch.EpochTests.test_tamper) ... ok
+test_ticket_blocks (test_epoch.EpochTests.test_ticket_blocks) ... ok
+test_unarchived_retired_reserve (test_epoch.EpochTests.test_unarchived_retired_reserve) ... ok
+test_wrong_commit_signer (test_epoch.EpochTests.test_wrong_commit_signer) ... ok
+test_wrong_signer (test_epoch.EpochTests.test_wrong_signer) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 7.762s
+
+OK

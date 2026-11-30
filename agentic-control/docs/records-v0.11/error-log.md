@@ -1,0 +1,23 @@
+# Current error and obligation register
+
+Earlier errors remain archived with version-qualified identifiers in the development ledger. The following groups reconcile status without overwriting historical IDs.
+
+| ID | Status | Issue / next evidence |
+|---|---|---|
+| V11-E01 | Open, demonstrated | Joint gate/judgment rollback accepted; independent retained anchor required. |
+| V11-E02 | Open | Legacy paths callable; no universal execution interceptor, no external effect authority. |
+| V11-E03 | Open | Expired or inconsistent pending can permanently strand store; signed recovery design. |
+| V11-E04 | Open | Signed timestamps do not prove causal ordering; gate challenge and trusted time absent. |
+| V11-E05 | Open | Full replay, 64 KiB IPC cap, 32 MiB API bound; retention, quotas and replay tombstones pending. |
+| V11-E06 | Open | Gate owner can replace its own history/effect ledger; independent attestation required. |
+| V11-E07 | Partial | Separate gate UID tested; full separate judgment/sentinel/gate topology not exercised together. |
+| V11-E08 | Open | Final clock sample precedes commit; exception faults only; new path process crash/power loss untested. |
+| V11-E09 | Open | 93 inherited cases not rerun; no full cumulative validation claim. |
+| V11-E10 | Open | Static config; key rotation, proof of possession, policy revision history. |
+| V11-E11 | Open | Canonical schemas, resource alias resolution, independent external evidence, completion proof. |
+| V11-E12 | Open | Public UI hard-coded semantic negatives, non-atomic staging; separate remediation. |
+| V11-E13 | Open | License, release review, Windows deployment, dependency/build attestation. |
+| V11-E14 | Partial | OS key ownership established in narrow UID fixture; host/root compromise and full confinement unaddressed. |
+| V11-E15 | Open | Sentinel availability at finalization not independently established; no continuous supervision. |
+
+No failed final test assertions in current runs. A known-limit test documents an accepted attack, not mitigation. Earlier open errors are not automatically closed by a new candidate.

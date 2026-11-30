@@ -1,0 +1,16 @@
+{
+  "scope": "sanitized research review packaging only",
+  "original_archive_integrity": "verified",
+  "python_files_byte_identical": 36,
+  "python_ast_parse": "PASS",
+  "private_register_files_omitted": 40,
+  "log_files_sanitized": 17,
+  "targeted_scan_matches": 0,
+  "scan_limit": "pattern-based; no guarantee of anonymity or absence of secrets",
+  "new_regression_run": false,
+  "open_release_blockers": [
+    "H55-E01",
+    "H55-E02"
+  ],
+  "production_release": "HOLD"
+}

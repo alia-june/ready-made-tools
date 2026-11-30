@@ -1,0 +1,30 @@
+test_cancel_fault_rolls_back_refund (test_durable.DurableTests.test_cancel_fault_rolls_back_refund) ... ok
+test_cancel_once (test_durable.DurableTests.test_cancel_once) ... ok
+test_checksum_corruption_blocks (test_durable.DurableTests.test_checksum_corruption_blocks) ... ok
+test_clock_failure_reconciliation (test_durable.DurableTests.test_clock_failure_reconciliation) ... ok
+test_concurrent_dispatch_cancel (test_durable.DurableTests.test_concurrent_dispatch_cancel) ... ok
+test_concurrent_handles_commit (test_durable.DurableTests.test_concurrent_handles_commit) ... ok
+test_concurrent_process_dispatch (test_durable.DurableTests.test_concurrent_process_dispatch) ... ok
+test_dispatch_ack_loss (test_durable.DurableTests.test_dispatch_ack_loss) ... ok
+test_dispatch_failure_before_commit (test_durable.DurableTests.test_dispatch_failure_before_commit) ... ok
+test_exception_after_commit (test_durable.DurableTests.test_exception_after_commit) ... ok
+test_exception_before_commit (test_durable.DurableTests.test_exception_before_commit) ... ok
+test_expiry_refund (test_durable.DurableTests.test_expiry_refund) ... ok
+test_header_corruption_blocks (test_durable.DurableTests.test_header_corruption_blocks) ... ok
+test_no_implicit_create_or_overwrite (test_durable.DurableTests.test_no_implicit_create_or_overwrite) ... ok
+test_policy_durable (test_durable.DurableTests.test_policy_durable) ... ok
+test_process_death_after_commit (test_durable.DurableTests.test_process_death_after_commit) ... ok
+test_process_death_before_commit (test_durable.DurableTests.test_process_death_before_commit) ... ok
+test_random_lifecycle_conservation (test_durable.DurableTests.test_random_lifecycle_conservation) ... ok
+test_recover_preserves_effects_and_invalidates_pending (test_durable.DurableTests.test_recover_preserves_effects_and_invalidates_pending) ... ok
+test_reopen_attempt_reports (test_durable.DurableTests.test_reopen_attempt_reports) ... ok
+test_reopen_dispatch_replay (test_durable.DurableTests.test_reopen_dispatch_replay) ... ok
+test_rollback_clock (test_durable.DurableTests.test_rollback_clock) ... ok
+test_stop_refund_once (test_durable.DurableTests.test_stop_refund_once) ... ok
+test_version_mismatch_blocks (test_durable.DurableTests.test_version_mismatch_blocks) ... ok
+test_wrong_target_no_refund (test_durable.DurableTests.test_wrong_target_no_refund) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 4.644s
+
+OK

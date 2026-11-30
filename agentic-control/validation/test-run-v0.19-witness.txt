@@ -1,0 +1,25 @@
+test_after_commit (test_final_witness.CutoffTests.test_after_commit) ... ok
+test_authority_rollback (test_final_witness.CutoffTests.test_authority_rollback) ... ok
+test_before_commit (test_final_witness.CutoffTests.test_before_commit) ... ok
+test_concurrent (test_final_witness.CutoffTests.test_concurrent) ... ok
+test_direct_candidate_not_effect (test_final_witness.CutoffTests.test_direct_candidate_not_effect) ... ok
+test_empty (test_final_witness.CutoffTests.test_empty) ... ok
+test_exact_recovery (test_final_witness.CutoffTests.test_exact_recovery) ... ok
+test_expired_original (test_final_witness.CutoffTests.test_expired_original) ... ok
+test_forged_request (test_final_witness.CutoffTests.test_forged_request) ... ok
+test_full (test_final_witness.CutoffTests.test_full) ... ok
+test_gap (test_final_witness.CutoffTests.test_gap) ... ok
+test_joint_rollback_known_limit (test_final_witness.CutoffTests.test_joint_rollback_known_limit) ... ok
+test_missing_store (test_final_witness.CutoffTests.test_missing_store) ... ok
+test_nonce (test_final_witness.CutoffTests.test_nonce) ... ok
+test_pinned_other_authority (test_final_witness.CutoffTests.test_pinned_other_authority) ... ok
+test_reopen (test_final_witness.CutoffTests.test_reopen) ... ok
+test_replay (test_final_witness.CutoffTests.test_replay) ... ok
+test_tampered_export (test_final_witness.CutoffTests.test_tampered_export) ... ok
+test_witness_rollback (test_final_witness.CutoffTests.test_witness_rollback) ... ok
+test_wrong_witness (test_final_witness.CutoffTests.test_wrong_witness) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.532s
+
+OK

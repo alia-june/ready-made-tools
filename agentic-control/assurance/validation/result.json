@@ -1,0 +1,24 @@
+{
+  "construction_tranche": 55,
+  "source_modified": false,
+  "frozen_regression": {
+    "total": 479,
+    "pass": 479,
+    "fail": 0,
+    "skip": 0,
+    "exit": 0
+  },
+  "hammer": {
+    "total": 14,
+    "behavior_checks": 10,
+    "defect_reproductions": 4,
+    "mutation_trials": 1642,
+    "exit": 0
+  },
+  "open_release_blockers": [
+    "H55-E01",
+    "H55-E02"
+  ],
+  "release": "HOLD",
+  "production_gate": "LOCKED"
+}

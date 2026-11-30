@@ -1,0 +1,6 @@
+test_actual_worker_exit (test_isolated.IsolatedTests.test_actual_worker_exit) ... ERROR
+test_body_mutation (test_isolated.IsolatedTests.test_body_mutation) ... ok
+test_build_substitution (test_isolated.IsolatedTests.test_build_substitution) ... ok
+test_coverage (test_isolated.IsolatedTests.test_coverage) ... ok
+test_cross_attempt (test_isolated.IsolatedTests.test_cross_attempt) ... ok
+test_expired_binding (test_isolated.IsolatedTests.test_expired_binding) ... 

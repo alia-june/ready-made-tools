@@ -1,0 +1,33 @@
+test_clock_rollback (test_continuity.ContinuityTests.test_clock_rollback) ... ok
+test_concurrent_finalize (test_continuity.ContinuityTests.test_concurrent_finalize) ... ok
+test_event_before_prepare (test_continuity.ContinuityTests.test_event_before_prepare) ... ok
+test_expired_finalize (test_continuity.ContinuityTests.test_expired_finalize) ... ok
+test_expired_prepare (test_continuity.ContinuityTests.test_expired_prepare) ... ok
+test_fault_before_commit (test_continuity.ContinuityTests.test_fault_before_commit) ... ok
+test_forged_approval (test_continuity.ContinuityTests.test_forged_approval) ... ok
+test_joint_rollback_known_limit (test_continuity.ContinuityTests.test_joint_rollback_known_limit) ... ok
+test_judgment_rollback (test_continuity.ContinuityTests.test_judgment_rollback) ... ok
+test_lifecycle (test_continuity.ContinuityTests.test_lifecycle) ... ok
+test_lost_ack (test_continuity.ContinuityTests.test_lost_ack) ... ok
+test_missing_event (test_continuity.ContinuityTests.test_missing_event) ... ok
+test_missing_store (test_continuity.ContinuityTests.test_missing_store) ... ok
+test_no_prepare (test_continuity.ContinuityTests.test_no_prepare) ... ok
+test_no_reset (test_continuity.ContinuityTests.test_no_reset) ... ok
+test_pending_blocks (test_continuity.ContinuityTests.test_pending_blocks) ... ok
+test_policy_denial (test_continuity.ContinuityTests.test_policy_denial) ... ok
+test_reopen_pending (test_continuity.ContinuityTests.test_reopen_pending) ... ok
+test_replay (test_continuity.ContinuityTests.test_replay) ... ok
+test_roles (test_continuity.ContinuityTests.test_roles) ... ok
+test_skip_two (test_continuity.ContinuityTests.test_skip_two) ... ok
+test_tamper_effect (test_continuity.ContinuityTests.test_tamper_effect) ... ok
+test_tamper_history (test_continuity.ContinuityTests.test_tamper_history) ... ok
+test_three_transitions (test_continuity.ContinuityTests.test_three_transitions) ... ok
+test_wrong_approval (test_continuity.ContinuityTests.test_wrong_approval) ... ok
+test_wrong_key (test_continuity.ContinuityTests.test_wrong_key) ... ok
+test_wrong_tx (test_continuity.ContinuityTests.test_wrong_tx) ... ok
+test_real_gate (test_continuity.GateDomainTests.test_real_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 5.208s
+
+OK

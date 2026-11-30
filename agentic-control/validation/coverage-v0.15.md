@@ -1,0 +1,5 @@
+# v0.15 regression accounting
+
+Verified baseline v0.14 manifest before work. New suite 25/25 with AC_RUN_UID_TESTS=1 (including one real Linux service integration; other 24 in-process; known joint rollback demonstration). Initial fixture lacked inherited helper methods and then encountered early socket rejection during transmit; corrected test harness to receive rejection before transmitting. Final 25 passed. No service implementation changes for those failures.
+
+Completed inherited suites, run sequentially with UID integration enabled: kernel 53, durable 25, witnessed 27, verification 37, recovery 30, continuity 28, judgment 24, online 26, domains 16 = 266. New + inherited = 291 current passes, 368 cumulative (343 prior +25), 77 deferred (isolated 25, anchored 29, trust 23). No claim of full cumulative validation. Raw logs retained. Joint rollback case asserts vulnerability, not prevention. UID fixture tests stage/commit of a challenge and peer/file restrictions, not the full mock-effect lifecycle; in-process test covers full mock effect.

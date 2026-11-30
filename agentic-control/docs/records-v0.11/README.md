@@ -1,0 +1,9 @@
+> Public review copy: private workflow summaries and internal memory registers are omitted. References to them below are historical. Technical registers remain.
+
+# Current project registers — v0.11
+
+These are current project-only working records, consolidated at the end of tranche 4. Historical records remain in `../docs/development-ledger.md` and earlier design documents; historical error numbers are version-scoped because some were reused. These registers do not claim complete transcript retention or account memory. For executed evidence use `../validation/coverage-v0.11.md` and its raw logs. No records grant authority.
+
+- Operational: notes, todo, agenda, roadmap, error-log, decision-ledger, tranche-ledger.
+- Knowledge: lessons, patterns, anti-patterns, logic, meta-logic, analysis, meta-analysis.
+- Continuity: prompt-history, response-log, durable-memory, system-memory.

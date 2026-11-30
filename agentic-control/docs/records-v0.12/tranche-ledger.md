@@ -1,0 +1,14 @@
+# Tranche ledger — v0.11
+
+| Tranche | Output | Evidence | Status |
+|---|---|---|---|
+| 1 baseline audit | v0.10 integrity and scope review | SHA256SUMS verified | Complete |
+| 2 construction | continuity.py, gate-owned mock state | implementation and specification | Complete |
+| 3 validation | test_continuity.py, five current suite logs | 28 new + 139 inherited assertions passed | Complete for stated scope; 93 deferred |
+| 4 consolidation | records/, README, development ledger, manifest | packaged documentation and checksums | Complete at package creation |
+
+No production or publication clearance. Known-limit and untested properties remain open.
+
+## v0.12 update
+
+5 recovery state machine: implemented; 6 signed retirement: implemented; 7 independent witness: partial (offline component only); 8 causal ticket: implemented within reference, independent time unresolved; 9 fault/adversarial tests: 30 new + 167 inherited pass, 93 deferred; 10 all registers updated, predecessor retained. No production release.

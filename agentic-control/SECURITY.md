@@ -1,6 +1,6 @@
 # Security status — v0.19 (tranche 55)
 
-> **External sandbox required for v0.19.** Run this experimental code only inside a separately enforced, disposable sandbox. Its internal checks do not provide isolation. Do not provide real credentials, personal data, production resources, or access to real external effects.
+> **Use a disposable, isolated environment for v0.19.** Its internal checks do not provide isolation. Use only synthetic inputs and mock effects; do not provide real credentials, personal data, production resources, or access to real external effects.
 
 **HIGH-RISK RESEARCH PROTOTYPE — PRODUCTION RELEASE HOLD.**
 

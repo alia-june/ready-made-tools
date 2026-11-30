@@ -1,0 +1,33 @@
+test_real_gate_witness (test_online.OnlineDomainTests.test_real_gate_witness) ... ok
+test_concurrent (test_online.OnlineTests.test_concurrent) ... ok
+test_dishonest_gate_finalize (test_online.OnlineTests.test_dishonest_gate_finalize) ... ok
+test_evidence_tamper (test_online.OnlineTests.test_evidence_tamper) ... ok
+test_expired_finalization_reconcile (test_online.OnlineTests.test_expired_finalization_reconcile) ... ok
+test_fabricated_signed_successor (test_online.OnlineTests.test_fabricated_signed_successor) ... ok
+test_full (test_online.OnlineTests.test_full) ... ok
+test_interrupted_block (test_online.OnlineTests.test_interrupted_block) ... ok
+test_joint_rollback_limit (test_online.OnlineTests.test_joint_rollback_limit) ... ok
+test_legacy_path_no_effect (test_online.OnlineTests.test_legacy_path_no_effect) ... ok
+test_lost_after_witness_commit (test_online.OnlineTests.test_lost_after_witness_commit) ... ok
+test_missing_witness_store (test_online.OnlineTests.test_missing_witness_store) ... ok
+test_no_reset (test_online.OnlineTests.test_no_reset) ... ok
+test_no_witness (test_online.OnlineTests.test_no_witness) ... ok
+test_process_death_between_commits (test_online.OnlineTests.test_process_death_between_commits) ... [workspace]/agentic-control-sentinel-kernel-v0.12/tests/test_online.py:123: DeprecationWarning: This process (pid=[redacted]) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.client.transport=crash; pid=os.fork()
+ok
+test_reconcile_binding (test_online.OnlineTests.test_reconcile_binding) ... ok
+test_reconcile_forged (test_online.OnlineTests.test_reconcile_forged) ... ok
+test_reconcile_role (test_online.OnlineTests.test_reconcile_role) ... ok
+test_replayed_response (test_online.OnlineTests.test_replayed_response) ... ok
+test_retirement (test_online.OnlineTests.test_retirement) ... ok
+test_rollback (test_online.OnlineTests.test_rollback) ... ok
+test_signed_reconcile (test_online.OnlineTests.test_signed_reconcile) ... ok
+test_stale_before (test_online.OnlineTests.test_stale_before) ... ok
+test_untrusted_role (test_online.OnlineTests.test_untrusted_role) ... ok
+test_witness_rollback (test_online.OnlineTests.test_witness_rollback) ... ok
+test_wrong_key (test_online.OnlineTests.test_wrong_key) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 8.829s
+
+OK

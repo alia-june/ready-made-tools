@@ -1,0 +1,3 @@
+# v0.12 regression accounting
+
+30/30 new recovery tests, 53/53 kernel, 25/25 durability, 24/24 judgment, 37/37 verification, 28/28 continuity (UID-enabled inherited suites). 197 current passing test cases; 290 cumulative; 93 inherited not rerun. See raw v0.12 logs. Two new tests demonstrate limitations (offline witness bypass and joint rollback), not prevention. Inherited known-limit cases retain that classification. Initial 28-case run had four witness errors due to mutation aliasing; fixed and final 30-case run passed. POSIX process exit before/after recovery commit exercised; not hardware power loss. No complete multi-domain recovery fixture, mandatory online witness, or external execution proof.

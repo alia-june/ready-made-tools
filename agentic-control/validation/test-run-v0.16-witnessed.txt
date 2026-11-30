@@ -1,0 +1,32 @@
+test_abort (test_witnessed.WitnessedTests.test_abort) ... ok
+test_after_commit_fault (test_witnessed.WitnessedTests.test_after_commit_fault) ... ok
+test_archive_active_branch (test_witnessed.WitnessedTests.test_archive_active_branch) ... ok
+test_archive_forged (test_witnessed.WitnessedTests.test_archive_forged) ... ok
+test_archive_retired_branch (test_witnessed.WitnessedTests.test_archive_retired_branch) ... ok
+test_archive_wrong_approval (test_witnessed.WitnessedTests.test_archive_wrong_approval) ... ok
+test_before_commit_fault (test_witnessed.WitnessedTests.test_before_commit_fault) ... ok
+test_clock_rollback (test_witnessed.WitnessedTests.test_clock_rollback) ... ok
+test_concurrent_commit (test_witnessed.WitnessedTests.test_concurrent_commit) ... ok
+test_decision_wrong_head (test_witnessed.WitnessedTests.test_decision_wrong_head) ... ok
+test_decision_wrong_subject (test_witnessed.WitnessedTests.test_decision_wrong_subject) ... ok
+test_durable_stage (test_witnessed.WitnessedTests.test_durable_stage) ... ok
+test_expired_commit (test_witnessed.WitnessedTests.test_expired_commit) ... ok
+test_gate_cannot_abort (test_witnessed.WitnessedTests.test_gate_cannot_abort) ... ok
+test_gate_cannot_commit (test_witnessed.WitnessedTests.test_gate_cannot_commit) ... ok
+test_historical_tamper (test_witnessed.WitnessedTests.test_historical_tamper) ... ok
+test_no_stage (test_witnessed.WitnessedTests.test_no_stage) ... ok
+test_no_unsigned_commit (test_witnessed.WitnessedTests.test_no_unsigned_commit) ... ok
+test_pinned_prefix_extension (test_witnessed.WitnessedTests.test_pinned_prefix_extension) ... ok
+test_pinned_tail_rollback (test_witnessed.WitnessedTests.test_pinned_tail_rollback) ... ok
+test_replay_commit (test_witnessed.WitnessedTests.test_replay_commit) ... ok
+test_resigned_bad_history (test_witnessed.WitnessedTests.test_resigned_bad_history) ... ok
+test_second_stage (test_witnessed.WitnessedTests.test_second_stage) ... ok
+test_stage_no_effect (test_witnessed.WitnessedTests.test_stage_no_effect) ... ok
+test_tail_rollback_known_limit (test_witnessed.WitnessedTests.test_tail_rollback_known_limit) ... ok
+test_wrong_before (test_witnessed.WitnessedTests.test_wrong_before) ... ok
+test_wrong_pinned_head (test_witnessed.WitnessedTests.test_wrong_pinned_head) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 1.034s
+
+OK

@@ -1,0 +1,50 @@
+test_16_contending_requests (__main__.Hammer.test_16_contending_requests) ... ok
+test_expiry_inside_witness_transaction (__main__.Hammer.test_expiry_inside_witness_transaction) ... ok
+test_finding_expired_epoch_transition_at_witness (__main__.Hammer.test_finding_expired_epoch_transition_at_witness) ... ERROR
+test_finding_predecessor_change_after_validation (__main__.Hammer.test_finding_predecessor_change_after_validation) ... ERROR
+test_finding_witness_operator_key_reuse (__main__.Hammer.test_finding_witness_operator_key_reuse) ... ok
+test_finding_witness_registry_key_reuse (__main__.Hammer.test_finding_witness_registry_key_reuse) ... ok
+test_malformed_request_no_mutation (__main__.Hammer.test_malformed_request_no_mutation) ... ok
+test_oversized_bundle (__main__.Hammer.test_oversized_bundle) ... ok
+test_signature_bit_flips (__main__.Hammer.test_signature_bit_flips) ... ok
+test_signed_request_field_mutations (__main__.Hammer.test_signed_request_field_mutations) ... ok
+
+======================================================================
+ERROR: test_finding_expired_epoch_transition_at_witness (__main__.Hammer.test_finding_expired_epoch_transition_at_witness)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[workspace]/test_hammer.py", line 23, in test_finding_expired_epoch_transition_at_witness
+    seal=self.fw.advance(bundle,self.request(bundle))
+  File "[workspace]/agentic-control-sentinel-kernel-v0.19/final_witness.py", line 73, in advance
+    if not max(issued,seal['body']['observed'],new['clock'])<=now<deadline: raise Rejected('witness acceptance expired or clock rollback')
+                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+kernel.Rejected: witness acceptance expired or clock rollback
+
+======================================================================
+ERROR: test_finding_predecessor_change_after_validation (__main__.Hammer.test_finding_predecessor_change_after_validation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "[workspace]/test_hammer.py", line 37, in test_finding_predecessor_change_after_validation
+    reply=self.fw.advance(b,self.request(b))
+  File "[workspace]/agentic-control-sentinel-kernel-v0.19/final_witness.py", line 75, in advance
+    if self.fault: self.fault('before_commit')
+                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "[workspace]/test_hammer.py", line 35, in fault
+    p,_=self.propose('challenge'); self.submit(p); self.decide('commit',p)
+        ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "[workspace]/agentic-control-sentinel-kernel-v0.19/tests/test_witnessed.py", line 20, in propose
+    old=self.snapshot(); trans=dict(op=op,nonce=nonce(),**kw); result=self.g.handle(role,trans)['body']['result']; p=dict(id=nonce(),before=snap_hash(old),snapshot=self.snapshot(),transition=trans,effect=result if op=='finalize' else None); return p,result
+                                                                      ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "[workspace]/agentic-control-sentinel-kernel-v0.19/recovery.py", line 72, in handle
+    schema(req,'op nonce action'); a=parse_action(canonical(req['action'])); same(req['action'],asdict(a))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "[workspace]/agentic-control-sentinel-kernel-v0.19/verification.py", line 19, in schema
+    if type(x) is not dict or set(x)!=set(names.split()): raise Rejected('verification schema')
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+kernel.Rejected: verification schema
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.132s
+
+FAILED (errors=2)
+  MUTATION_CASES=42

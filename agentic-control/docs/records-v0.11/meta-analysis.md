@@ -1,0 +1,3 @@
+# Meta-analysis / confidence ledger
+
+High confidence: packaged current test results, manifest verification, exact code boundary and tested UID permissions. Conditional confidence: monotone admission within pinned static policy and gate-owned mock model, with trusted host/clock/config/key. Unestablished: all-host non-bypassability, joint rollback resistance, causal time ordering, external exactly-once effects, comprehensive completion, full cumulative regression. Evidence: raw logs and implementation. Distinguish known-limit test from prevention; preserve partial validation. No external research or production claims.

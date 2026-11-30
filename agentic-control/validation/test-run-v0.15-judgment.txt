@@ -1,0 +1,29 @@
+test_real_service (test_judgment.JudgmentDomainTests.test_real_service) ... ok
+test_action_substitution (test_judgment.JudgmentTests.test_action_substitution) ... ok
+test_before_commit (test_judgment.JudgmentTests.test_before_commit) ... ok
+test_budget (test_judgment.JudgmentTests.test_budget) ... ok
+test_clock_rollback (test_judgment.JudgmentTests.test_clock_rollback) ... ok
+test_concurrent_replay (test_judgment.JudgmentTests.test_concurrent_replay) ... ok
+test_config_substitution (test_judgment.JudgmentTests.test_config_substitution) ... ok
+test_effect (test_judgment.JudgmentTests.test_effect) ... ok
+test_evidence_tamper (test_judgment.JudgmentTests.test_evidence_tamper) ... ok
+test_expired (test_judgment.JudgmentTests.test_expired) ... ok
+test_explicit_no_completion (test_judgment.JudgmentTests.test_explicit_no_completion) ... ok
+test_extra_fields (test_judgment.JudgmentTests.test_extra_fields) ... ok
+test_fabricated_fingerprint (test_judgment.JudgmentTests.test_fabricated_fingerprint) ... ok
+test_forged_operator (test_judgment.JudgmentTests.test_forged_operator) ... ok
+test_head_tamper (test_judgment.JudgmentTests.test_head_tamper) ... ok
+test_lost_ack (test_judgment.JudgmentTests.test_lost_ack) ... ok
+test_missing_sentinel_config (test_judgment.JudgmentTests.test_missing_sentinel_config) ... ok
+test_operator_cannot_override_policy (test_judgment.JudgmentTests.test_operator_cannot_override_policy) ... ok
+test_replay (test_judgment.JudgmentTests.test_replay) ... ok
+test_roles (test_judgment.JudgmentTests.test_roles) ... ok
+test_sentinel_failure_modes (test_judgment.JudgmentTests.test_sentinel_failure_modes) ... ok
+test_stale_head (test_judgment.JudgmentTests.test_stale_head) ... ok
+test_tx_substitution (test_judgment.JudgmentTests.test_tx_substitution) ... ok
+test_unsigned (test_judgment.JudgmentTests.test_unsigned) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 10.019s
+
+OK

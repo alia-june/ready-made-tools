@@ -1,0 +1,5 @@
+# Roadmap
+
+v0.1–0.2 ontology and interfaces; v0.3 deterministic kernel; v0.4 durability; v0.5 evaluator isolation; v0.6 local anchoring; v0.7 Linux security domains; v0.8 trust service; v0.9 independent judgment; v0.10 history verification; v0.11 gate-owned mock continuity (current candidate).
+
+Proposed v0.12 recovery and external witness; subsequent causal evidence and retention, unified guarded execution path, independent completion, integration with draft front end, release assessment. Sequence provisional, not authorization.

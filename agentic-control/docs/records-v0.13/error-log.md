@@ -1,0 +1,32 @@
+# Current error and obligation register
+
+Earlier errors remain archived with version-qualified identifiers in the development ledger. The following groups reconcile status without overwriting historical IDs.
+
+| ID | Status | Issue / next evidence |
+|---|---|---|
+| V11-E01 | Open, demonstrated | Joint gate/judgment rollback accepted; independent retained anchor required. |
+| V11-E02 | Open | Legacy paths callable; no universal execution interceptor, no external effect authority. |
+| V11-E03 | Open | Expired or inconsistent pending can permanently strand store; signed recovery design. |
+| V11-E04 | Open | Signed timestamps do not prove causal ordering; gate challenge and trusted time absent. |
+| V11-E05 | Open | Full replay, 64 KiB IPC cap, 32 MiB API bound; retention, quotas and replay tombstones pending. |
+| V11-E06 | Open | Gate owner can replace its own history/effect ledger; independent attestation required. |
+| V11-E07 | Partial | Separate gate UID tested; full separate judgment/sentinel/gate topology not exercised together. |
+| V11-E08 | Open | Final clock sample precedes commit; exception faults only; new path process crash/power loss untested. |
+| V11-E09 | Open | 93 inherited cases not rerun; no full cumulative validation claim. |
+| V11-E10 | Open | Static config; key rotation, proof of possession, policy revision history. |
+| V11-E11 | Open | Canonical schemas, resource alias resolution, independent external evidence, completion proof. |
+| V11-E12 | Open | Public UI hard-coded semantic negatives, non-atomic staging; separate remediation. |
+| V11-E13 | Open | License, release review, Windows deployment, dependency/build attestation. |
+| V11-E14 | Partial | OS key ownership established in narrow UID fixture; host/root compromise and full confinement unaddressed. |
+| V11-E15 | Open | Sentinel availability at finalization not independently established; no continuous supervision. |
+
+No failed final test assertions in current runs. A known-limit test documents an accepted attack, not mitigation. Earlier open errors are not automatically closed by a new candidate.
+
+## v0.12 update
+
+V12-E01 offline witness not mandatory or independently deployed; V12-E02 joint rollback and dishonest signed checkpoints; V12-E03 retired pending can leave advanced judgment branch stranded; V12-E04 legacy adapter bypass/exclusion; V12-E05 ticket does not prove post-prepare causal order or independent time; V12-E06 4096 tombstone cap and full replay; V12-E07 93 inherited deferred, no new UID recovery fixture/power-loss testing; V12-E08 initial witness alias bug fixed and retested. All previous unresolved obligations retained.
+
+
+## v0.13 update
+
+V13-E01 joint rollback remains demonstrated; V13-E02 abandoned judgment branch unresolved; V13-E03 interruption can strand expired/unavailable evidence, no witnessed prepare; V13-E04 ordinary valid advance still available to compromised gate UID, recovery path not exclusive; V13-E05 combined IPC may exceed bound after local mutation; V13-E06 shared verifier, no trusted external time/atomic deadline; V13-E07 full historical witness-row verification and compaction pending; V13-E08 host-wide legacy exclusion and external effects absent; V13-E09 93 cases deferred, partial topology fixture, fork warning; V13-E10 gate relays receipt body, untrusted consumer must directly verify witness signature. Earlier V12-E01 partially resolved for v0.13 interface only; V12-E02 dishonest signed state tested, joint rollback open.

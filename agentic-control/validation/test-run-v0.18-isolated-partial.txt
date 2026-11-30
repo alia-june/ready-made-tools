@@ -1,0 +1,13 @@
+test_actual_worker_exit (test_isolated.IsolatedTests.test_actual_worker_exit) ... ok
+test_body_mutation (test_isolated.IsolatedTests.test_body_mutation) ... ok
+test_build_substitution (test_isolated.IsolatedTests.test_build_substitution) ... ok
+test_coverage (test_isolated.IsolatedTests.test_coverage) ... ok
+test_cross_attempt (test_isolated.IsolatedTests.test_cross_attempt) ... ok
+test_expired_binding (test_isolated.IsolatedTests.test_expired_binding) ... ok
+test_faulty_authenticated_pass_cannot_override_policy (test_isolated.IsolatedTests.test_faulty_authenticated_pass_cannot_override_policy) ... ok
+test_gate_before_recovery (test_isolated.IsolatedTests.test_gate_before_recovery) ... ok
+test_legacy_adapter_blocked (test_isolated.IsolatedTests.test_legacy_adapter_blocked) ... ok
+test_manifest_pin (test_isolated.IsolatedTests.test_manifest_pin) ... ok
+test_missing_worker_key (test_isolated.IsolatedTests.test_missing_worker_key) ... ok
+test_policy_change_after_report (test_isolated.IsolatedTests.test_policy_change_after_report) ... ok
+test_policy_independent_denial (test_isolated.IsolatedTests.test_policy_independent_denial) ... 

@@ -1,0 +1,36 @@
+test_after_commit (test_fencing.FencingTests.test_after_commit) ... ok
+test_authority_key_reuse (test_fencing.FencingTests.test_authority_key_reuse) ... ok
+test_authority_rollback_known_limit (test_fencing.FencingTests.test_authority_rollback_known_limit) ... ok
+test_before_commit (test_fencing.FencingTests.test_before_commit) ... ok
+test_concurrent_effect (test_fencing.FencingTests.test_concurrent_effect) ... ok
+test_concurrent_selection (test_fencing.FencingTests.test_concurrent_selection) ... ok
+test_duplicate_authority_known_limit (test_fencing.FencingTests.test_duplicate_authority_known_limit) ... ok
+test_duplicate_selection (test_fencing.FencingTests.test_duplicate_selection) ... ok
+test_effect_expires_during_final_verification (test_fencing.FencingTests.test_effect_expires_during_final_verification) ... ok
+test_empty (test_fencing.FencingTests.test_empty) ... ok
+test_expired_record (test_fencing.FencingTests.test_expired_record) ... ok
+test_export_tamper (test_fencing.FencingTests.test_export_tamper) ... ok
+test_export_truncation (test_fencing.FencingTests.test_export_truncation) ... ok
+test_forged_record (test_fencing.FencingTests.test_forged_record) ... ok
+test_forged_select (test_fencing.FencingTests.test_forged_select) ... ok
+test_missing_selection (test_fencing.FencingTests.test_missing_selection) ... ok
+test_missing_store (test_fencing.FencingTests.test_missing_store) ... ok
+test_previous_writer_divergence (test_fencing.FencingTests.test_previous_writer_divergence) ... ok
+test_public_export (test_fencing.FencingTests.test_public_export) ... ok
+test_replay (test_fencing.FencingTests.test_replay) ... ok
+test_resigned_bad_receipt (test_fencing.FencingTests.test_resigned_bad_receipt) ... ok
+test_rollback_against_pin (test_fencing.FencingTests.test_rollback_against_pin) ... ok
+test_select_and_effect (test_fencing.FencingTests.test_select_and_effect) ... ok
+test_selection_expires_during_final_verification (test_fencing.FencingTests.test_selection_expires_during_final_verification) ... ok
+test_selection_expiry (test_fencing.FencingTests.test_selection_expiry) ... ok
+test_selection_fault (test_fencing.FencingTests.test_selection_fault) ... ok
+test_selection_substitution (test_fencing.FencingTests.test_selection_substitution) ... ok
+test_signed_bad_transition (test_fencing.FencingTests.test_signed_bad_transition) ... ok
+test_stale_head (test_fencing.FencingTests.test_stale_head) ... ok
+test_unselected_record (test_fencing.FencingTests.test_unselected_record) ... ok
+test_wrong_fence (test_fencing.FencingTests.test_wrong_fence) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 2.375s
+
+OK

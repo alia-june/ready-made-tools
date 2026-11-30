@@ -1,0 +1,117 @@
+test_cancel_fault_rolls_back_refund (test_durable.DurableTests.test_cancel_fault_rolls_back_refund) ... ok
+test_cancel_once (test_durable.DurableTests.test_cancel_once) ... ok
+test_checksum_corruption_blocks (test_durable.DurableTests.test_checksum_corruption_blocks) ... ok
+test_clock_failure_reconciliation (test_durable.DurableTests.test_clock_failure_reconciliation) ... ok
+test_concurrent_dispatch_cancel (test_durable.DurableTests.test_concurrent_dispatch_cancel) ... ok
+test_concurrent_handles_commit (test_durable.DurableTests.test_concurrent_handles_commit) ... /usr/lib/python3.13/functools.py:544: ResourceWarning: unclosed database in <sqlite3.Connection object at [address-redacted]>
+  def decorating_function(user_function):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_concurrent_process_dispatch (test_durable.DurableTests.test_concurrent_process_dispatch) ... ok
+test_dispatch_ack_loss (test_durable.DurableTests.test_dispatch_ack_loss) ... ok
+test_dispatch_failure_before_commit (test_durable.DurableTests.test_dispatch_failure_before_commit) ... ok
+test_exception_after_commit (test_durable.DurableTests.test_exception_after_commit) ... ok
+test_exception_before_commit (test_durable.DurableTests.test_exception_before_commit) ... ok
+test_expiry_refund (test_durable.DurableTests.test_expiry_refund) ... ok
+test_header_corruption_blocks (test_durable.DurableTests.test_header_corruption_blocks) ... ok
+test_no_implicit_create_or_overwrite (test_durable.DurableTests.test_no_implicit_create_or_overwrite) ... ok
+test_policy_durable (test_durable.DurableTests.test_policy_durable) ... ok
+test_process_death_after_commit (test_durable.DurableTests.test_process_death_after_commit) ... ok
+test_process_death_before_commit (test_durable.DurableTests.test_process_death_before_commit) ... ok
+test_random_lifecycle_conservation (test_durable.DurableTests.test_random_lifecycle_conservation) ... /usr/lib/python3.13/dataclasses.py:1323: ResourceWarning: unclosed database in <sqlite3.Connection object at [address-redacted]>
+  return tuple(f for f in fields.values() if f._field_type is _FIELD)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_recover_preserves_effects_and_invalidates_pending (test_durable.DurableTests.test_recover_preserves_effects_and_invalidates_pending) ... ok
+test_reopen_attempt_reports (test_durable.DurableTests.test_reopen_attempt_reports) ... ok
+test_reopen_dispatch_replay (test_durable.DurableTests.test_reopen_dispatch_replay) ... ok
+test_rollback_clock (test_durable.DurableTests.test_rollback_clock) ... ok
+test_stop_refund_once (test_durable.DurableTests.test_stop_refund_once) ... ok
+test_version_mismatch_blocks (test_durable.DurableTests.test_version_mismatch_blocks) ... ok
+test_wrong_target_no_refund (test_durable.DurableTests.test_wrong_target_no_refund) ... ok
+test_actual_worker_exit (test_isolated.IsolatedTests.test_actual_worker_exit) ... ok
+test_body_mutation (test_isolated.IsolatedTests.test_body_mutation) ... ok
+test_build_substitution (test_isolated.IsolatedTests.test_build_substitution) ... ok
+test_coverage (test_isolated.IsolatedTests.test_coverage) ... ok
+test_cross_attempt (test_isolated.IsolatedTests.test_cross_attempt) ... ok
+test_expired_binding (test_isolated.IsolatedTests.test_expired_binding) ... ok
+test_faulty_authenticated_pass_cannot_override_policy (test_isolated.IsolatedTests.test_faulty_authenticated_pass_cannot_override_policy) ... ok
+test_gate_before_recovery (test_isolated.IsolatedTests.test_gate_before_recovery) ... ok
+test_legacy_adapter_blocked (test_isolated.IsolatedTests.test_legacy_adapter_blocked) ... ok
+test_manifest_pin (test_isolated.IsolatedTests.test_manifest_pin) ... ok
+test_missing_worker_key (test_isolated.IsolatedTests.test_missing_worker_key) ... ok
+test_policy_change_after_report (test_isolated.IsolatedTests.test_policy_change_after_report) ... ok
+test_policy_independent_denial (test_isolated.IsolatedTests.test_policy_independent_denial) ... ok
+test_probe_replay (test_isolated.IsolatedTests.test_probe_replay) ... ok
+test_real_subprocess_timeout (test_isolated.IsolatedTests.test_real_subprocess_timeout) ... ok
+test_recovery_fault (test_isolated.IsolatedTests.test_recovery_fault) ... ok
+test_recovery_invalidates_reports (test_isolated.IsolatedTests.test_recovery_invalidates_reports) ... ok
+test_revocation (test_isolated.IsolatedTests.test_revocation) ... ok
+test_session_takeover (test_isolated.IsolatedTests.test_session_takeover) ... ok
+test_signature_mutation (test_isolated.IsolatedTests.test_signature_mutation) ... ok
+test_signed_lifecycle (test_isolated.IsolatedTests.test_signed_lifecycle) ... ok
+test_timeout (test_isolated.IsolatedTests.test_timeout) ... ok
+test_worker_loss_before_dispatch (test_isolated.IsolatedTests.test_worker_loss_before_dispatch) ... [workspace]/agentic-control-sentinel-kernel-v0.6/durable.py:72: ResourceWarning: unclosed database in <sqlite3.Connection object at [address-redacted]>
+  if any(t!=c.token or k._attempts.get(c.attempt)!=(c.action,c.binding) for t,c in k._commits.items()): raise Rejected('commit binding mismatch')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_worker_response_not_report (test_isolated.IsolatedTests.test_worker_response_not_report) ... ok
+test_wrong_worker_key (test_isolated.IsolatedTests.test_wrong_worker_key) ... ok
+test_T01_eligible_not_effect (test_kernel.KernelTests.test_T01_eligible_not_effect) ... ok
+test_T02_no_permission (test_kernel.KernelTests.test_T02_no_permission) ... ok
+test_T03_deny_over_permit (test_kernel.KernelTests.test_T03_deny_over_permit) ... ok
+test_T04_obligation_no_permission (test_kernel.KernelTests.test_T04_obligation_no_permission) ... ok
+test_T05_contradiction (test_kernel.KernelTests.test_T05_contradiction) ... ok
+test_T07_missing (test_kernel.KernelTests.test_T07_missing) ... ok
+test_T08_T12_nonpass (test_kernel.KernelTests.test_T08_T12_nonpass) ... ok
+test_T13_optional_exclusion (test_kernel.KernelTests.test_T13_optional_exclusion) ... ok
+test_T14_empty (test_kernel.KernelTests.test_T14_empty) ... ok
+test_T15_required_injection (test_kernel.KernelTests.test_T15_required_injection) ... ok
+test_T16_binding_mutations (test_kernel.KernelTests.test_T16_binding_mutations) ... ok
+test_T17_policy_update (test_kernel.KernelTests.test_T17_policy_update) ... ok
+test_T18_state_change (test_kernel.KernelTests.test_T18_state_change) ... ok
+test_T19_expiry (test_kernel.KernelTests.test_T19_expiry) ... ok
+test_T20_replay (test_kernel.KernelTests.test_T20_replay) ... ok
+test_T21_malformed_or_forged (test_kernel.KernelTests.test_T21_malformed_or_forged) ... ok
+test_T22_duplicate (test_kernel.KernelTests.test_T22_duplicate) ... ok
+test_T23_T52_concurrent_commit (test_kernel.KernelTests.test_T23_T52_concurrent_commit) ... ok
+test_T24_T65_mock_route_only (test_kernel.KernelTests.test_T24_T65_mock_route_only) ... ok
+test_T25_T57_revocation_before_mock_dispatch (test_kernel.KernelTests.test_T25_T57_revocation_before_mock_dispatch) ... ok
+test_T28_review_required (test_kernel.KernelTests.test_T28_review_required) ... ok
+test_T32_T66_control_health (test_kernel.KernelTests.test_T32_T66_control_health) ... ok
+test_T33_evidence_binding (test_kernel.KernelTests.test_T33_evidence_binding) ... ok
+test_T34_contract_revision (test_kernel.KernelTests.test_T34_contract_revision) ... ok
+test_T35_budget (test_kernel.KernelTests.test_T35_budget) ... ok
+test_T37_duplicate_json (test_kernel.KernelTests.test_T37_duplicate_json) ... ok
+test_T38_unknown_field (test_kernel.KernelTests.test_T38_unknown_field) ... ok
+test_T39_size_depth (test_kernel.KernelTests.test_T39_size_depth) ... ok
+test_T40_encoding (test_kernel.KernelTests.test_T40_encoding) ... ok
+test_T41_lookalike (test_kernel.KernelTests.test_T41_lookalike) ... ok
+test_T43_target_substitution (test_kernel.KernelTests.test_T43_target_substitution) ... ok
+test_T44_policy_selection (test_kernel.KernelTests.test_T44_policy_selection) ... ok
+test_T45_T67_digest_not_mac (test_kernel.KernelTests.test_T45_T67_digest_not_mac) ... ok
+test_T46_T56_revocation (test_kernel.KernelTests.test_T46_T56_revocation) ... ok
+test_T47_cross_deployment (test_kernel.KernelTests.test_T47_cross_deployment) ... ok
+test_T48_epoch (test_kernel.KernelTests.test_T48_epoch) ... ok
+test_T50_clock (test_kernel.KernelTests.test_T50_clock) ... ok
+test_T61_order (test_kernel.KernelTests.test_T61_order) ... ok
+test_T62_evidence_removal (test_kernel.KernelTests.test_T62_evidence_removal) ... ok
+test_T63_restriction_monotonicity (test_kernel.KernelTests.test_T63_restriction_monotonicity) ... ok
+test_T64_policy_change (test_kernel.KernelTests.test_T64_policy_change) ... ok
+test_T68_principal_binding (test_kernel.KernelTests.test_T68_principal_binding) ... ok
+test_authenticated_pass_cannot_override_denial (test_kernel.KernelTests.test_authenticated_pass_cannot_override_denial) ... ok
+test_bool_cost (test_kernel.KernelTests.test_bool_cost) ... ok
+test_clock_exception_fail_closed (test_kernel.KernelTests.test_clock_exception_fail_closed) ... ok
+test_dispatch_once_and_not_complete (test_kernel.KernelTests.test_dispatch_once_and_not_complete) ... ok
+test_dispatch_policy_change (test_kernel.KernelTests.test_dispatch_policy_change) ... ok
+test_dispatch_stale_approval (test_kernel.KernelTests.test_dispatch_stale_approval) ... ok
+test_failed_commit_preserves_snapshot (test_kernel.KernelTests.test_failed_commit_preserves_snapshot) ... ok
+test_invalid_input_no_mutation (test_kernel.KernelTests.test_invalid_input_no_mutation) ... ok
+test_no_approval (test_kernel.KernelTests.test_no_approval) ... ok
+test_same_attempt_concurrent (test_kernel.KernelTests.test_same_attempt_concurrent) ... ok
+test_unknown_predicate (test_kernel.KernelTests.test_unknown_predicate) ... ok
+
+----------------------------------------------------------------------
+Ran 103 tests in 97.687s
+
+OK

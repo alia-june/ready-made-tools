@@ -1,0 +1,21 @@
+test_01_recovery_required (test_domains.DomainTests.test_01_recovery_required) ... ok
+test_02_lifecycle (test_domains.DomainTests.test_02_lifecycle) ... ok
+test_03_agent_admin_denied (test_domains.DomainTests.test_03_agent_admin_denied) ... ok
+test_04_agent_file_read_write_denied (test_domains.DomainTests.test_04_agent_file_read_write_denied) ... ok
+test_05_controller_cannot_read_keys (test_domains.DomainTests.test_05_controller_cannot_read_keys) ... ok
+test_06_evaluator_cross_domain_denied (test_domains.DomainTests.test_06_evaluator_cross_domain_denied) ... ok
+test_07_agent_cannot_request_signature (test_domains.DomainTests.test_07_agent_cannot_request_signature) ... ok
+test_08_wrong_server_identity (test_domains.DomainTests.test_08_wrong_server_identity) ... ok
+test_09_supervisor_read_only (test_domains.DomainTests.test_09_supervisor_read_only) ... ok
+test_10_forged_admin (test_domains.DomainTests.test_10_forged_admin) ... ok
+test_11_principal_and_scope (test_domains.DomainTests.test_11_principal_and_scope) ... ok
+test_12_malformed_and_oversize (test_domains.DomainTests.test_12_malformed_and_oversize) ... ok
+test_13_agent_cannot_replace_endpoint (test_domains.DomainTests.test_13_agent_cannot_replace_endpoint) ... ok
+test_14_evaluator_loss (test_domains.DomainTests.test_14_evaluator_loss) ... ok
+test_15_nonroot_no_privilege (test_domains.DomainTests.test_15_nonroot_no_privilege) ... ok
+test_16_agent_code_and_config_immutable (test_domains.DomainTests.test_16_agent_code_and_config_immutable) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 29.937s
+
+OK

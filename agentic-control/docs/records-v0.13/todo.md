@@ -1,0 +1,25 @@
+# TODO — prioritized
+
+- [ ] Specify operator-signed pending resolution, proof of no effect, and explicit unresolved outcomes.
+- [ ] Anchor gate head outside gate owner; test joint rollback and suppressed history.
+- [ ] Bind gate challenge to judgment and sentinel requests; independently establish time/causality.
+- [ ] Implement bounded incremental history, replay tombstones and quotas.
+- [ ] Exercise full separate-UID service topology and process-crash boundaries; rerun remaining 93 inherited cases.
+- [ ] Define legacy exclusion, real resource mediation, external evidence and completion proof.
+- [ ] Resolve dynamic policy/key rotation, canonical schema, browser semantic booleans and atomic staging, Windows host support.
+- [ ] Select license, repeat publication anonymization and obtain explicit release approval.
+
+## v0.12 current TODO
+
+- [x] Implement scoped signed retirement and causal ticket in alternate mock API.
+- [x] Implement offline checkpoint observer and execute new regression tests.
+- [ ] Mandatory online independent witness and independent anchor.
+- [ ] Reconcile advanced abandoned judgment branch without reset.
+- [ ] Exclude legacy writers and test end-to-end recovery UID topology.
+- [ ] Independent timing and post-prepare sentinel challenge; retention; 93 deferred regressions.
+- [ ] External effect and completion evidence, dynamic policy, canonical schema, UI, licensing and release.
+
+
+## v0.13 update
+
+Next: design non-destructive abandoned branch reconciliation; persist original transition evidence before local commit; introduce witnessed prepare and prove recovery authority at witness; audit full witness journal; bound combined IPC before mutation; external anchor and full-domain fixture; rerun 93 deferred cases.

@@ -1,0 +1,42 @@
+test_action_substitution (test_verification.VerificationTests.test_action_substitution) ... ok
+test_actual_judgment_database_rollback (test_verification.VerificationTests.test_actual_judgment_database_rollback) ... ok
+test_challenge_reuse (test_verification.VerificationTests.test_challenge_reuse) ... ok
+test_checkpoint_tampering (test_verification.VerificationTests.test_checkpoint_tampering) ... ok
+test_collect_authenticated_history (test_verification.VerificationTests.test_collect_authenticated_history) ... ok
+test_collect_head_change (test_verification.VerificationTests.test_collect_head_change) ... ok
+test_collect_omission (test_verification.VerificationTests.test_collect_omission) ... ok
+test_concurrent_advance (test_verification.VerificationTests.test_concurrent_advance) ... ok
+test_duplicate_json (test_verification.VerificationTests.test_duplicate_json) ... ok
+test_empty (test_verification.VerificationTests.test_empty) ... ok
+test_event_bound (test_verification.VerificationTests.test_event_bound) ... ok
+test_expired_historical_approval (test_verification.VerificationTests.test_expired_historical_approval) ... ok
+test_false_completion (test_verification.VerificationTests.test_false_completion) ... ok
+test_forged_approval (test_verification.VerificationTests.test_forged_approval) ... ok
+test_fork (test_verification.VerificationTests.test_fork) ... ok
+test_full_history (test_verification.VerificationTests.test_full_history) ... ok
+test_head_truncation (test_verification.VerificationTests.test_head_truncation) ... ok
+test_idempotent_witness (test_verification.VerificationTests.test_idempotent_witness) ... ok
+test_joint_rollback_known_limit (test_verification.VerificationTests.test_joint_rollback_known_limit) ... ok
+test_longer_fork (test_verification.VerificationTests.test_longer_fork) ... ok
+test_malformed_history (test_verification.VerificationTests.test_malformed_history) ... ok
+test_missing_checkpoint (test_verification.VerificationTests.test_missing_checkpoint) ... ok
+test_missing_report (test_verification.VerificationTests.test_missing_report) ... ok
+test_policy_denial_even_signed_by_all (test_verification.VerificationTests.test_policy_denial_even_signed_by_all) ... ok
+test_receipt_budget_fabrication (test_verification.VerificationTests.test_receipt_budget_fabrication) ... ok
+test_receipt_signature (test_verification.VerificationTests.test_receipt_signature) ... ok
+test_response_nonce_and_request (test_verification.VerificationTests.test_response_nonce_and_request) ... ok
+test_rollback (test_verification.VerificationTests.test_rollback) ... ok
+test_signed_binding_substitution (test_verification.VerificationTests.test_signed_binding_substitution) ... ok
+test_signed_denial (test_verification.VerificationTests.test_signed_denial) ... ok
+test_snapshot_budget_fabrication (test_verification.VerificationTests.test_snapshot_budget_fabrication) ... ok
+test_snapshot_type_confusion (test_verification.VerificationTests.test_snapshot_type_confusion) ... ok
+test_witness_extension (test_verification.VerificationTests.test_witness_extension) ... ok
+test_witness_key_reuse (test_verification.VerificationTests.test_witness_key_reuse) ... ok
+test_wrong_genesis (test_verification.VerificationTests.test_wrong_genesis) ... ok
+test_wrong_judgment_key (test_verification.VerificationTests.test_wrong_judgment_key) ... ok
+test_wrong_sentinel_key (test_verification.VerificationTests.test_wrong_sentinel_key) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.509s
+
+OK

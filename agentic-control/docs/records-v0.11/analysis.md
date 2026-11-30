@@ -1,0 +1,3 @@
+# Technical analysis
+
+The new gate owns the protected mock ledger; its signed state and stored complete history are replayed on each request. Prepare checks independent policy and approval; finalize checks exact single extension and binds it to the pending record, with a second live clock sample. Atomic SQLite transaction records effect and clears pending. Distinct UID service prevents tested controller file access; nonce-bound responses and strict schemas defend tested substitutions. Legacy judgment remains independent and can stage without gate. Current fixture does not establish complete deployment or universal enforcement. Main next challenge: recover without introducing a bypass, then independently anchor gate state and bind a gate challenge into evaluation.

@@ -1,0 +1,3 @@
+# Operational logic (candidate)
+
+`GateEffect(tx) => DurablePrepare(tx) AND ExactApprovedAction(tx) AND ValidOneStepHistory(tx) AND LiveGateClockCheck(tx) AND AtomicGateCommit(tx)` within the defined mock model. Required evidence cannot be waived by a sentinel PASS. No valid retained prefix => no new gate effect. Pending => no second prepare. Receipt retrieval != execution. Mock record != completion. Joint rollback violates the assumption of a retained anchor. Causal order is not established solely by signed time claims. These are design invariants, not formal verified theorems.

@@ -1,0 +1,12 @@
+# Technical analysis
+
+The new gate owns the protected mock ledger; its signed state and stored complete history are replayed on each request. Prepare checks independent policy and approval; finalize checks exact single extension and binds it to the pending record, with a second live clock sample. Atomic SQLite transaction records effect and clears pending. Distinct UID service prevents tested controller file access; nonce-bound responses and strict schemas defend tested substitutions. Legacy judgment remains independent and can stage without gate. Current fixture does not establish complete deployment or universal enforcement. Main next challenge: recover without introducing a bypass, then independently anchor gate state and bind a gate challenge into evaluation.
+
+## v0.12 update
+
+RecoveryGate subclasses Continuity with a signed metadata table bound to gate state. It requires a gate ticket for prepare; recovery clears pending only after expiry and records the signed command. Offline RecoveryWitness checks consecutive revision linkage. Legacy adapter and abandoned advanced judgment history remain unsolved.
+
+
+## v0.13 update
+
+v0.13 validates gate-signed successor semantics, but witness accepts a valid ordinary advance from its authorized gate peer; it cannot independently tell crash recovery from normal advance. Joint rollback and abandoned candidate branch persist. Cross-store liveness intentionally sacrificed under mismatch.

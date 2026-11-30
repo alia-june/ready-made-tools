@@ -1,0 +1,27 @@
+# Patterns
+
+Pinned genesis and configuration; exact action and approval binding; independently derived policy checks; challenge-bound signed sentinel evidence; exact anchored prefix; durable single pending transition; atomic protected mock ledger and receipt; signed nonce-bound readback; read-only supervisor; fail-closed quarantine; separate UID/key ownership; preserve prior candidates and versioned regression evidence.
+
+## v0.12 update
+
+Gate-generated ticket before approval; exact signed state-bound recovery; no-effect proof limited to gate ledger; atomic retirement and persistent tombstone; separately retained consecutive checkpoint; POSIX termination around commit.
+
+
+## v0.13 update
+
+Separate authoritative effect ledger; exact predecessor/successor comparison; signed request-bound receipt; independent receipt consumer; fail-closed mismatch; explicit bounded reconciliation; preserved historical registers.
+
+
+## v0.14 update
+
+Witness-owned durable intent; exact-head signed decisions; revalidate expiry on commit; immutable retirement evidence; prefix-anchor comparison; retain raw partial test evidence.
+
+
+## v0.15 update
+
+Pinned genesis; independent public-only replay; exact-head comparison; nonce-bound signed receipt; fail-closed local/anchor mismatch; direct supervisor verification; sequential UID tests.
+
+
+## v0.16 update
+
+Exact-entry signed approval; one-entry prefix comparison; command and acceptance receipt atomic storage; historical dual-time replay; recover receipt instead of repeating effect; quarantine nonrecoverable gaps.
