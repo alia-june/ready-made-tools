@@ -25,6 +25,10 @@ A separate Lattice adapter prepares image-tool requests in a documented ingress 
 
 Each package keeps its own documentation, tests and operating boundary. Start with the [image tools guide](image-data-transformation-tools/README.md) or the [adapter guide](lattice-image-data-adapter/README.md).
 
+## Ready-made mocks
+
+[Agentic-control AGENTS.md mocks](ready-made-mocks/agentic-control/README.md) — two paper specifications (prose and logic), preserved as separate alternatives for isolated review. Not active repository-wide policy, a reference monitor or a production gate implementation.
+
 ## Proposed source kits
 
 | Kit | Purpose and boundary |
