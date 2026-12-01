@@ -1,6 +1,18 @@
 # Ready-made Tools
 
-## Test your metal — Autistic Agentic Control
+## Choose by task
+
+| If you want to… | Start here | Status |
+| --- | --- | --- |
+| Convert a batch of images or make copies with less metadata | [Image Data Transformation Tools](image-data-transformation-tools/README.md) | Local tools; separate output files |
+| Examine how a declared bundle becomes Python, or inspect how a short text is parsed | [Code-Lexigraph](code-lexigraph/README.md) · [NLP Offline Interpreter](nlp-offline-interpreter/README.md) | Source kits; neither runs generated code or commands |
+| Inspect or copy a data structure with a standalone utility | [Recovery Data Tools](recovery-data-tools/README.md) | Seven MIT source previews, tested on Linux; not a recovery runtime |
+| Understand what the offline handshake experiment checks | [Offline Handshake Review](offline-handshake-review/README.md) | Experimental documentation; no live authentication or authority |
+| Prepare an image request without running it | [Lattice Image Data Adapter](lattice-image-data-adapter/README.md) | Contract only; no runtime included |
+
+Experimental agent-control research is described below. **Do not deploy it.**
+
+## Test your metal — Barrier Agentic Control
 
 Research toward a **closed, secure, idiosyncratic environment** for agentic control: explicit authority, mandatory sentinel evidence, constrained state transitions, and auditable local mock effects.
 
