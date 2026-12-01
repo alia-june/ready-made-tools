@@ -69,6 +69,24 @@ trusted local Lattice front implementation after that implementation and its
 operation registry have been independently checked. This adapter itself has no
 transport or invocation mode.
 
+## Expected receipt excerpt
+
+A successful request produces the following fields (excerpt; not a captured run):
+
+```json
+{
+  "status": "PREPARED_CONTRACT_ONLY",
+  "network_actions": 0,
+  "image_tool_invocations": 0,
+  "lattice_runtime": {
+    "status": "UNAVAILABLE",
+    "code": "LATTICE_RUNTIME_UNAVAILABLE"
+  }
+}
+```
+
+Compare this with the [image converter's receipt](../image-data-transformation-tools/README.md#worked-example-one-image-one-receipt). The adapter prepares a request and does not create an image derivative or conversion manifest.
+
 ## Test
 
 ```powershell

@@ -8,6 +8,7 @@
 | Examine how a declared bundle becomes Python, or inspect how a short text is parsed | [Code-Lexigraph](code-lexigraph/README.md) · [NLP Offline Interpreter](nlp-offline-interpreter/README.md) | Source kits; neither runs generated code or commands |
 | Inspect or copy a data structure with a standalone utility | [Recovery Data Tools](recovery-data-tools/README.md) | Seven MIT source previews, tested on Linux; not a recovery runtime |
 | Understand what the offline handshake experiment checks | [Offline Handshake Review](offline-handshake-review/README.md) | Experimental documentation; no live authentication or authority |
+| Explore what synthetic evidence can and cannot establish | [SF API Application](sf-api-application/README.md) | Research preview; production locked |
 | Prepare an image request without running it | [Lattice Image Data Adapter](lattice-image-data-adapter/README.md) | Contract only; no runtime included |
 
 Experimental agent-control research is described below. **Do not deploy it.**

@@ -54,6 +54,33 @@ Get-Content -Raw .\conversion-request.json |
 Omit `codec` to use PNG. Set `"codec": "webp"` only when a WebP derivative
 tree is intended. `quality` is recorded for both codecs and affects WebP.
 
+## Worked example: one image, one receipt
+
+Put one synthetic image named `sample.bmp` in the input folder. Use the conversion request above with PNG as the codec and a new, separate output folder. After a successful first run, expect this layout:
+
+```text
+Images Source/
+  sample.bmp
+Images PNG/
+  sample.png
+  conversion-manifest.json
+```
+
+Expected receipt excerpt for this example (illustrative, not a captured run):
+
+```json
+{
+  "request_id": "convert-001",
+  "status": "CONVERTED",
+  "codec": "png",
+  "image_count": 1,
+  "converted": 1,
+  "skipped_existing": 0
+}
+```
+
+The receipt summarizes the job. The manifest's `records` entry pairs the `source` and `output` paths and carries their `source_sha256` and `output_sha256` digests. Compare those fields to identify the exact files involved. Review paths before sharing a receipt or manifest, since they can expose local folder names.
+
 ## Strip metadata
 
 ```json
