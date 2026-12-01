@@ -23,6 +23,14 @@ record = normalize_exception(ValueError("sample input was invalid"))
 assert record["class"] == "validation_error"
 assert record["safe_message"] == "validation_error: ValueError"
 assert record["recoverable"] is False
+
+print(record)
+```
+
+Expected output:
+
+```text
+{'class': 'validation_error', 'safe_message': 'validation_error: ValueError', 'source': 'ValueError', 'recoverable': False}
 ```
 
 **Boundary:** The function does not catch exceptions for you. The output is not a retry decision.

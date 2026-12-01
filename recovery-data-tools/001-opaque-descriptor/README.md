@@ -22,6 +22,14 @@ from opaque_descriptor import describe
 record = describe({"sample": [1, 2]}, reason="before copy")
 assert record["python_type"] == "dict"
 assert record["repr_preview"] == "<omitted>"
+
+print(record)
+```
+
+Expected output:
+
+```text
+{'descriptor_type': 'copy_descriptor', 'python_type': 'dict', 'module': 'builtins', 'reason': 'before copy', 'repr_preview': '<omitted>'}
 ```
 
 **Boundary:** This reports a type, not an identity. The caller-provided reason is returned unchanged; use a short, non-sensitive label.

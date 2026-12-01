@@ -26,6 +26,16 @@ sample.append(sample)
 report = inspect_graph(sample)
 assert report["alias_edges"] == 1
 assert report["back_edges"] == 1
+
+print("shared references:", report["alias_edges"])
+print("cycle edges:", report["back_edges"])
+```
+
+Expected output:
+
+```text
+shared references: 1
+cycle edges: 1
 ```
 
 **Boundary:** This describes topology, not contents. The counts do not predict copy cost or grant permission to copy.

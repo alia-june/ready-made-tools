@@ -18,16 +18,27 @@ Save this as `example.c` in the component folder. Compile with `cc -std=c11 -Wal
 
 ```c
 #include <assert.h>
+#include <stdio.h>
 #include "byte_copy.h"
 
 int main(void) {
     const unsigned char source[] = {10, 20, 30};
     unsigned char target[3] = {0};
 
-    assert(bc_copy(target, sizeof target, source, sizeof source) == BC_OK);
+    if (bc_copy(target, sizeof target, source, sizeof source) != BC_OK) {
+        return 1;
+    }
     assert(target[0] == 10 && target[1] == 20 && target[2] == 30);
+    printf("%u %u %u\n", (unsigned)target[0], (unsigned)target[1],
+           (unsigned)target[2]);
     return 0;
 }
+```
+
+Expected output:
+
+```text
+10 20 30
 ```
 
 **Boundary:** A capacity check cannot tell whether a non-null pointer is valid. Pass only live, stable regions you are allowed to read or write.

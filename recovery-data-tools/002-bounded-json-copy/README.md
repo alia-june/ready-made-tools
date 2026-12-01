@@ -25,6 +25,16 @@ working["pages"].append(3)
 
 assert original == {"pages": [1, 2]}
 assert working == {"pages": [1, 2, 3]}
+
+print("original:", original)
+print("working:", working)
+```
+
+Expected output:
+
+```text
+original: {'pages': [1, 2]}
+working: {'pages': [1, 2, 3]}
 ```
 
 **Boundary:** The function accepts Python values, not a JSON text file. Shared mutable branches are copied separately. Cycles or unsupported values cause rejection.

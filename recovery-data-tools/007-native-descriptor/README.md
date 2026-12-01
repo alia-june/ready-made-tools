@@ -18,17 +18,27 @@ Save this as `example.c` in the component folder. Compile with `cc -std=c11 -Wal
 
 ```c
 #include <assert.h>
+#include <stdio.h>
 #include <string.h>
 #include "size_descriptor.h"
 
 int main(void) {
     char descriptor[80];
 
-    assert(sd_describe(3, descriptor, sizeof descriptor) == SD_OK);
+    if (sd_describe(3, descriptor, sizeof descriptor) != SD_OK) {
+        return 1;
+    }
     assert(strcmp(descriptor,
         "{\"descriptor_type\":\"copy_descriptor\",\"size\":3}") == 0);
+    puts(descriptor);
     return 0;
 }
+```
+
+Expected output:
+
+```text
+{"descriptor_type":"copy_descriptor","size":3}
 ```
 
 **Boundary:** The number is supplied by the caller. The function does not measure an object or verify a memory region.

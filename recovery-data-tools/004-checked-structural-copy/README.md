@@ -27,6 +27,18 @@ copied = checked_copy(original)
 assert copied[0] is copied[1]
 assert copied[0] is not shared
 assert copied[2] is copied
+
+print("shared reference preserved:", copied[0] is copied[1])
+print("separate from original:", copied[0] is not shared)
+print("cycle preserved:", copied[2] is copied)
+```
+
+Expected output:
+
+```text
+shared reference preserved: True
+separate from original: True
+cycle preserved: True
 ```
 
 **Boundary:** Only the documented types are supported. The limits govern traversal and estimated cost; they are not physical memory quotas.
