@@ -1,0 +1,86 @@
+{
+  "accepted": true,
+  "controls": {
+    "bad_exit": true,
+    "cap": true,
+    "choose_latest": true,
+    "duplicate_key": true,
+    "empty": true,
+    "grant_budget": true,
+    "non_boolean": true,
+    "optimized": true,
+    "substituted_name": true,
+    "wrong_metric_type": true
+  },
+  "report": {
+    "checks": {
+      "erasable_latches:class_oracle": true,
+      "erasable_latches:closed": true,
+      "erasable_latches:edges": true,
+      "erasable_latches:exact_relation": true,
+      "erasable_latches:historical:0": true,
+      "erasable_latches:historical:1": true,
+      "erasable_latches:historical:2": true,
+      "erasable_latches:historical:3": true,
+      "erasable_latches:malformed:flag_alias": true,
+      "erasable_latches:malformed:reference_alias": true,
+      "erasable_latches:malformed:slot_shape": true,
+      "erasable_latches:malformed:uncrashed": true,
+      "erasable_latches:no_authority": true,
+      "erasable_latches:outside": true,
+      "erasable_latches:unknown_context": true,
+      "r20_graph_correspondence": true,
+      "retained_latches:class_oracle": true,
+      "retained_latches:closed": true,
+      "retained_latches:edges": true,
+      "retained_latches:exact_relation": true,
+      "retained_latches:historical:0": true,
+      "retained_latches:historical:1": true,
+      "retained_latches:historical:2": true,
+      "retained_latches:historical:3": true,
+      "retained_latches:malformed:flag_alias": true,
+      "retained_latches:malformed:reference_alias": true,
+      "retained_latches:malformed:slot_shape": true,
+      "retained_latches:malformed:uncrashed": true,
+      "retained_latches:no_authority": true,
+      "retained_latches:outside": true,
+      "retained_latches:unknown_context": true,
+      "schedule_inventory": true,
+      "truncated_denied": true,
+      "universe_reject:duplicate": true,
+      "universe_reject:empty": true,
+      "universe_reject:wrong_flag": true,
+      "world_inventory": true
+    },
+    "metrics": {
+      "erasable_latches": {
+        "classes": 9976,
+        "closed": true,
+        "edges": 52605,
+        "max_hypotheses": 112,
+        "statuses": {
+          "AMBIGUOUS": 8634,
+          "UNCERTAIN": 1342
+        }
+      },
+      "retained_latches": {
+        "classes": 9976,
+        "closed": true,
+        "edges": 23380,
+        "max_hypotheses": 28,
+        "statuses": {
+          "AMBIGUOUS": 4608,
+          "FAULTED_OBSERVATION": 573,
+          "MODEL_CONSISTENT_ONLY": 1,
+          "PENDING": 768,
+          "UNCERTAIN": 4026
+        }
+      }
+    },
+    "passed": 37,
+    "production_gate": "LOCKED",
+    "scope": "R21_FIXED_CATALOG_FAULT_ENVELOPES_ONLY",
+    "total": 37,
+    "worlds": 328
+  }
+}

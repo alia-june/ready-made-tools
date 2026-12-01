@@ -1,0 +1,42 @@
+{
+  "accepted": true,
+  "controls": {
+    "accept_stale": true,
+    "changed_inventory": true,
+    "empty": true,
+    "erase_hold": true,
+    "erase_marker": true,
+    "erase_observations": true,
+    "grant_authority": true,
+    "ignore_duplicate": true,
+    "inflate_budget": true,
+    "inflated_passes": true,
+    "optimized_equivalence": true,
+    "oversize": true,
+    "resurrect_claim": true,
+    "timeout_status": true,
+    "truncated": true,
+    "wrong_exit": true,
+    "wrong_exit_type": true
+  },
+  "mutation_failures": {
+    "accept_stale": 5,
+    "erase_hold": 66,
+    "erase_marker": 103,
+    "erase_observations": 31,
+    "grant_authority": 10037,
+    "ignore_duplicate": 248,
+    "inflate_budget": 7635,
+    "resurrect_claim": 1
+  },
+  "report": {
+    "alphabet": 10,
+    "depth": 4,
+    "failed": [],
+    "inventory_sha256": "f5c229cf464f36bc8784b00dbdb7bc7534f0653f396233cd7d4c0e75ff449d60",
+    "passed": 10054,
+    "schedules": 10000,
+    "scope": "SINGLE_SHARED_LEDGER_SYNTHETIC_ONLY",
+    "total": 10054
+  }
+}

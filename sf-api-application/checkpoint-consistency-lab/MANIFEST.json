@@ -1,0 +1,11 @@
+{
+  "README.md": "b1f91856f8e6ac429acb0d5b17486f6890137910f4f36a855a3a91c378f98051",
+  "VALIDATION.json": "06bd7c7697dd2695d9fae9a2e24f6fa56469672553854638dc9e5eb4c858983e",
+  "checkpoint.py": "c722f7ffee6d98e639de6d9defb5146c8d7c7f645f4d42e1c988bc8026c20bc6",
+  "harness_r20.py": "454e2e3b9debcc4d5eff9802c20e1b59fdf9d8ac11a92029fe4be5b7c9571710",
+  "journal.py": "24bf928929e60554bba08d4b72d06edcc89a41966ef278ea8ca998d003c57dea",
+  "r15_temporal.py": "001857bf978489676a7e65f5b5420d2e6c4a10ebacb7f56cbaaf81cec8161377",
+  "refinement.py": "1a7f3588f1cdac354b5160e056dfd1ba63c18afdea966d598bdfb42ba2eaf483",
+  "split_lifecycle.py": "9bbf1b9c0f5d49c5705b2e1ddcfe076c4f35769086fb3a9215a77917a43fef41",
+  "supervise.py": "035637f796565b9003de7fb99fb57079bf749cc38a3045a656aa1573d7db85ae"
+}

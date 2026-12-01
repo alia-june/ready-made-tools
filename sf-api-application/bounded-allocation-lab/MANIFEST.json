@@ -1,0 +1,9 @@
+{
+  "README.md": "dddb67a10b238f40d092b1088a5493cc565650605fe4035a2f668bfea473adbf",
+  "VALIDATION.json": "e7bf766d1559e07fe85cd5acddc71b312a77349d5b3a19e5950f2e856374e469",
+  "allocation.py": "ced69929fa6484e4bd393892b6f758b6a42a54f8731ae22775090dff8722cae3",
+  "composition.py": "f1b90f3a2a2a0910a804032d96efa25e1af391a170c4006aab16882c669dbc73",
+  "harness.py": "f2eb83ae3dbb44055cd59e6e96afcd7e9bfd3db26a9dce91cd84d7e17af51182",
+  "mechanisms.py": "d5517074d16d1b01934cbebfcb00fc292b3afa433f30bbd8dfad60d29c84d9e8",
+  "supervise.py": "9227e2d2a356f3797becb1a9c0ce029a8db30b9f7b901637abec57b731d994ba"
+}
