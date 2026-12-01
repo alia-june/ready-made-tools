@@ -1,20 +1,54 @@
-# SF API Application — synthetic assurance research tools
+# SF API Application
 
-Public research preview P01–P05 · 2026-12-01 · MIT (repository license)
+**Public research preview · P01–P05 · MIT · Production locked**
 
-SF API Application is a divergent seed and lateral experimental implementation of sf-api-foundation, the principal theoretical repository under construction. The branches are reciprocal, not hierarchical. This package does not claim endorsement, canonical adoption or completion of the foundation. SF-FAMILY R14–R28 is the historical research lineage.
+When a system reports success, what does the evidence actually prove? SF API Application uses small, synthetic models to explore three questions: can two different histories look the same, can a checkpoint record contradict itself, and can a shared ledger stay within its budget?
 
-Available in this public preview:
+This is a divergent seed of **SF API Foundation**, the principal theory project under construction. The application tests ideas alongside the foundation rather than speaking for it. Neither branch automatically adopts the other’s results. The historical lineage is SF-FAMILY R14–R28.
 
-- [Research propositions](research/PROPOSITIONS.md), [countermodels](research/COUNTERMODELS.md) and [harness methodology](research/METHOD.md) — P01.
-- [Synthetic harness toolkit](synthetic-harness-toolkit/README.md) — P02. Standalone standard-library Python 3.10+ example, strict report checks, negative controls and two source mutations. Recorded local results: 21/21 supervisor controls and 76/76 example checks.
+> **Research only.** These models are not a sandbox, storage service, or access-control system. Passing a check does not authorize a real action. Independent assurance has not been established.
 
-- [Observational ambiguity](observational-ambiguity/README.md) (P03): finite models of what observations can and cannot distinguish.
-- [Checkpoint consistency lab](checkpoint-consistency-lab/README.md) (P04): abstract checkpoint and journal consistency, not real storage or crash durability.
-- [Bounded allocation lab](bounded-allocation-lab/README.md) (P05): finite model of one shared ledger, not real allocation authority.
+## Choose a starting point
 
-P06 witness assurance and P07 operational contracts remain withheld. No private histories, donor archives or operational implementation are included.
+| Tranche | Start here | What you can learn |
+| --- | --- | --- |
+| P01 | [Propositions](research/PROPOSITIONS.md), [countermodels](research/COUNTERMODELS.md), and [method](research/METHOD.md) | See the claims, the cases that challenge them, and how the fixtures were built. |
+| P02 | [Synthetic Harness Toolkit](synthetic-harness-toolkit/README.md) | See how a small harness checks a report’s structure and completeness and rejects selected invalid reports. |
+| P03 | [Observational Ambiguity](observational-ambiguity/README.md) | See how distinct modeled histories can produce indistinguishable evidence. |
+| P04 | [Checkpoint Consistency Lab](checkpoint-consistency-lab/README.md) | Examine simulated checkpoint writes, interrupted retirement, and journal consistency. |
+| P05 | [Bounded Allocation Lab](bounded-allocation-lab/README.md) | Follow budget limits, replay, and conflicting records in a model of one shared ledger. |
 
-Read [SECURITY.md](SECURITY.md) and [ETHICS.md](ETHICS.md) before use. This is experimental research, not a security system or a sandbox. No deployment authorization, independent assurance or canonical theoretical adoption is implied. Production remains locked.
+These are separate research modules, not stages in a deployment pipeline.
 
-Provenance: P01 and the P02 implementation and validation report originate from the SF API Application P01–P05 release candidate dated 2026-12-01; the P02 README and its manifest were updated for publication. The research and toolkit directories retain separate SHA-256 manifests. The original private and public-preparation archives are preserved separately. AI-assisted research; independent review not established.
+## A worked reading: two histories, one report
+
+Suppose two different modeled histories produce the same visible report. The report alone cannot tell you which history occurred. Keep both possibilities instead of selecting the more convenient one.
+
+```text
+modeled history A --+
+                    +--> same observation --> both remain possible
+modeled history B --+                          no action authorized
+```
+
+This is an illustration of the P03 question, not output from a harness run.
+
+## What the recorded checks establish
+
+| Module | Recorded result | Limit |
+| --- | --- | --- |
+| P02 Harness | 21 supervisor controls and 76 example checks passed | A well-formed report can still contain false results. |
+| P03 Observation | 37 checks and 10 controls in the base model; 19,957 checks in the extension | A finite catalog does not cover every possible fault. |
+| P04 Checkpoint | 4,107 checks and 11 controls across 656 reachable modeled states | No physical storage or crash durability was tested. |
+| P05 Allocation | 10,054 checks and 17 controls | No guarantee of conservation across independent ledgers or entitlement to real resources. |
+
+The numbers describe recorded local checks, not independent certification. Do not add them together as a measure of system safety.
+
+## Reproduce a local check
+
+Start with the [P02 instructions](synthetic-harness-toolkit/README.md) for a standalone standard-library Python 3.10+ example. Read [security and scope](SECURITY.md) and [research ethics](ETHICS.md) first. Run only reviewed source under an unprivileged account in an isolated development environment. The supervisors do not safely contain untrusted programs.
+
+## Release boundary and provenance
+
+**Public:** P01–P05. **Withheld:** P06 witness assurance and P07 operational contracts. No private histories, donor archives, or operational implementation are included.
+
+The public modules derive from the December 1, 2026 release candidate. Source and recorded results were retained through the public transfer; publication edits updated selected READMEs and their manifests. Per-module SHA-256 manifests identify the included bytes. They do not authenticate a witness or certify a claim. This research was AI-assisted.
