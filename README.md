@@ -9,7 +9,7 @@
 | Inspect or copy a data structure with a standalone utility | [Recovery Data Tools](recovery-data-tools/README.md) | Seven MIT source previews, tested on Linux; not a recovery runtime |
 | Understand what the offline handshake experiment checks | [Offline Handshake Review](offline-handshake-review/README.md) | Experimental documentation; no live authentication or authority |
 | Explore what synthetic evidence can and cannot establish | [SF API Application](sf-api-application/README.md) | Research preview; production locked |
-| Prepare an image request without running it | [Lattice Image Data Adapter](lattice-image-data-adapter/README.md) | Contract only; no runtime included |
+| Validate and package an image request for Lattice | [Lattice Image Data Adapter](lattice-image-data-adapter/README.md) | Runnable offline Python program; does not process images |
 
 Experimental agent-control research is described below. **Do not deploy it.**
 
@@ -23,7 +23,7 @@ Research toward a **closed, secure, idiosyncratic environment** for agentic cont
 
 Small, locally runnable Python tools for creating image derivatives, processing conversion batches, and applying constrained metadata changes. JSON requests and receipts make the utilities usable from scripts and reviewed automation workflows. Generated manifests record file hashes and processing details so outputs remain traceable to their inputs.
 
-A separate Lattice adapter prepares image-tool requests in a documented ingress shape. Its results are prepared contracts; execution requires a separately supplied and verified runtime.
+The Lattice Image Data Adapter is a runnable Python program. It checks the request envelope and operation name, packages the image request for Lattice, and returns a JSON receipt. It does not run the image operation; that requires a separately supplied and verified runtime.
 
 ## Choose a tool
 

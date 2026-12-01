@@ -1,9 +1,10 @@
 # lattice-image-data-adapter
 
-A small, offline JSON-in/JSON-out adapter for placing an existing
-`image-data-transformation-tools` request into the staged Lattice Python Front
-API ingress shape. It is deliberately a sibling package: it does not modify,
-import, invoke, or otherwise take control of the image tools.
+A runnable, offline Python command-line program. It checks the JSON envelope,
+required fields, and registered operation name; then it wraps the image-tool
+request in the staged Lattice Python Front API format and emits a JSON receipt.
+It does not validate the operation-specific fields of the inner image request
+or invoke the image tool.
 
 ## What it does
 
