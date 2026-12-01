@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "bool_exit": true,
+    "coverage": true,
+    "duplicate": true,
+    "duplicate_inventory": true,
+    "empty": true,
+    "example": true,
+    "exit": true,
+    "extra_field": true,
+    "failed_check": true,
+    "incomplete": true,
+    "integer_result": true,
+    "mutation/inflation": true,
+    "mutation/overspend": true,
+    "nonfinite": true,
+    "optimization_equivalence": true,
+    "oversize": true,
+    "substituted_name": true,
+    "timeout": true,
+    "truncated": true,
+    "unhashable_inventory": true,
+    "valid": true
+  },
+  "example_checks": 76,
+  "passed": 21,
+  "total": 21
+}
