@@ -2,15 +2,21 @@
 
 Seven small standalone utilities for examining, copying and describing data and normalizing exceptions. Python utilities use only the standard library; native utilities are C11 headers. They run locally and do not require AI or cloud services.
 
-| Utility | Purpose |
-|---|---|
-| 001 | Describe a supported Python object's type without reading its content |
-| 002 | Copy JSON-compatible Python values within traversal limits |
-| 003 | Inspect graph topology, including aliasing and cycles |
-| 004 | Copy supported object graphs while preserving shared and cyclic structure |
-| 005 | Produce fixed diagnostic metadata without reading exception messages |
-| 006 | Copy bytes between valid caller-owned memory spans |
-| 007 | Format a caller-asserted size as a JSON descriptor |
+## Choose a tool
+
+| ID | Tool | Interface | What it does |
+| --- | --- | --- | --- |
+| 001 | [Opaque Python descriptor](001-opaque-descriptor/README.md) | Python · `describe` | Reports the type of an object without reading its contents. The optional reason is echoed verbatim, so keep it free of sensitive text. |
+| 002 | [Bounded JSON-value copy](002-bounded-json-copy/README.md) | Python · `copy_json` | Makes a detached copy of supported JSON-compatible Python values within limits. Shared mutable values become separate copies; cycles are rejected. |
+| 003 | [Bounded graph inspection](003-graph-inspection/README.md) | Python · `inspect_graph` | Counts and describes how supported objects connect, including shared references and cycles. Does not copy or return the contents. |
+| 004 | [Checked structural copy](004-checked-structural-copy/README.md) | Python · `checked_copy` | Copies supported object graphs while preserving shared references and cycles. Checks that mutable objects in the copy are distinct from the originals. |
+| 005 | [Exception normalization](005-exception-normalization/README.md) | Python · `normalize_exception` | Returns fixed diagnostic fields for recognized exceptions without exposing the original message or traceback. Does not tell you whether to retry. |
+| 006 | [Native byte copy](006-native-byte-copy/README.md) | C11 · `bc_copy` | Copies bytes between caller-provided memory regions, including overlapping ones. The caller must ensure both regions are valid. |
+| 007 | [Native size descriptor](007-native-descriptor/README.md) | C11 · `sd_describe` | Formats a caller-supplied size as JSON. It reads no source buffer and cannot verify the stated size. |
+
+**Which copy do I need?** Use Bounded JSON-value copy for tree-shaped data where shared references do not matter. Use Checked structural copy when the copy must preserve sharing or cycles. Use Bounded graph inspection when you only need to understand the shape. Its counts do not predict copy cost or authorize copying.
+
+**When do I use the C tools?** Native byte copy moves raw bytes between memory regions you already manage. Native size descriptor only formats a size you supply. Neither validates memory ownership.
 
 These are independent tools derived from recovery-framework research, not a full recovery runtime. No tool provides execution isolation, retry authority, memory ownership verification, process cancellation or security certification. Each component README specifies its own contract. Resource accounting differs between components. Python tools require a trusted interpreter and stable inputs; C tools require valid caller-owned memory. Do not use descriptor or inspection success as authorization for other operations.
 
