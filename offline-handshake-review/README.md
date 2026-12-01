@@ -4,6 +4,20 @@
 
 This repository subdirectory contains a derivative, author-unattributed release of a five-message handshake validator and related non-authorizing adapters. It includes JSON Schemas, synthetic fixtures, peer-key pin and detached-signature experiments, ZIP-inspection guards, an advisory SQLite replay inspector, and an offline validation harness.
 
+## Publication and development status (December 1, 2026)
+
+| Version | Availability | Scope |
+| --- | --- | --- |
+| **v0.8.0** | **Published on `main`** | The source archive linked in [Public distribution](#public-distribution) is the current downloadable GitHub release. |
+| v0.9.0 | Locally verified candidate; **not uploaded** | Adds a strict peer-key policy snapshot, externally supplied revision and SHA-256 checkpoint, and non-authorizing transition review. |
+| v0.10.0 | Locally verified candidate; **not uploaded** | Adds detached Ed25519 policy-transition witness checks and bounded revision-chain review against separately supplied checkpoints. |
+
+The local v0.9.0 and v0.10.0 verification reports record **298** and **331** passing offline tests, respectively. These are reported local test results, not GitHub CI results or independent security certification. The v0.10.0 source archive and wheel are **not present in this GitHub directory**, so the current README cannot be used to install or verify those new adapters from GitHub alone.
+
+[PR #9](https://github.com/alia-june/ready-made-tools/pull/9) merged a publication-gate record, **not** the v0.10.0 implementation. Publishing v0.10.0 still requires uploading its sanitized source, independently verifying the uploaded archive digest, reviewing the changed files, and only then updating the published release links and version label.
+
+**Authority boundary for every version:** signatures, witnesses, hashes, and checkpoints establish consistency only against separately supplied inputs. They do not establish trusted identity, key custody, fresh rollback-resistant state, policy adoption, live authentication, or SafeAPI execution permission.
+
 ## Boundaries
 
 - No live transport, network service, automatic peer enrollment, trusted key source, host approval or SafeAPI dispatch is provided.
