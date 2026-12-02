@@ -1,5 +1,7 @@
 # Ready-made Tools
 
+**Public discovery:** [Research directory](https://alia-june.github.io/research.html#ready-made-tools) · [Machine index](https://alia-june.github.io/machine.html) · [Component map](https://alia-june.github.io/repositories/ready-made-tools/index.json). Reference-only navigation; no execution or production authority.
+
 ## Choose by task
 
 | If you want to… | Start here | Status |
