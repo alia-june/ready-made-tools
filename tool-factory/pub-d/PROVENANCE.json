@@ -1,0 +1,74 @@
+{
+  "release": "PUB-D/0.1.0",
+  "origin": "Operator-declared first-party AI-assisted development",
+  "license": "MIT for first-party portions; external dependencies retain original terms",
+  "sources_and_tests": [
+    {
+      "path": "boundary_check.py",
+      "bytes": 4184,
+      "sha256": "26b33f7b051709e5bfd2197ae09cd9afce2377ac9a83b1bd601a08d065691f82"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/backends/base.py",
+      "bytes": 891,
+      "sha256": "eba737a1c31aa97afcede3928a2693becbd2b933ce23a20068bd200593ad2a20"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/backends/cpu.py",
+      "bytes": 3254,
+      "sha256": "817a07eb52b8d639bbdd5e59d083864addcae29411d8c190fcd6b3b921ce7d73"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/interval.py",
+      "bytes": 10255,
+      "sha256": "1f3c413fa24ee559b8c5c77b6682c6cce4d02ff0245515e44cf63105b7dc1c2c"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/linalg.py",
+      "bytes": 6994,
+      "sha256": "b77fe52ad8f5330e296386ddeeec032e3fa35593d31e9cfef681ab416da4beb2"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/numerical.py",
+      "bytes": 20356,
+      "sha256": "7aecd7deae17210e0c44e370c254084146133e34e34e0b749c955284541c516e"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/replay.py",
+      "bytes": 4058,
+      "sha256": "1e64bb563f85f7b7f8c0826c12826d7236caef29fdf5a823b9a54466fa20dafd"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/types.py",
+      "bytes": 1369,
+      "sha256": "70f6daa34da4fff4f5d1193d75e6b9307f437642ca978a270450d97881a476f0"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/verifier.py",
+      "bytes": 12149,
+      "sha256": "6a3e1a3c818688e114de39b6acf3b1e753a13b227c7b2d1f8c5a7443f24627ba"
+    },
+    {
+      "path": "qualification/tests/pilot_006cdi_v2_proposed.py",
+      "bytes": 11565,
+      "sha256": "19886f6663ba1d51f1e8f58a4d4689d161e37f285aba2f592410ce91e5ae0b13"
+    },
+    {
+      "path": "qualification/tests/pilot_006h_v2_D06_candidate.py",
+      "bytes": 7658,
+      "sha256": "5200996ab374004989195af3cc5ee79d1c4cf868890547abdf42a01ff15acfea"
+    },
+    {
+      "path": "requirements-tested.txt",
+      "bytes": 27,
+      "sha256": "6101034016419219134f25d41dcb8dc57a629f64d138e53b7c71eaae90a4b08a"
+    }
+  ],
+  "shared_source_paths": [
+    "intake-006/source/src/xosg_math_sc0/backends/base.py",
+    "intake-006/source/src/xosg_math_sc0/interval.py",
+    "intake-006/source/src/xosg_math_sc0/linalg.py",
+    "intake-006/source/src/xosg_math_sc0/types.py"
+  ],
+  "qualification": "Proposed Q005 profiles; no production adoption or independent assurance"
+}
