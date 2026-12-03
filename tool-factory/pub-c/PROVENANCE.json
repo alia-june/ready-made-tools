@@ -1,0 +1,67 @@
+{
+  "release": "PUB-C/0.1.0",
+  "origin": "Operator-declared first-party AI-assisted development",
+  "license": "MIT for first-party portions; mpmath external BSD-3-Clause",
+  "sources_and_tests": [
+    {
+      "path": "boundary_check.py",
+      "sha256": "5f9cbe26dd5adc70b17809deb6a006bf31f683b6b75a0eac7bff43a534d7c323",
+      "bytes": 1846
+    },
+    {
+      "path": "intake-006/source/protocol/operation_contracts.v0.6.json",
+      "sha256": "d9e6a0ea22788159f6168480f76599c5fe39eed8f2dcfc455066fd56009b32d2",
+      "bytes": 9801
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/backends/base.py",
+      "sha256": "eba737a1c31aa97afcede3928a2693becbd2b933ce23a20068bd200593ad2a20",
+      "bytes": 891
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/backends/exact.py",
+      "sha256": "581dcff19db7dbcdb4114c57b92e862120df4fc6fda81fb7b090bbfa7e53073b",
+      "bytes": 3196
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/contracts.py",
+      "sha256": "0a33caac7eeb180996ed8151f30fe97c3ddf306fcc4a1f4efc4d8f8c7c1f8c8c",
+      "bytes": 19964
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/interval.py",
+      "sha256": "1f3c413fa24ee559b8c5c77b6682c6cce4d02ff0245515e44cf63105b7dc1c2c",
+      "bytes": 10255
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/linalg.py",
+      "sha256": "b77fe52ad8f5330e296386ddeeec032e3fa35593d31e9cfef681ab416da4beb2",
+      "bytes": 6994
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/types.py",
+      "sha256": "70f6daa34da4fff4f5d1193d75e6b9307f437642ca978a270450d97881a476f0",
+      "bytes": 1369
+    },
+    {
+      "path": "qualification/tests/pilot_006ab_only.py",
+      "sha256": "d05da93aee567e57601fea6556d126b46e4a19e730a86005d466a46279f4d010",
+      "bytes": 7335
+    },
+    {
+      "path": "qualification/tests/pilot_006c_only.py",
+      "sha256": "824665dc415f174a9d96619447a52ad03e5d98de86b17bc16d2043fb8a893b34",
+      "bytes": 6186
+    },
+    {
+      "path": "qualification/tests/pilot_006j.py",
+      "sha256": "41753d41885de39a4cf6cb5e03c34aa7d65a3e11a32be01931dd46be30fe6ce5",
+      "bytes": 7158
+    },
+    {
+      "path": "requirements-tested.txt",
+      "sha256": "a699f46ed76bd216f1081b6b2330e4fb45d7c8c5a5354b208694d6590a5a8645",
+      "bytes": 14
+    }
+  ]
+}

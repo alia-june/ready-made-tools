@@ -1,0 +1,94 @@
+{
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1066,
+      "sha256": "ee0b4e9add0f461371352f2650c8f6b693c1e658a3ea5a82ce82e0c408a05d09"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 302,
+      "sha256": "c0ba122b80f4b764bbf1d5480f9939f441e752579967b3beb15266fe3f72ba54"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 2318,
+      "sha256": "6fdd89dd6a88cad454defffc0f7f6395c9a844b10aba8bc5d7fbf8c5db1583a8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3708,
+      "sha256": "62ff17bd7472088926576a60a330d75e2b6d0a18d245178b8c0f43fbea677de1"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 518,
+      "sha256": "9a5661fdce4c84bca284d0a0e1b92f17786a8fec3eb0769676a9f001dd630b22"
+    },
+    {
+      "path": "THIRD_PARTY_LICENSES/mpmath-1.3.0.txt",
+      "bytes": 1537,
+      "sha256": "c26cae81da4508e5e249985777a33821f183223ebb74d7f8cfbf90fe7eef2fb7"
+    },
+    {
+      "path": "boundary_check.py",
+      "bytes": 1846,
+      "sha256": "5f9cbe26dd5adc70b17809deb6a006bf31f683b6b75a0eac7bff43a534d7c323"
+    },
+    {
+      "path": "intake-006/source/protocol/operation_contracts.v0.6.json",
+      "bytes": 9801,
+      "sha256": "d9e6a0ea22788159f6168480f76599c5fe39eed8f2dcfc455066fd56009b32d2"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/backends/base.py",
+      "bytes": 891,
+      "sha256": "eba737a1c31aa97afcede3928a2693becbd2b933ce23a20068bd200593ad2a20"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/backends/exact.py",
+      "bytes": 3196,
+      "sha256": "581dcff19db7dbcdb4114c57b92e862120df4fc6fda81fb7b090bbfa7e53073b"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/contracts.py",
+      "bytes": 19964,
+      "sha256": "0a33caac7eeb180996ed8151f30fe97c3ddf306fcc4a1f4efc4d8f8c7c1f8c8c"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/interval.py",
+      "bytes": 10255,
+      "sha256": "1f3c413fa24ee559b8c5c77b6682c6cce4d02ff0245515e44cf63105b7dc1c2c"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/linalg.py",
+      "bytes": 6994,
+      "sha256": "b77fe52ad8f5330e296386ddeeec032e3fa35593d31e9cfef681ab416da4beb2"
+    },
+    {
+      "path": "intake-006/source/src/xosg_math_sc0/types.py",
+      "bytes": 1369,
+      "sha256": "70f6daa34da4fff4f5d1193d75e6b9307f437642ca978a270450d97881a476f0"
+    },
+    {
+      "path": "qualification/tests/pilot_006ab_only.py",
+      "bytes": 7335,
+      "sha256": "d05da93aee567e57601fea6556d126b46e4a19e730a86005d466a46279f4d010"
+    },
+    {
+      "path": "qualification/tests/pilot_006c_only.py",
+      "bytes": 6186,
+      "sha256": "824665dc415f174a9d96619447a52ad03e5d98de86b17bc16d2043fb8a893b34"
+    },
+    {
+      "path": "qualification/tests/pilot_006j.py",
+      "bytes": 7158,
+      "sha256": "41753d41885de39a4cf6cb5e03c34aa7d65a3e11a32be01931dd46be30fe6ce5"
+    },
+    {
+      "path": "requirements-tested.txt",
+      "bytes": 14,
+      "sha256": "a699f46ed76bd216f1081b6b2330e4fb45d7c8c5a5354b208694d6590a5a8645"
+    }
+  ]
+}
