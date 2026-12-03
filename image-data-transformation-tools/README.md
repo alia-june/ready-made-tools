@@ -15,7 +15,7 @@ PNG is the default for lossless encoding and alpha support. WebP is opt-in. Use 
 | Tool | Use it to |
 | --- | --- |
 | [Image codec converter](image_codec_converter.py) | Create a PNG or WebP derivative tree and its file manifest. |
-| [Batch conversion](image_conversion_batch.py) | Run independent jobs through one JSON input. A partial batch retains earlier outputs. |
+| [Batch conversion](BATCH_WALKTHROUGH.md) | Run independent jobs through one JSON input. The worked example shows why a partial batch retains earlier outputs. |
 | [Metadata strip](image_metadata_strip.py) | Write a metadata-minimized derivative from a prior manifest. |
 | [Metadata add](image_metadata_add.py) | Add a profile restricted to `title`, `description`, `creator`, `rights`, and `software`. |
 | [Offline test harness](image_derivative_test_harness.py) | Get a JSON receipt for the package tests. |

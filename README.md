@@ -4,27 +4,43 @@
 
 ## Choose by task
 
-| If you want to… | Start here | Status |
+Pick by the result you want. Some tools create local files; others return only a proposal, a receipt, or research evidence.
+
+| If you want to… | Start here | What you get |
 | --- | --- | --- |
-| Convert a batch of images or make copies with less metadata | [Image Data Transformation Tools](image-data-transformation-tools/README.md) | Local tools; separate output files |
+| Convert images or make copies with less metadata | [Single image and metadata](image-data-transformation-tools/README.md#worked-example-one-image-one-receipt) · [Batch walkthrough](image-data-transformation-tools/BATCH_WALKTHROUGH.md) | Local derivative files, manifests, and JSON receipts |
 | Examine how a declared bundle becomes Python, or inspect how a short text is parsed | [Code-Lexigraph](code-lexigraph/README.md) · [NLP Offline Interpreter](nlp-offline-interpreter/README.md) | Source kits; neither runs generated code or commands |
 | Inspect or copy a data structure with a standalone utility | [Recovery Data Tools](recovery-data-tools/README.md) · [Inspect vs. copy walkthrough](guides/recovery-copy-choices.md) | Seven MIT source previews, tested on Linux; not a recovery runtime |
 | Inspect sixteen independently packaged research interfaces for data, language, mathematics and numerical evidence | [Tool Factory](tool-factory/README.md) | Four MIT first-party source previews; not a production runtime |
 | Understand what the offline handshake experiment checks | [Offline Handshake Review](offline-handshake-review/README.md) | Experimental documentation; no live authentication or authority |
 | Explore what synthetic evidence can and cannot establish | [SF API Application](sf-api-application/README.md) | Research preview; production locked |
 | Validate and package an image request for Lattice | [Lattice Image Data Adapter](lattice-image-data-adapter/README.md) | Runnable offline Python program; does not process images |
+| Compare two proposed forms of a policy | [Ready-Made Mocks](ready-made-mocks/README.md) | A paper exercise, not an installed policy |
+| Read the frozen research record for agentic control | [Barrier Agentic Control](#test-your-metal--barrier-agentic-control) | Experimental evidence only. **Do not deploy.** |
 
-Experimental agent-control research is described below. **Do not deploy it.**
+## Read the output before acting
+
+| What you see | What it tells you |
+| --- | --- |
+| Image converter: `CONVERTED` | Look at `converted` and `skipped_existing` to tell a new write from a skip. The manifest identifies input and output bytes. |
+| Batch: `PARTIAL` | Some jobs completed and some were refused. Read each job receipt; there is no batch rollback. |
+| Lattice adapter: `PREPARED_CONTRACT_ONLY` | The request was wrapped. No image was processed or sent anywhere. |
+| [Handshake v0.8.0 verification record](offline-handshake-review/PUBLIC_VERIFICATION.md): 264 passed, 0 failed | Recorded checks for the published offline source kit. No trusted peer identity, live authentication, or runtime authorization was established. |
+| [SF synthetic harness record](sf-api-application/synthetic-harness-toolkit/VALIDATION.json): 21 controls passed; 76 example checks | The recorded report met the tested criteria. That cannot establish that a report producer is trusted or that the claims are true. |
+
+A runnable example here is an invitation to inspect a prototype with the stated inputs. A recorded result belongs to the version and scope that produced it.
 
 ## Test your metal — Barrier Agentic Control
 
 Research toward a **closed, secure, idiosyncratic environment** for agentic control: explicit authority, mandatory sentinel evidence, constrained state transitions, and auditable local mock effects.
 
-[v0.19 step-by-step how-to](agentic-control/HOWTO.md) · [R5 step-by-step how-to](agentic-control/reductive-r5/HOWTO.md)
+[Research overview](agentic-control/README.md) · [v0.19 step-by-step how-to](agentic-control/HOWTO.md) · [R5 step-by-step how-to](agentic-control/reductive-r5/HOWTO.md)
 
 > **Historical R5 registers:** Five archived indexes refer to four record types that are not included in this public checkout. Those index files are checksum-pinned and have been left unchanged; their missing links are not download locations.
 
 **Experimental research only. Do not deploy.** R5 and v0.19 are no longer staged for review, but production release remains on hold. The local simulator retains open rollback, cloning, transport-authentication, and receipt-origin limitations. Review only in an externally isolated environment with synthetic inputs.
+
+## Image tools and Lattice adapter
 
 Small, locally runnable Python tools for creating image derivatives, processing conversion batches, and applying constrained metadata changes. JSON requests and receipts make the utilities usable from scripts and reviewed automation workflows. Generated manifests record file hashes and processing details so outputs remain traceable to their inputs.
 
@@ -35,7 +51,7 @@ The Lattice Image Data Adapter is a runnable Python program. It checks the reque
 | Need | Shipped tool | Result |
 | --- | --- | --- |
 | Convert an image directory | [Image codec converter](image-data-transformation-tools/image_codec_converter.py) | A separate PNG or explicitly selected WebP derivative tree and `conversion-manifest.json` |
-| Process multiple conversion jobs | [Conversion batch](image-data-transformation-tools/image_conversion_batch.py) | Independent jobs carried in one JSON request, with a batch receipt |
+| Process multiple conversion jobs | [Conversion batch](image-data-transformation-tools/BATCH_WALKTHROUGH.md) | Independent jobs carried in one JSON request, with a batch receipt |
 | Minimize derivative metadata | [Metadata strip](image-data-transformation-tools/image_metadata_strip.py) | A separate derivative tree and `metadata-strip-manifest.json` |
 | Add a constrained metadata profile | [Metadata add](image-data-transformation-tools/image_metadata_add.py) | A separate derivative tree with selected metadata and `metadata-add-manifest.json` |
 | Check the image package | [Image test harness](image-data-transformation-tools/image_derivative_test_harness.py) | One JSON receipt for the offline image test suite |
@@ -96,8 +112,7 @@ Create `conversion-request.json` in that directory, replacing these example path
 Run the converter and save its JSON receipt:
 
 ```powershell
-Get-Content -Raw .\conversion-request.json |
-  python .\image_codec_converter.py --json > .\conversion-receipt.json
+cmd /c "python -B image_codec_converter.py --json < conversion-request.json > conversion-receipt.json"
 ```
 
 For several independent jobs, use the batch utility. For metadata processing, pass a generated manifest to the stripping or addition stage and select another output directory. The [package guide](image-data-transformation-tools/README.md) contains metadata request examples and commands.
