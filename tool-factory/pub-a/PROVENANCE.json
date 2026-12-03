@@ -1,0 +1,47 @@
+{
+  "release": "PUB-A/0.1.0",
+  "origin": "Operator-declared first-party AI-assisted development",
+  "license": "MIT for first-party portions; historical notice retained",
+  "sources_and_tests": [
+    {
+      "path": "intake-001/canonical-json/canonical.py",
+      "sha256": "f239a082524c89c0a5bdda067935f32c24f9b64849dee1c3a95035f79a4e8d4d",
+      "bytes": 3139
+    },
+    {
+      "path": "intake-005/lexical-primitives/lexicon_core/collisions.py",
+      "sha256": "43efe90b42a07608b626e7ac233991542bf57c6e5ade1e7869b2cf6937a78e97",
+      "bytes": 1211
+    },
+    {
+      "path": "intake-005/lexical-primitives/lexicon_core/morphology.py",
+      "sha256": "0e512956eeda10f19e7c11510b45c1524a729ed7d12a249753e73868ab9e8a68",
+      "bytes": 1503
+    },
+    {
+      "path": "intake-005/lexical-primitives/lexicon_core/normalize.py",
+      "sha256": "2df47ffdd1b60c23ceaf9a2bbf5bfb6267043b6a25f62d40e8d7dcaec63454ee",
+      "bytes": 1090
+    },
+    {
+      "path": "intake-005/lexical-primitives/lexicon_core/synthesis.py",
+      "sha256": "34874c96f6a3566bfb86f67a88c2cf76988cfdda90e01ef27d571e47b99174aa",
+      "bytes": 3276
+    },
+    {
+      "path": "qualification/tests/pilot_001b_only.py",
+      "sha256": "caa9b61be84489526c5c16a77f8fca4118d8fb3da7a7c703fd26d9bd9c40c06e",
+      "bytes": 3959
+    },
+    {
+      "path": "qualification/tests/pilot_005a.py",
+      "sha256": "4f841280bf540ecd6d74b2a567a2fe70a3633220fdc287eb2e3dce5e64ead66e",
+      "bytes": 7099
+    },
+    {
+      "path": "qualification/tests/pilot_005bce.py",
+      "sha256": "ad9099160110a85543c27389e3e0946a37d128c980edbbf1fbb38e8974afc9d6",
+      "bytes": 8313
+    }
+  ]
+}
