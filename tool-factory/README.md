@@ -1,79 +1,96 @@
 # Tool Factory
 
-**Public research previews · PUB-A and PUB-B v0.1.0 · MIT for first-party material**
+**Small tools. Explicit contracts. Inspectable evidence.**
 
-When a larger system disagrees with itself, it helps to have small parts you can inspect on their own. Tool Factory publishes nine Python interfaces for working with local data and structured language. You can turn a JSON value into repeatable bytes, find records that share a normalized spelling, or see what a phrase could mean to a command catalog before anything acts on it.
+Four independently distributed Python research editions, sixteen selected interfaces, one practical principle: a useful component should say exactly what it does, how it was tested, and where its claims stop.
 
-Start with **PUB-A** for data preparation. Start with **PUB-B** for grammar, graphs, or command proposals. These are separate source previews, not an installable factory or an end-to-end pipeline.
+[Start here](README.md) · [Development TODO](TODO.md) · [Release ledger](RELEASES.md) · [Reproduction guide](REPRODUCE.md)
 
-> [!WARNING]
-> Use reviewed, finite local inputs in an isolated, unprivileged development environment. These previews do not provide a sandbox, authentication, or general CPU and memory limits. A checksum identifies bytes, a parse describes structure, and a proposal records a possible interpretation. None grants permission to execute.
+> [!IMPORTANT]
+> **Public research previews — v0.1.0.** These are source collections, not an installable factory, sandbox, security certification, or production system. Use reviewed finite inputs and an externally isolated, unprivileged environment. No output grants authority.
 
-## Choose a tool
+## Start with the problem, not the architecture
 
-### PUB-A: Standalone Data Primitives
+| Edition | Use it when you want to… | Interfaces | Start |
+| --- | --- | --- | --- |
+| PUB-A — Standalone data primitives | Make local data repeatable, comparable and easier to inspect. | 5 | [Guide](guides/pub-a/README.md) · [Release](pub-a/README.md) |
+| PUB-B — Restricted lexical research utilities | Explore structure and proposals without granting an action. | 4 | [Guide](guides/pub-b/README.md) · [Release](pub-b/README.md) |
+| PUB-C — Mathematical utilities | Compute exact values and inspect numerical input contracts. | 4 | [Guide](guides/pub-c/README.md) · [Release](pub-c/README.md) |
+| PUB-D — Restricted numerical assurance research | Evaluate what a local calculation or fingerprint actually establishes. | 3 | [Guide](guides/pub-d/README.md) · [Release](pub-d/README.md) |
 
-| ID | Tool | Input → output |
-| --- | --- | --- |
-| 001-B | [Canonical JSON](pub-a/intake-001/canonical-json/canonical.py) | JSON text or supported Python values → a normalized value, canonical UTF-8 bytes, or a SHA-256 digest. |
-| 005-A | [Lexical Normalization](pub-a/intake-005/lexical-primitives/lexicon_core/normalize.py) | Text → case-folded, whitespace-normalized text, an ASCII-oriented token set, or simple suffix reductions. |
-| 005-B | [Spelling Collision Groups](pub-a/intake-005/lexical-primitives/lexicon_core/collisions.py) | Caller records → groups that share a normalized spelling, with references to the original records. |
-| 005-C | [Morphology and Inflection Groups](pub-a/intake-005/lexical-primitives/lexicon_core/morphology.py) | Feature strings or caller records → parsed features or inflections grouped by lemma. |
-| 005-E | [Definition Ranking](pub-a/intake-005/lexical-primitives/lexicon_core/synthesis.py) | Caller-supplied definitions → a heuristic ranking. No dictionary is supplied. |
+## The sixteen interfaces
 
-[Read the PUB-A setup, qualification commands, and limitations.](pub-a/README.md)
+### PUB-A — Standalone data primitives
 
-### PUB-B: Restricted Lexical Research Utilities
+| ID | Interface | Input → output | Boundary |
+| --- | --- | --- | --- |
+| 001-B | [Canonical JSON](pub-a/intake-001/canonical-json/canonical.py) | Supported JSON/Python value → NFC/int64 canonical bytes and SHA-256 digest | Rejects duplicate keys and floats; not RFC 8785; no comprehensive resource limit. |
+| 005-A | [Lexical normalization](pub-a/intake-005/lexical-primitives/lexicon_core/normalize.py) | Text → case-folded normalized spelling, ASCII-oriented tokens and heuristic roots | Not a multilingual parser; a heuristic root may be empty. |
+| 005-B | [Collision grouping](pub-a/intake-005/lexical-primitives/lexicon_core/collisions.py) | Records → groups sharing normalized spelling | Blank terms omitted; records remain mutable aliases. |
+| 005-C | [Morphology grouping](pub-a/intake-005/lexical-primitives/lexicon_core/morphology.py) | Feature strings and records → features and lemma groups | Case-sensitive grouping; possible null-to-text coercion. |
+| 005-E | [Definition ranking](pub-a/intake-005/lexical-primitives/lexicon_core/synthesis.py) | Supplied candidate definitions → heuristic ranks and cues | Repeated definitions influence ranking; no dictionary or truth determination. |
 
-| ID | Tool | Input → output |
-| --- | --- | --- |
-| 005-D | [Relation Traversal](pub-b/intake-005/lexical-primitives/lexicon_core/relations.py) | A start node and finite adjacency map → discovered nodes with depth, parent, and relation, plus a truncation flag. |
-| 005-F | [Manual-Vocabulary Grammar Parser](pub-b/intake-005/grammar/grammar_parser.py) | Text and a manually supplied vocabulary → candidate parse trees. |
-| 005-I | [Command Alias Resolver](pub-b/intake-005/file-cli/command_aliases.py) | A phrase and synthetic alias rules → candidate commands and arguments for review. |
-| 005-J | [Session History and Proposal Helpers](pub-b/intake-005/file-cli/semantic_layers.py) | Prior choices or trusted fixture callbacks → local suggestions, reranked candidates, or validated proposals. |
+### PUB-B — Restricted lexical research utilities
 
-[Read the PUB-B setup, qualification commands, and limitations.](pub-b/README.md)
+| ID | Interface | Input → output | Boundary |
+| --- | --- | --- | --- |
+| 005-D | [Relation traversal](pub-b/intake-005/lexical-primitives/lexicon_core/relations.py) | Start node and adjacency map → discovered nodes and truncation flag | Output quota is per parent; inspected edges are not bounded. |
+| 005-F | [Manual-vocabulary grammar](pub-b/intake-005/grammar/grammar_parser.py) | Text → candidate parse trees within manual vocabulary profile | Optional WordNet and CLI paths not qualified. |
+| 005-I | [Alias resolver](pub-b/intake-005/file-cli/command_aliases.py) | Phrase and catalog → candidate command and arguments | Synthetic catalogs only; resolution grants no execution permission. |
+| 005-J | [Session history / proposal helpers](pub-b/intake-005/file-cli/semantic_layers.py) | History and trusted fixture callbacks → suggestions or validated proposals | Not a durable ledger; callback code is not sandboxed. |
 
-## See the boundary in the output
+### PUB-C — Mathematical utilities
 
-These are expected results for small synthetic inputs, traced from the published source. In each example, the function is already imported from the linked module.
+| ID | Interface | Input → output | Boundary |
+| --- | --- | --- | --- |
+| 006-A | [Exact rational arithmetic](pub-c/intake-006/source/src/xosg_math_sc0/backends/exact.py) | Explicit supported request → rational result | Contract admission does not guarantee backend support. |
+| 006-B | [Linear algebra and residuals](pub-c/intake-006/source/src/xosg_math_sc0/linalg.py) | Small exact systems and matrix inputs → arithmetic or residual diagnostics | Residual is maximum absolute entry, not induced infinity norm. |
+| 006-C | [Rational and directed intervals](pub-c/intake-006/source/src/xosg_math_sc0/interval.py) | Supported interval inputs → rational/directed enclosures | Raw fraction coercion and strict interval-wire validation differ. |
+| 006-J | [Operation contracts](pub-c/intake-006/source/src/xosg_math_sc0/contracts.py) | Computation request → validation or contract rejection | Estimates and input limits do not contain backend execution. |
 
-**PUB-A · Same data, same bytes.** The DWSK-CJ-1 profile sorts object keys and removes insignificant whitespace. The order of array items is preserved.
+### PUB-D — Restricted numerical assurance research
 
-```pycon
->>> bytes_({"z": [2, 1], "a": "ink"})
-b'{"a":"ink","z":[2,1]}'
->>> bytes_({"a": "ink", "z": [2, 1]})
-b'{"a":"ink","z":[2,1]}'
+| ID | Interface | Input → output | Boundary |
+| --- | --- | --- | --- |
+| 006-D | [Numerical verification](pub-d/intake-006/source/src/xosg_math_sc0/verifier.py) | Request and result → bounded local check | Exact scalar operations and small solve/inverse; interval proof is scalar addition only. |
+| 006-H | [Numerical evidence](pub-d/intake-006/source/src/xosg_math_sc0/numerical.py) | Request and mutable result → mathematical assessment metadata | Evidence can become stale; floating estimates are model-based. |
+| 006-I | [Typed replay fingerprints](pub-d/intake-006/source/src/xosg_math_sc0/replay.py) | Typed request/result projection → SHA-256 digest | Unkeyed; excludes four result fields; no freshness or replay prevention. |
+
+## A guided tour
+
+The editions explore a sequence of questions. They are not an executable pipeline.
+
+```mermaid
+flowchart LR
+  A["A · Data identity"] -. "research relationship" .-> B["B · Interpretation"]
+  B -. "research relationship" .-> C["C · Computation"]
+  C -. "research relationship" .-> D["D · Local evidence"]
 ```
 
-DWSK-CJ-1 uses Unicode NFC and signed 64-bit integers, rejecting floats and keys that collide after normalization. It is not RFC 8785. Matching bytes or hashes say nothing about who supplied the data.
+- **Data:** two differently ordered objects may have the same canonical bytes; matching bytes are not authenticity.
+- **Language:** an alias can describe a proposed command without authorizing execution.
+- **Mathematics:** a request can satisfy a contract yet be unsupported by the selected backend.
+- **Evidence:** an exact local check can establish a mathematical identity without establishing execution origin, freshness or permission.
 
-**PUB-B · Follow a relation and show where you stopped.** The preview returns the first node when the per-parent output quota is one.
+## Reproduce the recorded scope
 
-```pycon
->>> graph = {"ink": [("pen", "used-with"), ("paper", "applied-to")]}
->>> result = traverse_relations("ink", graph, per_level_limit=1)
->>> [(n.node, n.depth, n.relation, n.parent) for n in result.nodes]
-[('pen', 1, 'used-with', 'ink')]
->>> result.truncated
-True
-```
+| Edition | Recorded checks per mode | Tested dependency profile |
+| --- | --- | --- |
+| [PUB-A](pub-a/README.md) | 13,886 | Python standard library |
+| [PUB-B](pub-b/README.md) | 6,752 | Python standard library (selected profiles) |
+| [PUB-C](pub-c/README.md) | 14,218 | Python + mpmath 1.3.0 |
+| [PUB-D](pub-d/README.md) | 13,078 | Python + NumPy 2.3.5 + mpmath 1.3.0 |
 
-The output quota is not a cap on how many edges the traversal can inspect. Use finite, trusted graphs. Likewise, an alias match is a proposal only. PUB-B does not dispatch shell commands or file actions, and it does not qualify the optional WordNet or grammar CLI path.
+Python 3.13.5 is the recorded qualification runtime. The counts are finite local fixture assertions, not independent proofs; PUB-D includes 4,302 shared interval checks. Some passing assertions deliberately reproduce a limitation. Do not sum the figures as a measure of safety. See [reproduction](REPRODUCE.md) and [release records](RELEASES.md).
 
-## Verify before reusing
+## Read before reuse
 
-- **Keep the editions intact.** PUB-A's lexical modules share `normalize.py`. Keep the published directory layout if you want to reproduce the fixed qualification runs.
-- **Check the exact files.** Each manifest lists byte counts and SHA-256 digests. Use it with a known revision; it checks identity, not authenticity. [PUB-A manifest](pub-a/MANIFEST.json) · [PUB-B manifest](pub-b/MANIFEST.json)
-- **Read test results at their stated scope.** Both editions document Python 3.13.5 qualification. PUB-A lists 1,546, 8,232, and 4,108 checks across three runners. PUB-B lists 6,752 checks per mode, including nine observations of boundaries, not mitigations. These are finite fixture results, not production acceptance.
-- **Review the security notes before running anything.** Qualification scripts load reviewed source; they do not isolate arbitrary code. No real command catalog, third-party lexical dataset, execution engine, or production trust authority is supplied. [PUB-A security](pub-a/SECURITY.md) · [PUB-B security](pub-b/SECURITY.md)
+- Preserve the original directory layouts: shared modules and fixed source pins matter.
+- Review each release's security scope and notices. Source preview does not mean safe for untrusted inputs.
+- A manifest is an inventory of expected bytes, not a trust anchor. Compare to a separately accepted revision.
+- Choose a backend explicitly; do not turn lexical suggestions, numerical results or fingerprints into automatic action.
+- See [TODO](TODO.md) for concrete open work. A publication milestone is not closure of a qualification obligation.
 
-## Provenance and license
+## License and provenance
 
-First-party source, tests, and documentation are offered under MIT. Development was AI-assisted. Preserve the edition's license and notices when reusing its files; PUB-A retains a historical notice without claiming it applies to the separate canonical JSON source.
-
-| Edition | Records |
-| --- | --- |
-| PUB-A | [Provenance](pub-a/PROVENANCE.json) · [License](pub-a/LICENSE) · [Notice](pub-a/NOTICE) |
-| PUB-B | [Provenance](pub-b/PROVENANCE.json) · [License](pub-b/LICENSE) · [Notice](pub-b/NOTICE) |
+First-party code, tests and documentation are MIT-licensed, with AI-assisted development disclosed. Existing notices remain intact. NumPy and mpmath are external dependencies, not bundled. PUB-A preserves a historical notice without asserting applicability to the separate canonical source. See each edition's [release ledger entry](RELEASES.md) for its license, provenance and security documents.

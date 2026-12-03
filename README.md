@@ -9,6 +9,7 @@
 | Convert a batch of images or make copies with less metadata | [Image Data Transformation Tools](image-data-transformation-tools/README.md) | Local tools; separate output files |
 | Examine how a declared bundle becomes Python, or inspect how a short text is parsed | [Code-Lexigraph](code-lexigraph/README.md) · [NLP Offline Interpreter](nlp-offline-interpreter/README.md) | Source kits; neither runs generated code or commands |
 | Inspect or copy a data structure with a standalone utility | [Recovery Data Tools](recovery-data-tools/README.md) | Seven MIT source previews, tested on Linux; not a recovery runtime |
+| Inspect sixteen independently packaged research interfaces for data, language, mathematics and numerical evidence | [Tool Factory](tool-factory/README.md) | Four MIT first-party source previews; not a production runtime |
 | Understand what the offline handshake experiment checks | [Offline Handshake Review](offline-handshake-review/README.md) | Experimental documentation; no live authentication or authority |
 | Explore what synthetic evidence can and cannot establish | [SF API Application](sf-api-application/README.md) | Research preview; production locked |
 | Validate and package an image request for Lattice | [Lattice Image Data Adapter](lattice-image-data-adapter/README.md) | Runnable offline Python program; does not process images |
