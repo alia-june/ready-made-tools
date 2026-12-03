@@ -22,6 +22,8 @@ Research toward a **closed, secure, idiosyncratic environment** for agentic cont
 
 [v0.19 step-by-step how-to](agentic-control/HOWTO.md) · [R5 step-by-step how-to](agentic-control/reductive-r5/HOWTO.md)
 
+> **Historical R5 registers:** Five archived indexes refer to four record types that are not included in this public checkout. Those index files are checksum-pinned and have been left unchanged; their missing links are not download locations.
+
 **Experimental research only. Do not deploy.** R5 and v0.19 are no longer staged for review, but production release remains on hold. The local simulator retains open rollback, cloning, transport-authentication, and receipt-origin limitations. Review only in an externally isolated environment with synthetic inputs.
 
 Small, locally runnable Python tools for creating image derivatives, processing conversion batches, and applying constrained metadata changes. JSON requests and receipts make the utilities usable from scripts and reviewed automation workflows. Generated manifests record file hashes and processing details so outputs remain traceable to their inputs.
