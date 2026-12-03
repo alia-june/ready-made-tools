@@ -20,6 +20,14 @@ This is a divergent seed of **SF API Foundation**, the principal theory project 
 
 These are separate research modules, not stages in a deployment pipeline.
 
+### Work through a concrete case
+
+- [P03: One known history, one unresolved question](guides/observational-ambiguity.md)
+- [P04: Read a checkpoint interrupted at its first write](guides/checkpoint-consistency.md)
+- [P05: Check one ledger's arithmetic, then split it in two](guides/bounded-allocation.md)
+
+The guides explain the examples and quote the saved results. The original module READMEs and reports remain beside the source in each tranche.
+
 ## A worked reading: two histories, one report
 
 Suppose two different modeled histories produce the same visible report. The report alone cannot tell you which history occurred. Keep both possibilities instead of selecting the more convenient one.
