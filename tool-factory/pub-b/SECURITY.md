@@ -1,0 +1,3 @@
+# Scope and security
+
+Use reviewed, finite local inputs and an externally isolated, unprivileged development environment. No sandbox or resource enforcement is provided. Relation traversal can inspect every supplied edge even at an output limit of one (observed with 4,096 repeated edges). The optional grammar CLI and WordNet path are not qualified; the WordNet adapter and data are absent. The alias module can read a caller-selected catalog file; only synthetic catalogs are tested. Provider callbacks are executable caller-supplied functions, not sandboxed; use only trusted local fixture callbacks. Proposal validation is not authorization, authentication, or command execution. No operational catalog, file dispatcher, network provider or durable ledger is included.

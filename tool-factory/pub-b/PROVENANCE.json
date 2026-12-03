@@ -1,0 +1,47 @@
+{
+  "release": "PUB-B/0.1.0",
+  "origin": "Operator-declared first-party AI-assisted development",
+  "license": "MIT for first-party portions",
+  "sources_and_tests": [
+    {
+      "path": "intake-005/file-cli/command_aliases.py",
+      "sha256": "7deb460f85bccebd4e29248ad9a510c92de04e2feb745c61435c9fd5e0596b80",
+      "bytes": 11182
+    },
+    {
+      "path": "intake-005/file-cli/semantic_layers.py",
+      "sha256": "2f1fa549f3b05390b2949b178a3367792570b86781b5b784b5b0db054e15b048",
+      "bytes": 4578
+    },
+    {
+      "path": "intake-005/grammar/grammar_parser.py",
+      "sha256": "3ed5e23d5f1bd63da854fa2fe62c25f0c0c7bff1954e1393e44b4e57920a0ca4",
+      "bytes": 9798
+    },
+    {
+      "path": "intake-005/lexical-primitives/lexicon_core/relations.py",
+      "sha256": "105ee87eaf459f6b5573468583f37bdd317b960fe3d8d4221fe2ccd0bbb9febc",
+      "bytes": 2101
+    },
+    {
+      "path": "qualification/tests/pilot_005d_only.py",
+      "sha256": "c75cb63f7b68cda52d431a798cb02afe0ea9d184f23ff9c4fad712a63fecbb01",
+      "bytes": 5633
+    },
+    {
+      "path": "qualification/tests/pilot_005f_manual.py",
+      "sha256": "36e5bd6cb7d79577fedb0708d39552fafe7032e82f7602418c84cd7d9174bddc",
+      "bytes": 5918
+    },
+    {
+      "path": "qualification/tests/pilot_005ij.py",
+      "sha256": "afd320adec0de804d0ef3114719b011f8c573bbb107348983cf782c28973775c",
+      "bytes": 7989
+    },
+    {
+      "path": "qualification/tests/test_preview_boundary.py",
+      "sha256": "3e060f9d5b80199e11266546fc1aacfdd8ea11be979f7ab52e20e4d45deeae41",
+      "bytes": 2312
+    }
+  ]
+}
