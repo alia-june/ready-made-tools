@@ -1,72 +1,81 @@
-# image-data-transformation-tools
+# Image Data Transformation Tools
 
-Small local, JSON-in/JSON-out tools for making image derivatives and applying
-bounded metadata changes. The package is intentionally offline: it does not
-upload, publish, inspect remote repositories, or store credentials.
+Make a separate set of image files, then optionally strip supported metadata or add a small, explicit metadata profile. The tools run locally, read JSON requests, and return JSON receipts. The image files and manifests are written to disk; the receipt tells you what happened and where to find the manifest.
 
-PNG is the default output codec because it is lossless, broadly supported, and
-retains alpha. WebP is an explicit optional output codec. Source images are
-never overwritten.
+```text
+source images --> convert --> derivative tree + conversion-manifest.json
+                                  |
+                                  +--> strip --> separate tree + metadata-strip-manifest.json
+                                                      |
+                                                      +--> label --> separate tree + metadata-add-manifest.json
+```
 
-## Included tools
+PNG is the default for lossless encoding and alpha support. WebP is opt-in. Use a fresh, separate output directory for each stage. The tools do not upload or publish anything.
 
-| File | Purpose |
+| Tool | Use it to |
 | --- | --- |
-| `image_codecs.py` | Codec capability layer for PNG and WebP. |
-| `image_codec_converter.py` | Creates a selected-codec derivative tree and `conversion-manifest.json`. |
-| `image_conversion_batch.py` | Runs a set of independent conversion jobs from one JSON request. |
-| `image_metadata_strip.py` | Produces a separate metadata-minimized derivative tree from a manifest. |
-| `image_metadata_add.py` | Adds a constrained metadata profile to a separate derivative tree. |
-| `image_derivative_test_harness.py` | Emits one JSON receipt for the offline test suite. |
-
-The metadata stages accept only `title`, `description`, `creator`, `rights`,
-and `software`. They preserve decoded pixels and dimensions, and each stage
-writes a new manifest recording file hashes and the selected codec.
+| [Image codec converter](image_codec_converter.py) | Create a PNG or WebP derivative tree and its file manifest. |
+| [Batch conversion](image_conversion_batch.py) | Run independent jobs through one JSON input. A partial batch retains earlier outputs. |
+| [Metadata strip](image_metadata_strip.py) | Write a metadata-minimized derivative from a prior manifest. |
+| [Metadata add](image_metadata_add.py) | Add a profile restricted to `title`, `description`, `creator`, `rights`, and `software`. |
+| [Offline test harness](image_derivative_test_harness.py) | Get a JSON receipt for the package tests. |
 
 ## Install
 
-```powershell
+From this directory, preferably in a virtual environment:
+
+```sh
 python -m pip install -r requirements.txt
 ```
 
-## Convert an image tree
+Installation may fetch Pillow. The example and tests need no network service after installation.
 
-Create `conversion-request.json`:
+## Worked example: one image, one receipt
+
+Run from this directory with fresh `example-*` paths. Save this as `create_sample.py` and run `python -B create_sample.py`. It creates a synthetic 3 × 2 source image; the directory creation refuses to reuse an existing source folder.
+
+```python
+from pathlib import Path
+from PIL import Image
+
+source = Path("example-source")
+source.mkdir()
+Image.new("RGB", (3, 2), (40, 120, 200)).save(source / "sample.bmp")
+```
+
+Save this UTF-8 JSON as `conversion-request.json`:
 
 ```json
 {
   "request_id": "convert-001",
-  "input_dir": "D:\\Images Source",
-  "output_dir": "D:\\Images PNG",
+  "input_dir": "example-source",
+  "output_dir": "example-png",
   "codec": "png",
   "quality": 90,
   "overwrite": false
 }
 ```
 
-Then run:
+Run in a POSIX shell or Windows Command Prompt:
 
-```powershell
-Get-Content -Raw .\conversion-request.json |
-  python .\image_codec_converter.py --json > .\conversion-receipt.json
+```sh
+python -B image_codec_converter.py --json < conversion-request.json > conversion-receipt.json
+python -m json.tool conversion-receipt.json
 ```
 
-Omit `codec` to use PNG. Set `"codec": "webp"` only when a WebP derivative
-tree is intended. `quality` is recorded for both codecs and affects WebP.
+In PowerShell, put the redirection inside `cmd /c`, as in `cmd /c "python -B image_codec_converter.py --json < conversion-request.json > conversion-receipt.json"`.
 
-## Worked example: one image, one receipt
-
-Put one synthetic image named `sample.bmp` in the input folder. Use the conversion request above with PNG as the codec and a new, separate output folder. After a successful first run, expect this layout:
+The first run writes:
 
 ```text
-Images Source/
+example-source/
   sample.bmp
-Images PNG/
+example-png/
   sample.png
   conversion-manifest.json
 ```
 
-Expected receipt excerpt for this example (illustrative, not a captured run):
+Selected fields from the captured first-run receipt:
 
 ```json
 {
@@ -79,31 +88,45 @@ Expected receipt excerpt for this example (illustrative, not a captured run):
 }
 ```
 
-The receipt summarizes the job. The manifest's `records` entry pairs the `source` and `output` paths and carries their `source_sha256` and `output_sha256` digests. Compare those fields to identify the exact files involved. Review paths before sharing a receipt or manifest, since they can expose local folder names.
+The receipt gives totals and a `manifest_path`. Open `example-png/conversion-manifest.json` for the per-file evidence: absolute `source` and `output` paths, dimensions, byte counts, and separate SHA-256 hashes. Those hashes identify the encoded files; they are not expected to match across BMP and PNG. In the captured run, the source hash stayed unchanged and the decoded PNG pixels matched the BMP.
 
-## Strip metadata
+Run the same conversion a second time with `overwrite` still false and compare the counters:
+
+```json
+{
+  "status": "CONVERTED",
+  "image_count": 1,
+  "converted": 0,
+  "skipped_existing": 1
+}
+```
+
+`CONVERTED` alone does not mean a new image was written. A skip checks the existing image's dimensions, not pixel equality or provenance. Use a fresh output directory when you need a new derivative you can trace from the source. The converter also copies non-image files and rewrites applicable local links in copied Markdown, so inspect the output tree before sharing it.
+
+## Strip metadata, then add a profile
+
+Save this as `strip-request.json`:
 
 ```json
 {
   "request_id": "strip-001",
-  "input_manifest": "D:\\Images PNG\\conversion-manifest.json",
-  "output_dir": "D:\\Images PNG - Stripped",
+  "input_manifest": "example-png/conversion-manifest.json",
+  "output_dir": "example-stripped",
   "overwrite": false
 }
 ```
 
-```powershell
-Get-Content -Raw .\strip-request.json |
-  python .\image_metadata_strip.py > .\strip-receipt.json
+```sh
+python -B image_metadata_strip.py < strip-request.json > strip-receipt.json
 ```
 
-## Add a constrained metadata profile
+Then save this as `label-request.json` and feed it the manifest from the strip stage:
 
 ```json
 {
   "request_id": "label-001",
-  "input_manifest": "D:\\Images PNG - Stripped\\metadata-strip-manifest.json",
-  "output_dir": "D:\\Images PNG - Labeled",
+  "input_manifest": "example-stripped/metadata-strip-manifest.json",
+  "output_dir": "example-labeled",
   "overwrite": false,
   "metadata": {
     "creator": "Example creator",
@@ -112,20 +135,25 @@ Get-Content -Raw .\strip-request.json |
 }
 ```
 
-```powershell
-Get-Content -Raw .\label-request.json |
-  python .\image_metadata_add.py > .\label-receipt.json
+```sh
+python -B image_metadata_add.py < label-request.json > label-receipt.json
 ```
+
+The captured strip receipt included `"status": "STRIPPED", "stripped": 1`; the add receipt included `"status": "ADDED", "added": 1`. Both metadata manifests recorded `pixel_verified: true` and matching source and output decoded pixel hashes. The final PNG contained the example creator field. Metadata minimization does not anonymize an image: its pixels can still identify people or places, and receipts and manifests can contain local paths.
+
+## Which receipt did you get?
+
+- **`CONVERTED`** comes from this converter. Read `converted`, `skipped_existing`, and the manifest before deciding what happened.
+- **`PREPARED_CONTRACT_ONLY`** comes from the [Lattice Image Data Adapter](../lattice-image-data-adapter/README.md). It packages the request and writes no derivative.
+- **`REFUSED`** in converter JSON mode exits with code 2. A failure is not a rollback guarantee; inspect the output before retrying. A batch can report `PARTIAL` if an earlier job completed.
 
 ## Test
 
-```powershell
-python .\image_derivative_test_harness.py > .\test-receipt.json
-python -m unittest discover -s .\tests -v
+```sh
+python -B -m unittest discover -s tests -v
+python -B image_derivative_test_harness.py
 ```
 
-The tests use temporary images and no network service.
+The worked chain and all 14 tests passed on Linux with Python 3.12.16 and Pillow 13.0.0. This is a local prototype result, not cross-platform validation.
 
-## License
-
-This tool is distributed under the repository-root [MIT License](../LICENSE).
+[Back to Ready-Made Tools](../README.md) · [MIT license](../LICENSE)
