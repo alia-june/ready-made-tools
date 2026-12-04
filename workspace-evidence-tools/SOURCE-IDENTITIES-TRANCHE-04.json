@@ -1,0 +1,18 @@
+{
+  "scope": "one standalone offline research utility",
+  "source_test_git_blob_ids": {
+    "offline-evidence-validation/evidence_validation.py": "9fda57bb938ae0187715626579facc251e063d8c",
+    "offline-evidence-validation/test_evidence_validation.py": "fad39b6dbc1b2d94f6b12b2d5a185c8a99f3bf1d"
+  },
+  "recorded_validation": {
+    "platform": "Linux 6.18.64 x86_64",
+    "python": "3.13.5",
+    "ordinary": 12,
+    "optimized": 12,
+    "skipped": 0,
+    "fresh_publication_rerun": false,
+    "negative_controls": "included; documented limitations reproduced"
+  },
+  "production_qualification": false,
+  "authority": "NONE"
+}
