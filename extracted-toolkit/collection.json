@@ -1,0 +1,56 @@
+{
+  "status": "source_preview",
+  "destination": {
+    "repository": "https://github.com/alia-june/ready-made-tools",
+    "branch": "main",
+    "inspected_commit": "1b8bee004216936fcadf46d73245b34ca99fad1e",
+    "proposed_directory": "extracted-toolkit"
+  },
+  "catalog_entry": {
+    "collection": "Extracted Toolkit",
+    "path": "extracted-toolkit/",
+    "description": "Independent local helpers for artifact integrity, packed pixel comparison, and deterministic sampling."
+  },
+  "python": "3.13+",
+  "test_command": "python -B -m unittest discover -s extracted-toolkit -v",
+  "placement_notes": {
+    "artifact_integrity.py": "Compare caller-selected files against a manifest and check generic ZIP directory metadata. The existing Discovery verifier handles a narrower evidence archive profile and verifies member data. Workspace Evidence admission handles parsed snapshot descriptors.",
+    "bitmap_regions.py": "Consumes packed pixels supplied by callers. Cross-link from the image tools. Image decoding and shader comparison remain separate.",
+    "review_sampling.py": "Uses a versioned rank scheme for new review samples. Published ranks and dataset-specific selection policies stay with their source workflows.",
+    "grammar.py": "Use the existing Tool Factory 005-F published manual-vocabulary grammar. Omit the local duplicate from this batch.",
+    "remaining_pilot": "Keep Rust binding documentation in its separately licensed component. Other pilot modules remain available in the local extraction bundle."
+  },
+  "source_notices": {
+    "artifact_integrity.py": "New implementation of general manifest and ZIP metadata checks. Donor IDs identify behavior reviewed during extraction.",
+    "review_sampling.py": "New implementation of stratified selection using a versioned rank encoding. Donor IDs identify behavior reviewed during extraction.",
+    "bitmap_regions.py": "Adapted from a Lunar Flower publication tool. See BITMAP-LICENSE for the retained MIT notice."
+  },
+  "components": {
+    "artifact_integrity.py": {
+      "donors": [
+        "tool_0236",
+        "tool_0291",
+        "tool_0368",
+        "tool_0213",
+        "tool_0126"
+      ],
+      "entry_points": [
+        "manifest(root, names)",
+        "verify_manifest(root, expected, names)",
+        "preflight_zip(path, expected_sha256=None)"
+      ],
+      "scope": "Read-only manifest records and comparison on explicit file sets. ZIP preflight checks optional digest and member names and types."
+    },
+    "bitmap_regions.py": {
+      "donor": "tool_0207",
+      "scope": "Hash packed bitmap regions independently of the shader comparison and image decoding."
+    },
+    "review_sampling.py": {
+      "donors": [
+        "tool_0113",
+        "tool_0394"
+      ],
+      "scope": "Caller-selected strata and IDs, with a versioned rank encoding distinct from historical ranks."
+    }
+  }
+}
