@@ -44,3 +44,10 @@ Prior qualification: 13 tests per ordinary and optimized mode (26 successful exe
 ## Additional research tool — tranche 04
 
 - [Offline evidence validation](offline-evidence-validation/README.md): caller-supplied report and test-transcript consistency checks. No I/O or execution. Prior qualification: 12 tests per ordinary and optimized mode (24 successful executions), including documented negative controls. See [tranche 04 source identities](SOURCE-IDENTITIES-TRANCHE-04.json). Not an independent attestation or a sole release gate.
+
+## Additional research tools — tranche 05
+
+- [Persistent obligation ledger](persistent-obligation-ledger/README.md): revision-checked synthetic obligation-state and history records in a dedicated caller-owned scratch SQLite database.
+- [Ledger transaction glue](ledger-transaction-glue/README.md): optional guarded transaction adapter; prefer it over raw writes. Unlike preceding pure-data tools, these components intentionally mutate their own database tables. Never use shared or operational databases. No process actions or recovery authority.
+
+Prior qualification: 12 tests per ordinary and optimized mode (24 successful executions). See [tranche 05 source identities](SOURCE-IDENTITIES-TRANCHE-05.json). No fresh publication rerun.

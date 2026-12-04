@@ -1,0 +1,25 @@
+{
+  "scope": "standalone scratch obligation ledger and optional transaction adapter",
+  "source_test_git_blob_ids": {
+    "persistent-obligation-ledger/obligations.py": "105750210b7618c5e97ea24638fb76ab2568e685",
+    "persistent-obligation-ledger/test_obligations.py": "eebbdf3e5f12d7fbf919ac810df74c994a903c5a",
+    "ledger-transaction-glue/ledger_glue.py": "ce68a8f9acc807192adfc7c58e06e2d5eb2f9795",
+    "ledger-transaction-glue/obligations.py": "105750210b7618c5e97ea24638fb76ab2568e685",
+    "ledger-transaction-glue/test_ledger_glue.py": "c3d30c501afe6d6374757b42b25a05cf9adeed67"
+  },
+  "recorded_validation": {
+    "platform": "Linux 6.18.64 x86_64",
+    "python": "3.13.5",
+    "sqlite": "3.46.1",
+    "ordinary": 12,
+    "optimized": 12,
+    "skipped": 0,
+    "transition_pairs": 49,
+    "allowed": 10,
+    "refused": 39,
+    "fresh_publication_rerun": false
+  },
+  "production_qualification": false,
+  "authority": "NONE",
+  "mutation_scope": "dedicated exclusively owned scratch database only"
+}
