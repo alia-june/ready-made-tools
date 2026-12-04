@@ -1,0 +1,24 @@
+{
+  "collection": "workspace-evidence-tools",
+  "scope": "four standalone research utilities",
+  "source_test_git_blob_ids": {
+    "verified-byte-assembly/verified_bytes.py": "338484d326d9f05caa303d063360aa6bd9bf8f91",
+    "verified-byte-assembly/test_verified_bytes.py": "aaaa0678f855c0bf887efa4df9f37d0109491121",
+    "manifest-record-admission/admission.py": "d04b1610a8e931b860a59b975bd45311f0bc964a",
+    "manifest-record-admission/test_admission.py": "f4fbdbd33d94e1d2fc3329ec4ee5f624b86411ac",
+    "quorum-claim-assessment/quorum.py": "70aab10684f3bc411a0e7cbee4ccd55ba704abf4",
+    "quorum-claim-assessment/test_quorum.py": "250bdb6f4367ae74f495ca05712abb66bc1ce8d6",
+    "contextual-evidence-assessment/receipt.py": "a109f9572985feb9b6d1e609a68c0ce507bfb8e9",
+    "contextual-evidence-assessment/test_receipt.py": "1dc6afa6ab5ace9e49c06e808406f204be94b9fb"
+  },
+  "recorded_validation": {
+    "platform": "Linux x86_64",
+    "python": "3.13.5",
+    "ordinary": 22,
+    "optimized": 22,
+    "skipped": 0,
+    "fresh_publication_rerun": false
+  },
+  "production_qualification": false,
+  "authority": "NONE"
+}
