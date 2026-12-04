@@ -40,3 +40,7 @@ Prior qualification: 13 tests per ordinary and optimized mode (26 successful exe
 ## Additional research tool — tranche 03
 
 - [Linux object observation](linux-object-observation/README.md): fixed-name, directory-descriptor-relative metadata observation. No content reads or filesystem mutation by the runtime. Prior qualification: eight tests per ordinary and optimized mode (16 successful executions). See [tranche 03 source identities](SOURCE-IDENTITIES-TRANCHE-03.json). Linux only; metadata is not byte identity or authorization.
+
+## Additional research tool — tranche 04
+
+- [Offline evidence validation](offline-evidence-validation/README.md): caller-supplied report and test-transcript consistency checks. No I/O or execution. Prior qualification: 12 tests per ordinary and optimized mode (24 successful executions), including documented negative controls. See [tranche 04 source identities](SOURCE-IDENTITIES-TRANCHE-04.json). Not an independent attestation or a sole release gate.
