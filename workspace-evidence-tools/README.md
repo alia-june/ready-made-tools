@@ -29,3 +29,10 @@ Recorded qualification used Python 3.13.5 on Linux x86_64, isolated scratch dire
 ## License
 
 The upstream MIT notice is preserved verbatim in LICENSE. Source and test bytes are unchanged from the qualified extraction. The parent kit and private operational records are not included.
+
+## Additional research tools — tranche 02
+
+- [Canonical data codec](canonical-data-codec/README.md): canonical JSON normalization, encoding and digest calculation.
+- [Detached representation decoder](detached-representation-decoder/README.md): decode verified byte chunks in JSONL, XML or SQLite form; fixture writers are test-only.
+
+Prior qualification: 13 tests per ordinary and optimized mode (26 successful executions), including 192 round-trip comparisons per mode. See [tranche 02 source identities](SOURCE-IDENTITIES-TRANCHE-02.json). These tools are additional to the original four above; the same no-authority boundary applies.
