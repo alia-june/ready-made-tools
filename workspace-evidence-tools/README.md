@@ -36,3 +36,7 @@ The upstream MIT notice is preserved verbatim in LICENSE. Source and test bytes 
 - [Detached representation decoder](detached-representation-decoder/README.md): decode verified byte chunks in JSONL, XML or SQLite form; fixture writers are test-only.
 
 Prior qualification: 13 tests per ordinary and optimized mode (26 successful executions), including 192 round-trip comparisons per mode. See [tranche 02 source identities](SOURCE-IDENTITIES-TRANCHE-02.json). These tools are additional to the original four above; the same no-authority boundary applies.
+
+## Additional research tool — tranche 03
+
+- [Linux object observation](linux-object-observation/README.md): fixed-name, directory-descriptor-relative metadata observation. No content reads or filesystem mutation by the runtime. Prior qualification: eight tests per ordinary and optimized mode (16 successful executions). See [tranche 03 source identities](SOURCE-IDENTITIES-TRANCHE-03.json). Linux only; metadata is not byte identity or authorization.
