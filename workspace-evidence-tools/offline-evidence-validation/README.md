@@ -1,5 +1,10 @@
 # Offline evidence validation
 
+**Data-only consistency checks · Python standard library**
+
+[Collection](../README.md) · [Repository home](../../README.md) · [Source and test identities](../SOURCE-IDENTITIES-TRANCHE-04.json)
+
+
 Standalone standard-library Python research utility extracted from a Durable Workspace Kit validation harness. Operates exclusively on supplied values and transcript text; no file or network I/O, process creation, execution, or publication. Eleven original definitions retained.
 
 ## API and scope

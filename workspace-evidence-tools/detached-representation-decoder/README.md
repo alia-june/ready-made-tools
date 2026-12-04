@@ -1,5 +1,10 @@
 # Detached representation decoder
 
+**Detached in-memory decoding · Test fixtures write temporary files**
+
+[Collection](../README.md) · [Repository home](../../README.md) · [Source and test identities](../SOURCE-IDENTITIES-TRANCHE-02.json)
+
+
 Research decoder for supplied immutable byte chunks, supporting JSONL, typed XML and rollback-profile SQLite images. Public runtime entry point: dwsk009.detached.decode(kind, chunks, *, expected_size, expected_sha256). Runtime modules: __init__.py, canonical.py, verified_bytes.py, detached.py. No filesystem acquisition or recovery action. SQLite decode uses an in-memory connection, checked trusted_schema=OFF and query_only=ON, expected schema and integrity checks.
 
 ```python

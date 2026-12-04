@@ -1,5 +1,7 @@
 # Text-only recipes: inspect, distinguish, trace, refuse
 
+[Repository home](../README.md) · [Complete documentation map](../guides/README.md)
+
 These examples use synthetic text and JSON with the two shipped source kits. They show useful evidence you can obtain before deciding what to do next. None turns a sentence into an authorized action or runs generated Python.
 
 | Recipe | Practical question | What you inspect |
