@@ -15,6 +15,7 @@ Small, inspectable components with explicit inputs, reproducible examples, local
 
 | Collection | Use it when you need to… | Output and boundary |
 | --- | --- | --- |
+| [Discovery Verification Tools](discovery-verification-tools/README.md) | Check a captured discovery archive and evaluate offline policy predicates | Three read-only source modules; no extraction, live authentication or publication authority. |
 | [Workspace Evidence Tools](workspace-evidence-tools/README.md) | Verify bytes, canonicalize data, decode snapshots, assess claims, inspect metadata or record modeled obligations | Ten Python tools and adapters; eight observation/data tools and two bounded scratch-database components. No actual recovery authority. |
 | [Recovery Data Tools](recovery-data-tools/README.md) | Inspect or copy data and normalize diagnostics | Seven independent Python/C11 primitives. No full recovery runtime. |
 | [Tool Factory](tool-factory/README.md) | Explore data identity, lexical structure, exact mathematics and numerical evidence | Sixteen selected interfaces across four research editions; not an installed factory. |
@@ -87,6 +88,7 @@ For more concrete examples, see each collection's own README. A tool's result mu
 
 | Collection | Where to read the recorded scope |
 | --- | --- |
+| Discovery Verification Tools | [Historical integrated-suite evidence and limits](discovery-verification-tools/README.md#recorded-evidence) |
 | Workspace Evidence Tools | [Five qualification tranches and source identities](workspace-evidence-tools/README.md#recorded-validation) |
 | Recovery Data Tools | [Python and C11 verification](recovery-data-tools/README.md#verification) |
 | Tool Factory | [Edition-specific reproduction](tool-factory/REPRODUCE.md) and [release ledger](tool-factory/RELEASES.md) |
@@ -113,3 +115,5 @@ Use the smallest applicable component. Preserve source and output separately, in
 ## Licenses
 
 The root [MIT license](LICENSE) applies where indicated by the package. [Workspace Evidence Tools](workspace-evidence-tools/LICENSE) preserves its upstream MIT notice; [Recovery Data Tools](recovery-data-tools/LICENSE) retains its own notice. Imported [Code-Lexigraph](code-lexigraph/README.md#source-and-licenses) and [NLP Offline Interpreter](nlp-offline-interpreter/README.md#source-and-licenses) implementation files retain their MIT OR Apache-2.0 option. Tool Factory editions preserve their notices and external dependency terms. Do not infer broader rights for archives or research material from a repository-level license alone; consult each package's terms and notices.
+
+Discovery Verification Tools is a source preview with no new license selection; see its [rights and reuse notice](discovery-verification-tools/NOTICE.md). Do not assume the root MIT notice grants reuse rights for these modules.

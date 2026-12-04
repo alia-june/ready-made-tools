@@ -1,0 +1,22 @@
+{
+  "scope": "three unchanged read-only verifier modules from Discovery Validator v0.8.0; no test or collector distribution",
+  "source_git_blob_ids": {
+    "archive_verifier.py": "fa9d560aa7b84f6311f93f79e827173b3550bdda",
+    "policy_verifier.py": "789ede8cda21e879dd9d66776688da3d06423620",
+    "policy_archive_adapter.py": "9f59658651a962bc826bcfda20e170981be1cf25"
+  },
+  "recorded_validation": {
+    "python": "3.13.5",
+    "platform": "Linux",
+    "integrated_methods_per_mode": 283,
+    "archive_methods_per_mode": 39,
+    "policy_composition_methods_per_mode": 40,
+    "selected_historical_executions": 158,
+    "ordinary_and_optimized": true,
+    "standalone_tests_shipped": false,
+    "fresh_publication_rerun": false
+  },
+  "license_selection": "none made by this publication",
+  "authority": "NONE_CONFERRED",
+  "production_qualification": false
+}

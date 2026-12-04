@@ -18,7 +18,7 @@ Start with a collection overview, then follow the component contract and its rep
 
 ## Complete README directory
 
-**77 README documents**, including this map. [Repository home](../README.md).
+**78 README documents**, including this map. [Repository home](../README.md).
 
 ### Barrier Agentic Control — frozen research records
 
@@ -59,6 +59,10 @@ Start with a collection overview, then follow the component contract and its rep
 ### Code-Lexigraph
 
 - [Collection overview](../code-lexigraph/README.md)
+
+### Discovery Verification Tools
+
+- [Collection overview](../discovery-verification-tools/README.md)
 
 ### Downloads
 
