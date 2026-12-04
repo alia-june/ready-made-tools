@@ -1,0 +1,17 @@
+{
+  "scope": "Linux read-only object metadata observation; one standalone research utility",
+  "source_test_git_blob_ids": {
+    "linux-object-observation/object_probe.py": "71e1c1171f941965306f41a417b7bf5cd726c92f",
+    "linux-object-observation/test_object_probe.py": "77206f15282d54750654d3a507159999a78b7f96"
+  },
+  "recorded_validation": {
+    "platform": "Linux 6.18.64 x86_64",
+    "python": "3.13.5",
+    "ordinary": 8,
+    "optimized": 8,
+    "skipped": 0,
+    "fresh_publication_rerun": false
+  },
+  "production_qualification": false,
+  "authority": "NONE"
+}
