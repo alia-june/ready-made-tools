@@ -1,0 +1,25 @@
+{
+  "scope": "two standalone research tools; fixture support test-only",
+  "source_test_git_blob_ids": {
+    "canonical-data-codec/canonical.py": "b7289397f55ac91537d1072ef5f75906d6b39c90",
+    "canonical-data-codec/test_canonical.py": "4e1c3f940308d3797a233be248a5c1a332f9c97f",
+    "detached-representation-decoder/dwsk009/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "detached-representation-decoder/dwsk009/canonical.py": "b7289397f55ac91537d1072ef5f75906d6b39c90",
+    "detached-representation-decoder/dwsk009/verified_bytes.py": "338484d326d9f05caa303d063360aa6bd9bf8f91",
+    "detached-representation-decoder/dwsk009/detached.py": "7cadab1d6638171c7186c5cb8c82931ba066f28e",
+    "detached-representation-decoder/dwsk009/formats.py": "c8702cbd74c74c72a7be77f5339d3d3e8d5abe5d",
+    "detached-representation-decoder/dwsk009/test_detached.py": "ca083358fd9faa2a95d62dd5954c35549d297d7f"
+  },
+  "recorded_validation": {
+    "python": "3.13.5",
+    "sqlite": "3.46.1",
+    "platform": "Linux",
+    "ordinary": 13,
+    "optimized": 13,
+    "skipped": 0,
+    "roundtrip_cases_per_mode": 192,
+    "fresh_publication_rerun": false
+  },
+  "production_qualification": false,
+  "authority": "NONE"
+}
