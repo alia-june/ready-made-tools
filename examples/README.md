@@ -10,6 +10,11 @@ These examples use synthetic text and JSON with the two shipped source kits. The
 | [4. Trace a declared design](04-trace-a-design.md) | Which declared records account for these generated lines? | Bundle identities, contract, forward and inverse trace |
 | [5. Make missing decisions stop construction](05-refuse-missing-decisions.md) | Can I observe refusal without losing an existing result? | Binding refusal and before/after file hashes |
 
+## Go deeper into the results
+
+- [Code-Lexigraph trace clinic](../code-lexigraph/TRACE_CLINIC.md): Read forward and inverse traces and see a construction refused when an import loses its support declaration.
+- [NLP interpreter partial results](../nlp-offline-interpreter/READING_PARTIAL_RESULTS.md): Compare 256 and 257 tokens and read the unresolved region.
+
 ## Requirements and working directories
 
 Start at the repository root. Both source kits use the Python standard library; the NLP interpreter declares Python 3.11+. No installation or extra dependency is required for these recipes. Each walkthrough states when to enter a package folder and how to expose the interpreter's `src/` directory. PowerShell examples assume a dedicated walkthrough shell; its PYTHONPATH assignment lasts for that shell session.

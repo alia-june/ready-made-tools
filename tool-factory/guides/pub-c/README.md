@@ -34,6 +34,42 @@ print(result.value)
 
 Expected value: `5/6`. The explicit backend selection is part of the example; this is not a dispatcher. No new execution is claimed.
 
+## Solve a small system, then check the residual
+
+Start in `tool-factory/pub-c/` with `intake-006/source/src` on the Python module path. Keep the adjacent `source/protocol/` data from the release: the registry reads its operation-contract file. Save and run this as `demo.py` with `python -B demo.py`.
+
+```python
+from xosg_math_sc0.types import ComputeRequest, NumericMode
+from xosg_math_sc0.contracts import OperationContractRegistry
+from xosg_math_sc0.backends.exact import ExactBackend
+from xosg_math_sc0.linalg import residual_inf_norm
+
+matrix = [[2, 1], [1, 1]]
+rhs = [5, 3]
+request = ComputeRequest("solve", (matrix, rhs), mode=NumericMode.EXACT,
+                         allow_web=False, allow_llm=False)
+checked = OperationContractRegistry().validate(request)
+backend = ExactBackend()
+print("supported:", backend.supports(checked.request))
+result = backend.compute(checked.request)
+print("solution:", [str(x) for x in result.value])
+print("residual:", residual_inf_norm(matrix, result.value, rhs))
+print("wrong solution residual:", residual_inf_norm(matrix, [1, 2], rhs))
+```
+
+Captured output from the isolated example:
+
+```text
+supported: True
+solution: ['2', '1']
+residual: 0.0
+wrong solution residual: 1.0
+```
+
+The registry validates the request; the chosen backend reports support; the computation returns two exact rational values. The residual helper evaluates the largest absolute entry of the difference between the matrix product and the supplied right-hand side. For the incorrect vector, that largest difference is 1.0. The helper returns a floating diagnostic; it is not a general exact proof or a measure of the solution error.
+
+The example was run against the published source on Linux (Python 3.12). The edition's qualification scope and counts below are historical and were not rerun for this guide.
+
 ## Reproduce the edition
 
 Recorded runtime: Python 3.13.5. Dependency profile: Python + mpmath 1.3.0. Review [security](../../pub-c/SECURITY.md) and [provenance](../../pub-c/PROVENANCE.json), then use the original release directory and [reproduction instructions](../../REPRODUCE.md). Do not run arbitrary inputs or substitute unrelated source files.

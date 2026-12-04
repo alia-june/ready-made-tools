@@ -29,6 +29,34 @@ True
 
 Here `traverse_relations` is already imported from the relation module. The returned quota constrains discovered output, not total inspected work. This expected result is traced from the existing guide, not a newly executed test.
 
+## Distinguish a short traversal from a complete one
+
+Start in `tool-factory/pub-b/` with `intake-005/lexical-primitives` on the Python module path. Save and run this as `demo.py` with `python -B demo.py`. The fixture has two outgoing edges from `ink` and one edge back to it from `pen`.
+
+```python
+from lexicon_core.relations import traverse_relations
+
+graph = {
+    "ink": [("pen", "used-with"), ("paper", "applied-to")],
+    "pen": [("ink", "contains")],
+}
+for limit in (1, 2):
+    result = traverse_relations("ink", graph, per_level_limit=limit)
+    print(limit, [(n.node, n.depth, n.parent) for n in result.nodes],
+          result.truncated)
+```
+
+Captured output from the isolated example:
+
+```text
+1 [('pen', 1, 'ink')] True
+2 [('pen', 1, 'ink'), ('paper', 1, 'ink')] False
+```
+
+With a per-parent allowance of one, only `pen` is emitted and `truncated` is true. With two, both neighbors are emitted; the edge back to the already visited root adds no new row. `truncated: False` here describes this search under this configuration, not completeness of the lexicon. A limit on emitted neighbors is not a time or input-size bound. For the other edition interfaces, keep candidate parses, alias proposals, and session suggestions separate from authorization.
+
+The example was run against the published source on Linux (Python 3.12). The edition's qualification scope and counts below are historical and were not rerun for this guide.
+
 ## Reproduce the edition
 
 Recorded runtime: Python 3.13.5. Dependency profile: Python standard library (selected profiles). Review [security](../../pub-b/SECURITY.md) and [provenance](../../pub-b/PROVENANCE.json), then use the original release directory and [reproduction instructions](../../REPRODUCE.md). Do not run arbitrary inputs or substitute unrelated source files.
