@@ -2,6 +2,18 @@
 
 **Public discovery:** [Research directory](https://alia-june.github.io/research.html#ready-made-tools) · [Machine index](https://alia-june.github.io/machine.html) · [Component map](https://alia-june.github.io/repositories/ready-made-tools/index.json). Reference-only navigation; no execution or production authority.
 
+## See it work
+
+Two fields in a Python record refer to the same list. Three recovery tools answer three different questions:
+
+```text
+Inspection alias edges: 1
+JSON copy shares branches: False
+Structural copy shares branches: True
+```
+
+Inspection reports the shared reference. JSON-value copy gives each field a separate list. Structural copy gives both fields the same **new** list, leaving the original alone. [Run the full example](guides/recovery-copy-choices.md), including what happens when the input contains a cycle.
+
 ## Choose by task
 
 Pick by the result you want. Some tools create local files; others return only a proposal, a receipt, or research evidence.
