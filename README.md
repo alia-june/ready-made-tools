@@ -16,6 +16,7 @@ Small, inspectable components with explicit inputs, reproducible examples, local
 | Collection | Use it when you need to… | Output and boundary |
 | --- | --- | --- |
 | [Discovery Verification Tools](discovery-verification-tools/README.md) | Check a captured discovery archive and evaluate offline policy predicates | Three read-only source modules; no extraction, live authentication or publication authority. |
+| [Extracted Toolkit](#extracted-toolkit) | Compare file manifests and packed pixel regions or select a reproducible review sample | Three offline Python source previews with synthetic tests. |
 | [Workspace Evidence Tools](workspace-evidence-tools/README.md) | Verify bytes, canonicalize data, decode snapshots, assess claims, inspect metadata or record modeled obligations | Ten Python tools and adapters; eight observation/data tools and two bounded scratch-database components. No actual recovery authority. |
 | [Recovery Data Tools](recovery-data-tools/README.md) | Inspect or copy data and normalize diagnostics | Seven independent Python/C11 primitives. No full recovery runtime. |
 | [Tool Factory](tool-factory/README.md) | Explore data identity, lexical structure, exact mathematics and numerical evidence | Sixteen selected interfaces across four research editions; not an installed factory. |
@@ -83,6 +84,18 @@ Start with the [one-image walkthrough](image-data-transformation-tools/README.md
 | Successful modeled state transition | A permitted edge in the supplied model | Real-world resource ownership or release |
 
 For more concrete examples, see each collection's own README. A tool's result must not silently authorize a different action.
+
+## Extracted Toolkit
+
+Use Python 3.13 or later. Each component accepts explicit caller inputs and works independently.
+
+| Component | Task |
+| --- | --- |
+| [Artifact integrity](extracted-toolkit/artifact_integrity.py) | Build a manifest for selected files, detect drift, or preflight ZIP names and types with an optional digest. ZIP checks cover the directory metadata and leave member data unopened. |
+| [Bitmap regions](extracted-toolkit/bitmap_regions.py) | Compare regions of already decoded, tightly packed pixel buffers. |
+| [Review sampling](extracted-toolkit/review_sampling.py) | Select from caller-supplied strata and IDs. The rank scheme is versioned and applies to new samples. |
+
+Run the synthetic fixtures from the repository root with `python -B -m unittest discover -s extracted-toolkit -v`. See the [component index](extracted-toolkit/collection.json) and the [upstream bitmap notice](extracted-toolkit/BITMAP-LICENSE).
 
 ## Evidence and reproduction
 
