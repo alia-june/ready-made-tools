@@ -1,5 +1,7 @@
 # Offline Handshake Review — Public Source Kit (v0.8.0)
 
+[Repository home](../README.md) · [Complete documentation map](../guides/README.md)
+
 **Offline experimental candidate · source-only review · not adopted · not production-authenticated.**
 
 This repository subdirectory contains a derivative, author-unattributed release of a five-message handshake validator and related non-authorizing adapters. It includes JSON Schemas, synthetic fixtures, peer-key pin and detached-signature experiments, ZIP-inspection guards, an advisory SQLite replay inspector, and an offline validation harness.

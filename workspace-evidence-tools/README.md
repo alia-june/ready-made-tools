@@ -1,53 +1,94 @@
-# Workspace evidence tools
+# Workspace Evidence Tools
 
-Four standalone standard-library Python research utilities from the Durable Workspace Kit development line. See the public [amorphous durable AI workspace](https://github.com/alia-june/xOSG-prototype/tree/main/amorphous-durable-ai-workspace) for the predecessor. This is a bounded source distribution, not an integrated recovery service.
+**Ten independent research tools and adapters · Python · MIT**
 
-| Directory | Interface | Purpose |
-| --- | --- | --- |
-| verified-byte-assembly | `verify_chunks` | Assemble supplied immutable byte chunks after length and SHA-256 verification. |
-| manifest-record-admission | `admit_manifest`, `admit_record_keys` | Check already parsed snapshot descriptor shapes and reject exact or NFC-equivalent duplicate keys. |
-| quorum-claim-assessment | `evaluate` | Assess agreement and dissent among caller-supplied representation claims. |
-| contextual-evidence-assessment | `admit_context`, `assess` | Compare supplied contexts, output bytes and lifecycle/transport claims. |
+Verify supplied bytes, inspect data and evidence, decode detached representations, and maintain a small revision-checked model of obligations. This collection is derived from the public [Durable Workspace Kit predecessor](https://github.com/alia-june/xOSG-prototype/tree/main/amorphous-durable-ai-workspace). It is a source distribution, not an integrated recovery service.
 
-## Boundaries
+[Repository home](../README.md) · [Documentation map](../guides/README.md) · [Recorded validation](#recorded-validation) · [MIT notice](LICENSE)
 
-Use trusted ordinary Python built-ins and stable nonconcurrent inputs. Byte assembly accepts exact tuples of exact bytes, with a ceiling of 8 MiB assembled, 64 KiB per chunk and 1,024 chunks. The caller supplies a trusted expected digest and length. Admission handles already parsed data, not a parser or filesystem containment boundary; it cannot detect duplicate object members already collapsed by a parser. Record inputs are not comprehensively resource bounded. Quorum evaluates claims, not independently witnessed facts, and review holds do not confer authority. Context assessment has a combined output ceiling of 4,096 bytes and declared input maximum of 8 MiB; consistent fabricated or replayed claims can pass. No process observation or authentication is performed.
+## Choose the smallest tool
 
-Admission descriptor order is (kind, filename, sha256, size); quorum expects (kind, filename, size, sha256). Do not connect them implicitly. No adapter is supplied. No filesystem acquisition, network access, automatic repair, actual recovery, journal replay, identity attestation or execution authorization is supplied. No parent runtime gate is lifted.
+| Tool | Interface | Input → output | Side-effect scope |
+| --- | --- | --- | --- |
+| [Verified byte assembly](verified-byte-assembly/README.md) | `verify_chunks` | Chunks + expected length/digest → immutable bytes or refusal | Data only |
+| [Manifest and record admission](manifest-record-admission/README.md) | `admit_manifest`, `admit_record_keys` | Parsed metadata/records → descriptors or count | Data only |
+| [Quorum claim assessment](quorum-claim-assessment/README.md) | `evaluate` | Supplied representation claims → agreement, dissent, review holds | Data only |
+| [Contextual evidence assessment](contextual-evidence-assessment/README.md) | `admit_context`, `assess` | Supplied contexts and outputs → consistency assessment | Data only |
+| [Canonical data codec](canonical-data-codec/README.md) | `normalize`, `dumps`, `bytes_`, `sha256`, `loads` | Supported data → normalized value, bytes or digest | Data only |
+| [Detached representation decoder](detached-representation-decoder/README.md) | `dwsk009.detached.decode` | Verified JSONL/XML/SQLite bytes → normalized bundle | In-memory parsing; fixture writers test-only |
+| [Linux object observation](linux-object-observation/README.md) | `observe` | Directory descriptor + name/size → metadata observation | Read-only filesystem metadata |
+| [Offline evidence validation](offline-evidence-validation/README.md) | `units`, `strict_json`, report validators | Text or report → consistency check | Data only |
+| [Persistent obligation ledger](persistent-obligation-ledger/README.md) | `initialize`, `begin`, `advance`, `pending` | Supplied state claims → revision-checked history | Dedicated scratch SQLite writes |
+| [Ledger transaction glue](ledger-transaction-glue/README.md) | Same four ledger operations | Admitted SQLite connection + operation → guarded transaction | Dedicated scratch SQLite writes |
 
-## Tests
+These are independent source components, not stages that can be wired together automatically. There is no installer or shared dispatcher. Python standard library only; the transaction adapter requires the Python 3.12+ SQLite autocommit API. The object probe requires Linux capabilities; the decoder requires SQLite deserialize support for its SQLite mode.
 
-Run from each individual tool directory, in separate invocations:
+## A practical reading order
 
-```sh
-python -B -m unittest discover -v
-python -OB -m unittest discover -v
+```mermaid
+flowchart TD
+  A["Already acquired bytes"] --> B["Verify length and digest"]
+  B -. "separate reviewed contract" .-> C["Decode representation"]
+  D["Supplied data or metadata"] --> E["Normalize or admit"]
+  F["Supplied claims"] --> G["Assess agreement or context"]
+  H["Supplied test transcript"] --> I["Check consistency"]
+  J["Owned scratch database"] --> K["Record modeled obligations"]
 ```
 
-Recorded qualification used Python 3.13.5 on Linux x86_64, isolated scratch directories in ordinary and optimized modes. Results per mode: byte assembly 6, admission 5, quorum 7, context 4. Total 22 per mode, 44 successful executions, zero skips. This is prior source-bound test evidence, not a fresh independent execution during publication. See SOURCE-IDENTITIES.json. Windows execution of these four extracted suites, independent trust assurance and production qualification are not claimed.
+The arrows describe conceptual relationships, not an executable pipeline. A match, pass, admitted record or stored state cannot authorize another operation.
 
-## License
+### Start with one synthetic example
 
-The upstream MIT notice is preserved verbatim in LICENSE. Source and test bytes are unchanged from the qualified extraction. The parent kit and private operational records are not included.
+From `verified-byte-assembly/`, run Python with this sample:
 
-## Additional research tools — tranche 02
+```python
+import hashlib
+from verified_bytes import verify_chunks
 
-- [Canonical data codec](canonical-data-codec/README.md): canonical JSON normalization, encoding and digest calculation.
-- [Detached representation decoder](detached-representation-decoder/README.md): decode verified byte chunks in JSONL, XML or SQLite form; fixture writers are test-only.
+data = b"abcd"
+result = verify_chunks((b"ab", b"cd"), expected_size=len(data),
+                       expected_sha256=hashlib.sha256(data).hexdigest())
+print(result)
+```
 
-Prior qualification: 13 tests per ordinary and optimized mode (26 successful executions), including 192 round-trip comparisons per mode. See [tranche 02 source identities](SOURCE-IDENTITIES-TRANCHE-02.json). These tools are additional to the original four above; the same no-authority boundary applies.
+Illustrative expected output: `b'abcd'`. For real evidence, the expected digest must come from a separately accepted source; computing both sides from suspect data establishes no independent provenance.
 
-## Additional research tool — tranche 03
+## What success means
 
-- [Linux object observation](linux-object-observation/README.md): fixed-name, directory-descriptor-relative metadata observation. No content reads or filesystem mutation by the runtime. Prior qualification: eight tests per ordinary and optimized mode (16 successful executions). See [tranche 03 source identities](SOURCE-IDENTITIES-TRANCHE-03.json). Linux only; metadata is not byte identity or authorization.
+| Result | Interpretation | Still unresolved |
+| --- | --- | --- |
+| Byte verification returned bytes | Length and digest agree | Source identity and acquisition authorization |
+| Descriptor admission returned tuples | Parsed shape meets proposed checks | Actual filesystem objects and parser-collapsed fields |
+| MATCHING_QUORUM_CLAIM | Eligible caller claims agree | Independent observation, actual recovery eligibility |
+| CLAIM_CONSISTENT | Supplied context and outputs agree | Worker identity, freshness and actual execution |
+| METADATA_MATCH | Observed metadata meets checks | Same-size mutation, byte identity, future pathname safety |
+| Successful transcript check | Supplied report satisfies selected checks | Unique test identities, actual execution and authenticity |
+| RESOURCES_RELEASED in a ledger | Caller-supplied model reaches terminal state | Real process or resource release |
 
-## Additional research tool — tranche 04
+## Composition and safe use
 
-- [Offline evidence validation](offline-evidence-validation/README.md): caller-supplied report and test-transcript consistency checks. No I/O or execution. Prior qualification: 12 tests per ordinary and optimized mode (24 successful executions), including documented negative controls. See [tranche 04 source identities](SOURCE-IDENTITIES-TRANCHE-04.json). Not an independent attestation or a sole release gate.
+- Use trusted ordinary built-ins and stable, nonconcurrent inputs. Resource ceilings vary; native parser work, acquisition, total memory and hostile-input containment are not comprehensively bounded.
+- Admission descriptor order is (kind, filename, sha256, size); quorum expects (kind, filename, size, sha256). No adapter is supplied here. Do not connect them implicitly.
+- The object probe reports local device/inode metadata, not byte identity. Do not publish live observations by default.
+- Decoder fixture writers can overwrite explicitly supplied paths. Use only in owned temporary fixtures; never apply them to operational data.
+- The raw ledger assumes exclusive ownership, legacy transaction control and no active transaction. Prefer the guarded adapter, which refuses unsupported modes and active transactions. Use only a new dedicated scratch database; neither proves ownership or schema integrity.
+- No module provides acquisition authority, actual recovery, process termination, identity attestation, network dispatch or permission to execute. No parent runtime gate is lifted.
 
-## Additional research tools — tranche 05
+## Recorded validation
 
-- [Persistent obligation ledger](persistent-obligation-ledger/README.md): revision-checked synthetic obligation-state and history records in a dedicated caller-owned scratch SQLite database.
-- [Ledger transaction glue](ledger-transaction-glue/README.md): optional guarded transaction adapter; prefer it over raw writes. Unlike preceding pure-data tools, these components intentionally mutate their own database tables. Never use shared or operational databases. No process actions or recovery authority.
+Run each suite from its own directory, using the command in that tool's README. Do not run all suites in one shared import namespace.
 
-Prior qualification: 12 tests per ordinary and optimized mode (24 successful executions). See [tranche 05 source identities](SOURCE-IDENTITIES-TRANCHE-05.json). No fresh publication rerun.
+| Tranche | Published scope | Ordinary | Optimized | Source identity record |
+| --- | --- | ---: | ---: | --- |
+| 01 | Four evidence utilities | 22 | 22 | [Pinned source/test identities](SOURCE-IDENTITIES.json) |
+| 02 | Codec and detached decoder | 13 | 13 | [Tranche 02](SOURCE-IDENTITIES-TRANCHE-02.json) |
+| 03 | Linux object observation only | 8 | 8 | [Tranche 03](SOURCE-IDENTITIES-TRANCHE-03.json) |
+| 04 | Offline evidence validation | 12 | 12 | [Tranche 04](SOURCE-IDENTITIES-TRANCHE-04.json) |
+| 05 | Scratch obligation ledger and adapter | 12 | 12 | [Tranche 05](SOURCE-IDENTITIES-TRANCHE-05.json) |
+| **Total** | **Ten public tools/adapters** | **67** | **67** | **134 historical successful method executions** |
+
+Recorded qualification: Linux x86_64, Python 3.13.5, isolated ordinary and optimized interpreter modes; SQLite 3.46.1 for relevant suites. Zero skips in these recorded runs. Tranche 02 includes 192 round-trip comparisons per mode, and tranche 05 includes 49 transition-pair fixtures. These are prior source-bound observations, not a fresh test campaign, independent review, Windows qualification or production assurance. Passing negative controls deliberately reproduce some limitations. Repeated modes and generated cases are not unique independent experiments.
+
+## License and provenance
+
+The upstream [MIT notice](LICENSE) is retained verbatim. The source identities identify the original qualified source/test bytes; documentation may evolve independently. The parent workspace kit, private operational records, historical research archives and process-control components are outside this distribution.

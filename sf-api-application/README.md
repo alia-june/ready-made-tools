@@ -1,5 +1,7 @@
 # SF API Application
 
+[Repository home](../README.md) · [Complete documentation map](../guides/README.md)
+
 **Public research preview · P01–P05 · MIT · Production locked**
 
 When a system reports success, what does the evidence actually prove? SF API Application uses small, synthetic models to explore three questions: can two different histories look the same, can a checkpoint record contradict itself, and can a shared ledger stay within its budget?

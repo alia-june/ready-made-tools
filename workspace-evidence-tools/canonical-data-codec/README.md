@@ -1,5 +1,10 @@
 # Canonical data codec
 
+**In-memory data transformation · Python standard library**
+
+[Collection](../README.md) · [Repository home](../../README.md) · [Source and test identities](../SOURCE-IDENTITIES-TRANCHE-02.json)
+
+
 Standard-library Python research codec implementing the DWSK-CJ-1 data profile with proposed stricter duplicate-member rejection. APIs: normalize(value), dumps(value), bytes_(value), sha256(value), loads(text).
 
 NFC Unicode normalization, sorted object keys, signed 64-bit integers, distinct booleans and integers, explicit null, no floats or insignificant whitespace. Duplicate JSON object members, including NFC-equivalent names, are refused before dictionary collapse. The module transforms supplied data in memory; no filesystem or network operations.

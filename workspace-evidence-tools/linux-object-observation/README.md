@@ -1,5 +1,10 @@
 # Linux object observation
 
+**Linux-only · Read-only metadata observation**
+
+[Collection](../README.md) · [Repository home](../../README.md) · [Source and test identities](../SOURCE-IDENTITIES-TRANCHE-03.json)
+
+
 A Linux-only, standard-library Python research utility for observing metadata of a fixed-name snapshot object relative to a caller-owned directory descriptor.
 
 ## API

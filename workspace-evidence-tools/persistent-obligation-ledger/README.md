@@ -1,5 +1,10 @@
 # Persistent obligation ledger
 
+**Scratch SQLite writes · Modeled state, not operational authority**
+
+[Collection](../README.md) · [Repository home](../../README.md) · [Source and test identities](../SOURCE-IDENTITIES-TRANCHE-05.json)
+
+
 Standalone research model of cleanup obligations using a caller-supplied SQLite connection. Seven states and ten permitted edges. APIs: initialize(db), begin(db, tx), advance(db, tx, expected_revision, target), pending(db). IDs are 32 lowercase hexadecimal characters. State updates check the expected revision and permitted transition, then insert a history row.
 
 ## Safety and use boundary

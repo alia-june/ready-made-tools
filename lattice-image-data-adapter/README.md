@@ -1,5 +1,7 @@
 # Lattice Image Data Adapter
 
+[Repository home](../README.md) · [Complete documentation map](../guides/README.md)
+
 **Runnable Python prototype · Standard library only · Request preparation**
 
 Use this command-line tool to see how an image operation is represented at the Lattice front interface. Give it one JSON request on standard input. It checks the request envelope and returns one JSON receipt on standard output, with the original image payload wrapped in the staged Lattice format.

@@ -1,5 +1,7 @@
 # Image Data Transformation Tools
 
+[Repository home](../README.md) · [Complete documentation map](../guides/README.md)
+
 Make a separate set of image files, then optionally strip supported metadata or add a small, explicit metadata profile. The tools run locally, read JSON requests, and return JSON receipts. The image files and manifests are written to disk; the receipt tells you what happened and where to find the manifest.
 
 ```text

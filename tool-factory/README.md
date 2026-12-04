@@ -1,5 +1,7 @@
 # Tool Factory
 
+[Repository home](../README.md) · [Complete documentation map](../guides/README.md)
+
 **Small tools. Explicit contracts. Inspectable evidence.**
 
 Four independently distributed Python research editions, sixteen selected interfaces, one practical principle: a useful component should say exactly what it does, how it was tested, and where its claims stop.

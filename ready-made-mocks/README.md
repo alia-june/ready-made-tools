@@ -1,5 +1,7 @@
 # Ready-Made Mocks
 
+[Repository home](../README.md) · [Complete documentation map](../guides/README.md)
+
 **Compare two ways to write the same research boundary before building anything.**
 
 This collection holds paper specifications. The [Agentic Control mock pair](agentic-control/README.md) gives reviewers a prose version and a guarded-rule logic version. Read them side by side to see whether a requirement keeps its meaning when written more formally. Neither version is an active policy, an executable gate, or evidence of runtime protection.
